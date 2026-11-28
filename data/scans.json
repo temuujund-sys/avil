@@ -1689,5 +1689,185 @@
         "extractedTextSnippet": ""
       }
     ]
+  },
+  {
+    "id": "7083f670-19e0-4100-99b2-3b429214d70d",
+    "organizationId": "ulaanbaatar-city",
+    "startedAt": "2026-11-28T06:50:13.581Z",
+    "completedAt": "2026-11-28T06:50:14.546Z",
+    "status": "completed",
+    "findingsCount": 10,
+    "pagesScanned": 12,
+    "evidenceCount": 13,
+    "scope": "Бүртгэсэн эх сурвалж болон тухайн домэйн доторх холбоотой хуудсууд (дээд тал нь 12 хуудас, гүн 2), илэрсэн баримтын холбоос (8 хүртэл; PDF 3 хүртэл, PDF болон хүснэгт тус бүр 5 MB хүртэл). Нэг скан 60 секунд, HTML хариу 2 MB, PDF текст задлалт 20 хуудас ба 3.5 секундээр, хүснэгтийн задлалт 20 ажлын хуудас, 500 мөр, 10,000 нүд, 8 секундээр хязгаарлагдана. Энэ нь бүтэн сайтын шалгалт биш.",
+    "attemptedUrls": [
+      "https://ulaanbaatar.mn/",
+      "https://ulaanbaatar.mn/search",
+      "https://ulaanbaatar.mn/government",
+      "https://ulaanbaatar.mn/http://tsag-agaar.mn",
+      "https://ulaanbaatar.mn/http://agaar.mn/index",
+      "https://ulaanbaatar.mn/https://www.facebook.com/niisleliinmedeee",
+      "https://ulaanbaatar.mn/https://twitter.com/MayorofUB",
+      "https://ulaanbaatar.mn/https://www.youtube.com/user/MongoliaUlaanbaatar/videos",
+      "https://ulaanbaatar.mn/https://252bi.digitalcity.mn/public/628?pkey=e4a2875b-fc0e-501d-a5a5-e655e75ff191",
+      "https://ulaanbaatar.mn/news-type/TIME_HISTORY",
+      "https://ulaanbaatar.mn/news-type/PLACE",
+      "https://ulaanbaatar.mn/news-type/ISSUE_REVIEW"
+    ],
+    "successfulUrls": [
+      "https://ulaanbaatar.mn/home",
+      "https://ulaanbaatar.mn/search",
+      "https://ulaanbaatar.mn/government",
+      "https://ulaanbaatar.mn/http://tsag-agaar.mn",
+      "https://ulaanbaatar.mn/http://agaar.mn/index",
+      "https://ulaanbaatar.mn/https://www.facebook.com/niisleliinmedeee",
+      "https://ulaanbaatar.mn/https://twitter.com/MayorofUB",
+      "https://ulaanbaatar.mn/https://www.youtube.com/user/MongoliaUlaanbaatar/videos",
+      "https://ulaanbaatar.mn/https://252bi.digitalcity.mn/public/628?pkey=e4a2875b-fc0e-501d-a5a5-e655e75ff191",
+      "https://ulaanbaatar.mn/news-type/TIME_HISTORY",
+      "https://ulaanbaatar.mn/news-type/PLACE",
+      "https://ulaanbaatar.mn/news-type/ISSUE_REVIEW"
+    ],
+    "warnings": [
+      "Хуудасны тооны хязгаарт багтаагүй дотоод хуудсууд үлдсэн."
+    ],
+    "errors": [],
+    "scopeComplete": false,
+    "coverage": {
+      "pagesDiscovered": 15,
+      "pagesSuccessfullyFetched": 12,
+      "documentsDiscovered": 0,
+      "documentsSuccessfullyParsed": 0,
+      "crawlDepth": 1,
+      "maxCrawlDepth": 2,
+      "failedUrls": [],
+      "limitations": [
+        "Хуудасны тооны хязгаарт багтаагүй дотоод хуудсууд үлдсэн."
+      ],
+      "sufficientForNotFound": false
+    },
+    "linkChecks": [
+      {
+        "sourceUrl": "https://ulaanbaatar.mn/home",
+        "url": "https://ulaanbaatar.mn/search",
+        "label": "",
+        "isDocument": false,
+        "checkedAt": "2026-11-28T06:50:13.831Z",
+        "finalUrl": "https://ulaanbaatar.mn/search",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://ulaanbaatar.mn/home",
+        "url": "https://ulaanbaatar.mn/government",
+        "label": "Харьяа байгууллагууд",
+        "isDocument": false,
+        "checkedAt": "2026-11-28T06:50:13.930Z",
+        "finalUrl": "https://ulaanbaatar.mn/government",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://ulaanbaatar.mn/home",
+        "url": "https://ulaanbaatar.mn/http://tsag-agaar.mn",
+        "label": "-°",
+        "isDocument": false,
+        "checkedAt": "2026-11-28T06:50:14.032Z",
+        "finalUrl": "https://ulaanbaatar.mn/http://tsag-agaar.mn",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://ulaanbaatar.mn/home",
+        "url": "https://ulaanbaatar.mn/http://agaar.mn/index",
+        "label": "",
+        "isDocument": false,
+        "checkedAt": "2026-11-28T06:50:14.090Z",
+        "finalUrl": "https://ulaanbaatar.mn/http://agaar.mn/index",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://ulaanbaatar.mn/home",
+        "url": "https://ulaanbaatar.mn/https://www.facebook.com/niisleliinmedeee",
+        "label": "",
+        "isDocument": false,
+        "checkedAt": "2026-11-28T06:50:14.149Z",
+        "finalUrl": "https://ulaanbaatar.mn/https://www.facebook.com/niisleliinmedeee",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://ulaanbaatar.mn/home",
+        "url": "https://ulaanbaatar.mn/https://twitter.com/MayorofUB",
+        "label": "",
+        "isDocument": false,
+        "checkedAt": "2026-11-28T06:50:14.204Z",
+        "finalUrl": "https://ulaanbaatar.mn/https://twitter.com/MayorofUB",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://ulaanbaatar.mn/home",
+        "url": "https://ulaanbaatar.mn/https://www.youtube.com/user/MongoliaUlaanbaatar/videos",
+        "label": "",
+        "isDocument": false,
+        "checkedAt": "2026-11-28T06:50:14.260Z",
+        "finalUrl": "https://ulaanbaatar.mn/https://www.youtube.com/user/MongoliaUlaanbaatar/videos",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://ulaanbaatar.mn/home",
+        "url": "https://ulaanbaatar.mn/https://252bi.digitalcity.mn/public/628?pkey=e4a2875b-fc0e-501d-a5a5-e655e75ff191",
+        "label": "",
+        "isDocument": false,
+        "checkedAt": "2026-11-28T06:50:14.318Z",
+        "finalUrl": "https://ulaanbaatar.mn/https://252bi.digitalcity.mn/public/628?pkey=e4a2875b-fc0e-501d-a5a5-e655e75ff191",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://ulaanbaatar.mn/home",
+        "url": "https://ulaanbaatar.mn/news-type/TIME_HISTORY",
+        "label": "Цаг үеийн мэдээ",
+        "isDocument": false,
+        "checkedAt": "2026-11-28T06:50:14.365Z",
+        "finalUrl": "https://ulaanbaatar.mn/news-type/TIME_HISTORY",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://ulaanbaatar.mn/home",
+        "url": "https://ulaanbaatar.mn/news-type/PLACE",
+        "label": "Харьяа газрын мэдээ",
+        "isDocument": false,
+        "checkedAt": "2026-11-28T06:50:14.409Z",
+        "finalUrl": "https://ulaanbaatar.mn/news-type/PLACE",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://ulaanbaatar.mn/home",
+        "url": "https://ulaanbaatar.mn/news-type/ISSUE_REVIEW",
+        "label": "Хэвлэлийн тойм",
+        "isDocument": false,
+        "checkedAt": "2026-11-28T06:50:14.461Z",
+        "finalUrl": "https://ulaanbaatar.mn/news-type/ISSUE_REVIEW",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      }
+    ]
   }
 ]

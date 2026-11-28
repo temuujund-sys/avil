@@ -2121,5 +2121,252 @@
     ],
     "scanDate": "2026-11-28T02:37:11.893Z",
     "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+  },
+  {
+    "id": "f19465a1-5d04-4099-aefd-83250511d03b",
+    "scanId": "7083f670-19e0-4100-99b2-3b429214d70d",
+    "organizationId": "ulaanbaatar-city",
+    "legalRequirementId": "budget",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://ulaanbaatar.mn/",
+      "https://ulaanbaatar.mn/search",
+      "https://ulaanbaatar.mn/government",
+      "https://ulaanbaatar.mn/http://tsag-agaar.mn",
+      "https://ulaanbaatar.mn/http://agaar.mn/index",
+      "https://ulaanbaatar.mn/https://www.facebook.com/niisleliinmedeee",
+      "https://ulaanbaatar.mn/https://twitter.com/MayorofUB",
+      "https://ulaanbaatar.mn/https://www.youtube.com/user/MongoliaUlaanbaatar/videos",
+      "https://ulaanbaatar.mn/https://252bi.digitalcity.mn/public/628?pkey=e4a2875b-fc0e-501d-a5a5-e655e75ff191",
+      "https://ulaanbaatar.mn/news-type/TIME_HISTORY",
+      "https://ulaanbaatar.mn/news-type/PLACE",
+      "https://ulaanbaatar.mn/news-type/ISSUE_REVIEW"
+    ],
+    "scanDate": "2026-11-28T06:50:14.522Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. Хуудасны тооны хязгаарт багтаагүй дотоод хуудсууд үлдсэн."
+  },
+  {
+    "id": "07ad0d8d-f584-46de-a9fb-9fa6bf0edba6",
+    "scanId": "7083f670-19e0-4100-99b2-3b429214d70d",
+    "organizationId": "ulaanbaatar-city",
+    "legalRequirementId": "budget-execution",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://ulaanbaatar.mn/",
+      "https://ulaanbaatar.mn/search",
+      "https://ulaanbaatar.mn/government",
+      "https://ulaanbaatar.mn/http://tsag-agaar.mn",
+      "https://ulaanbaatar.mn/http://agaar.mn/index",
+      "https://ulaanbaatar.mn/https://www.facebook.com/niisleliinmedeee",
+      "https://ulaanbaatar.mn/https://twitter.com/MayorofUB",
+      "https://ulaanbaatar.mn/https://www.youtube.com/user/MongoliaUlaanbaatar/videos",
+      "https://ulaanbaatar.mn/https://252bi.digitalcity.mn/public/628?pkey=e4a2875b-fc0e-501d-a5a5-e655e75ff191",
+      "https://ulaanbaatar.mn/news-type/TIME_HISTORY",
+      "https://ulaanbaatar.mn/news-type/PLACE",
+      "https://ulaanbaatar.mn/news-type/ISSUE_REVIEW"
+    ],
+    "scanDate": "2026-11-28T06:50:14.522Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. Хуудасны тооны хязгаарт багтаагүй дотоод хуудсууд үлдсэн."
+  },
+  {
+    "id": "67d1b408-d5ed-43a6-9783-1e3da6307026",
+    "scanId": "7083f670-19e0-4100-99b2-3b429214d70d",
+    "organizationId": "ulaanbaatar-city",
+    "legalRequirementId": "financial-statements",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://ulaanbaatar.mn/",
+      "https://ulaanbaatar.mn/search",
+      "https://ulaanbaatar.mn/government",
+      "https://ulaanbaatar.mn/http://tsag-agaar.mn",
+      "https://ulaanbaatar.mn/http://agaar.mn/index",
+      "https://ulaanbaatar.mn/https://www.facebook.com/niisleliinmedeee",
+      "https://ulaanbaatar.mn/https://twitter.com/MayorofUB",
+      "https://ulaanbaatar.mn/https://www.youtube.com/user/MongoliaUlaanbaatar/videos",
+      "https://ulaanbaatar.mn/https://252bi.digitalcity.mn/public/628?pkey=e4a2875b-fc0e-501d-a5a5-e655e75ff191",
+      "https://ulaanbaatar.mn/news-type/TIME_HISTORY",
+      "https://ulaanbaatar.mn/news-type/PLACE",
+      "https://ulaanbaatar.mn/news-type/ISSUE_REVIEW"
+    ],
+    "scanDate": "2026-11-28T06:50:14.522Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. Хуудасны тооны хязгаарт багтаагүй дотоод хуудсууд үлдсэн."
+  },
+  {
+    "id": "d5c053c7-bb22-4141-93de-3c56e178b2c6",
+    "scanId": "7083f670-19e0-4100-99b2-3b429214d70d",
+    "organizationId": "ulaanbaatar-city",
+    "legalRequirementId": "audit-opinion",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://ulaanbaatar.mn/",
+      "https://ulaanbaatar.mn/search",
+      "https://ulaanbaatar.mn/government",
+      "https://ulaanbaatar.mn/http://tsag-agaar.mn",
+      "https://ulaanbaatar.mn/http://agaar.mn/index",
+      "https://ulaanbaatar.mn/https://www.facebook.com/niisleliinmedeee",
+      "https://ulaanbaatar.mn/https://twitter.com/MayorofUB",
+      "https://ulaanbaatar.mn/https://www.youtube.com/user/MongoliaUlaanbaatar/videos",
+      "https://ulaanbaatar.mn/https://252bi.digitalcity.mn/public/628?pkey=e4a2875b-fc0e-501d-a5a5-e655e75ff191",
+      "https://ulaanbaatar.mn/news-type/TIME_HISTORY",
+      "https://ulaanbaatar.mn/news-type/PLACE",
+      "https://ulaanbaatar.mn/news-type/ISSUE_REVIEW"
+    ],
+    "scanDate": "2026-11-28T06:50:14.522Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. Хуудасны тооны хязгаарт багтаагүй дотоод хуудсууд үлдсэн."
+  },
+  {
+    "id": "a5b140ca-dbf3-4210-9efd-634a8db30a6c",
+    "scanId": "7083f670-19e0-4100-99b2-3b429214d70d",
+    "organizationId": "ulaanbaatar-city",
+    "legalRequirementId": "procurement",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://ulaanbaatar.mn/",
+      "https://ulaanbaatar.mn/search",
+      "https://ulaanbaatar.mn/government",
+      "https://ulaanbaatar.mn/http://tsag-agaar.mn",
+      "https://ulaanbaatar.mn/http://agaar.mn/index",
+      "https://ulaanbaatar.mn/https://www.facebook.com/niisleliinmedeee",
+      "https://ulaanbaatar.mn/https://twitter.com/MayorofUB",
+      "https://ulaanbaatar.mn/https://www.youtube.com/user/MongoliaUlaanbaatar/videos",
+      "https://ulaanbaatar.mn/https://252bi.digitalcity.mn/public/628?pkey=e4a2875b-fc0e-501d-a5a5-e655e75ff191",
+      "https://ulaanbaatar.mn/news-type/TIME_HISTORY",
+      "https://ulaanbaatar.mn/news-type/PLACE",
+      "https://ulaanbaatar.mn/news-type/ISSUE_REVIEW"
+    ],
+    "scanDate": "2026-11-28T06:50:14.522Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. Хуудасны тооны хязгаарт багтаагүй дотоод хуудсууд үлдсэн."
+  },
+  {
+    "id": "92bc65a6-9236-47b9-bb12-5fa5cb9690ae",
+    "scanId": "7083f670-19e0-4100-99b2-3b429214d70d",
+    "organizationId": "ulaanbaatar-city",
+    "legalRequirementId": "tenders",
+    "status": "published",
+    "evidence": {
+      "id": "d23e85de-7053-476b-a594-5c73a65e027e",
+      "scanId": "7083f670-19e0-4100-99b2-3b429214d70d",
+      "organizationId": "ulaanbaatar-city",
+      "requirementId": "tenders",
+      "url": "https://ulaanbaatar.mn/home",
+      "pageTitle": "Улаанбаатар хот",
+      "capturedAt": "2026-11-28T06:50:14.522Z",
+      "snippet": "…Хамгийн их авсан үйлчилгээҮйлчилгээнүүдУлаанбаатар хотын СтатистикНийслэлийн шуурхайТогтоол захирамжТендерДэлгэрэнгүй Цахим системүүдНийслэлийн нутгийн захиргааны байгууллагуудаас үзүүлж байгаа төрийн үйлчилгээнд мэдээллийн технологийн ухаалаг шийдлүүдийг…",
+      "httpStatus": 200,
+      "matchReasons": [
+        "Дэд гарчигт “тендер” илэрсэн."
+      ]
+    },
+    "sourceUrls": [
+      "https://ulaanbaatar.mn/home"
+    ],
+    "scanDate": "2026-11-28T06:50:14.522Z",
+    "explanation": "Түлхүүр үгийн хамааралтай агуулга олдсон. Энэ нь хуулийн шаардлагад нийцсэн эсэхийг дангаараа батлахгүй."
+  },
+  {
+    "id": "82f7b5d3-eceb-46c1-b507-bc4a0f5de2bf",
+    "scanId": "7083f670-19e0-4100-99b2-3b429214d70d",
+    "organizationId": "ulaanbaatar-city",
+    "legalRequirementId": "income-expenses",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://ulaanbaatar.mn/",
+      "https://ulaanbaatar.mn/search",
+      "https://ulaanbaatar.mn/government",
+      "https://ulaanbaatar.mn/http://tsag-agaar.mn",
+      "https://ulaanbaatar.mn/http://agaar.mn/index",
+      "https://ulaanbaatar.mn/https://www.facebook.com/niisleliinmedeee",
+      "https://ulaanbaatar.mn/https://twitter.com/MayorofUB",
+      "https://ulaanbaatar.mn/https://www.youtube.com/user/MongoliaUlaanbaatar/videos",
+      "https://ulaanbaatar.mn/https://252bi.digitalcity.mn/public/628?pkey=e4a2875b-fc0e-501d-a5a5-e655e75ff191",
+      "https://ulaanbaatar.mn/news-type/TIME_HISTORY",
+      "https://ulaanbaatar.mn/news-type/PLACE",
+      "https://ulaanbaatar.mn/news-type/ISSUE_REVIEW"
+    ],
+    "scanDate": "2026-11-28T06:50:14.522Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. Хуудасны тооны хязгаарт багтаагүй дотоод хуудсууд үлдсэн."
+  },
+  {
+    "id": "575a27b1-af4e-4ef6-bcf5-1840a63b0e0e",
+    "scanId": "7083f670-19e0-4100-99b2-3b429214d70d",
+    "organizationId": "ulaanbaatar-city",
+    "legalRequirementId": "glass-account",
+    "status": "published",
+    "evidence": {
+      "id": "57109672-dba1-41a6-a236-e0aef2bbef51",
+      "scanId": "7083f670-19e0-4100-99b2-3b429214d70d",
+      "organizationId": "ulaanbaatar-city",
+      "requirementId": "glass-account",
+      "url": "https://ulaanbaatar.mn/home",
+      "pageTitle": "Улаанбаатар хот",
+      "capturedAt": "2026-11-28T06:50:14.522Z",
+      "snippet": "…, мэдээлэл ···24 Мега төсөл ···Захирамж шийдвэр ···Харьяа байгууллагууд···Aвлигын эсрэг шинэтгэл ···Шилэн данс ···Нийслэлийн бонд···Санал асуулга···-°Шинэ мэдээLiveФото сурвалжилгаПостерПодкастЦаг үеийн мэдээХарьяа газрын мэдээХэвлэлийн тоймФото сурвалжилгаХам…",
+      "httpStatus": 200,
+      "matchReasons": [
+        "Хуудасны текстэд “шилэн данс” илэрсэн."
+      ]
+    },
+    "sourceUrls": [
+      "https://ulaanbaatar.mn/home",
+      "https://ulaanbaatar.mn/search",
+      "https://ulaanbaatar.mn/government",
+      "https://ulaanbaatar.mn/http://tsag-agaar.mn",
+      "https://ulaanbaatar.mn/http://agaar.mn/index",
+      "https://ulaanbaatar.mn/https://www.facebook.com/niisleliinmedeee",
+      "https://ulaanbaatar.mn/https://twitter.com/MayorofUB",
+      "https://ulaanbaatar.mn/https://www.youtube.com/user/MongoliaUlaanbaatar/videos",
+      "https://ulaanbaatar.mn/https://252bi.digitalcity.mn/public/628?pkey=e4a2875b-fc0e-501d-a5a5-e655e75ff191",
+      "https://ulaanbaatar.mn/news-type/TIME_HISTORY",
+      "https://ulaanbaatar.mn/news-type/PLACE",
+      "https://ulaanbaatar.mn/news-type/ISSUE_REVIEW"
+    ],
+    "scanDate": "2026-11-28T06:50:14.522Z",
+    "explanation": "Түлхүүр үгийн хамааралтай агуулга олдсон. Энэ нь хуулийн шаардлагад нийцсэн эсэхийг дангаараа батлахгүй."
+  },
+  {
+    "id": "5e025aa5-ade9-42d4-842c-54d237f945b2",
+    "scanId": "7083f670-19e0-4100-99b2-3b429214d70d",
+    "organizationId": "ulaanbaatar-city",
+    "legalRequirementId": "activity-report",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://ulaanbaatar.mn/",
+      "https://ulaanbaatar.mn/search",
+      "https://ulaanbaatar.mn/government",
+      "https://ulaanbaatar.mn/http://tsag-agaar.mn",
+      "https://ulaanbaatar.mn/http://agaar.mn/index",
+      "https://ulaanbaatar.mn/https://www.facebook.com/niisleliinmedeee",
+      "https://ulaanbaatar.mn/https://twitter.com/MayorofUB",
+      "https://ulaanbaatar.mn/https://www.youtube.com/user/MongoliaUlaanbaatar/videos",
+      "https://ulaanbaatar.mn/https://252bi.digitalcity.mn/public/628?pkey=e4a2875b-fc0e-501d-a5a5-e655e75ff191",
+      "https://ulaanbaatar.mn/news-type/TIME_HISTORY",
+      "https://ulaanbaatar.mn/news-type/PLACE",
+      "https://ulaanbaatar.mn/news-type/ISSUE_REVIEW"
+    ],
+    "scanDate": "2026-11-28T06:50:14.522Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. Хуудасны тооны хязгаарт багтаагүй дотоод хуудсууд үлдсэн."
+  },
+  {
+    "id": "b21ca45f-abc6-48a5-9297-8aec36f11f8d",
+    "scanId": "7083f670-19e0-4100-99b2-3b429214d70d",
+    "organizationId": "ulaanbaatar-city",
+    "legalRequirementId": "human-resources",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://ulaanbaatar.mn/",
+      "https://ulaanbaatar.mn/search",
+      "https://ulaanbaatar.mn/government",
+      "https://ulaanbaatar.mn/http://tsag-agaar.mn",
+      "https://ulaanbaatar.mn/http://agaar.mn/index",
+      "https://ulaanbaatar.mn/https://www.facebook.com/niisleliinmedeee",
+      "https://ulaanbaatar.mn/https://twitter.com/MayorofUB",
+      "https://ulaanbaatar.mn/https://www.youtube.com/user/MongoliaUlaanbaatar/videos",
+      "https://ulaanbaatar.mn/https://252bi.digitalcity.mn/public/628?pkey=e4a2875b-fc0e-501d-a5a5-e655e75ff191",
+      "https://ulaanbaatar.mn/news-type/TIME_HISTORY",
+      "https://ulaanbaatar.mn/news-type/PLACE",
+      "https://ulaanbaatar.mn/news-type/ISSUE_REVIEW"
+    ],
+    "scanDate": "2026-11-28T06:50:14.522Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. Хуудасны тооны хязгаарт багтаагүй дотоод хуудсууд үлдсэн."
   }
 ]

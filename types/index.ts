@@ -12,7 +12,7 @@ export interface Organization {
   createdAt: string;
 }
 
-export type LegalVerificationStatus = "verified" | "requires_review" | "unverified";
+export type LegalVerificationStatus = "verified" | "requires_review" | "needs_review" | "unverified";
 
 export interface LegalFrameworkDocument {
   id: string;
@@ -195,6 +195,351 @@ export interface PdfAccessibilityResult {
   title?: string;
   publishedAt?: string;
   extractionError?: string;
+}
+
+export interface ExtractedPdfPage {
+  pageNumber: number;
+  text: string;
+}
+
+export type LegalDocumentExtractionStatus = "parsed" | "provided_text" | "ocr_required" | "unreadable" | "incomplete";
+
+export interface LegalLibraryDocument {
+  id: string;
+  title: string;
+  documentType: string;
+  recordOrigin?: "uploaded_pdf" | "provided_text";
+  version?: string | null;
+  notes?: string;
+  effectiveDate: string | null;
+  replacementDate: string | null;
+  sourceUrl: string | null;
+  verificationStatus: LegalVerificationStatus;
+  verificationNote: string;
+  originalFileName: string;
+  storedFileName: string;
+  fileSizeBytes: number;
+  uploadedAt: string;
+  pageCount: number;
+  extractedPageCount: number;
+  extractionStatus: LegalDocumentExtractionStatus;
+  extractionError?: string;
+  pages: ExtractedPdfPage[];
+}
+
+export type LegalProvisionKind = "chapter" | "article" | "section" | "clause" | "unclassified";
+
+export interface LegalProvision {
+  id: string;
+  legalDocumentId: string;
+  lawName?: string;
+  sourceUrl?: string | null;
+  effectiveFrom?: string | null;
+  effectiveTo?: string | null;
+  version?: string | null;
+  verificationStatus?: LegalVerificationStatus;
+  notes?: string;
+  provisionType: LegalProvisionKind;
+  chapterTitle?: string;
+  articleNumber?: string;
+  sectionNumber?: string;
+  clauseNumber?: string;
+  heading?: string;
+  pageNumbers: number[];
+  sourceText: string;
+}
+
+export type UploadedDocumentCategory =
+  | "contract"
+  | "audit_report"
+  | "procurement"
+  | "financial"
+  | "amendment"
+  | "appendix"
+  | "other";
+
+export type DocumentFactType =
+  | "party"
+  | "contract_number"
+  | "registration_number"
+  | "signing_date"
+  | "effective_date"
+  | "expiry_date"
+  | "contract_duration"
+  | "relevant_date"
+  | "amount"
+  | "obligation"
+  | "payment_condition"
+  | "delivery_schedule"
+  | "penalty"
+  | "liability"
+  | "termination"
+  | "extension"
+  | "approval"
+  | "supporting_document"
+  | "amendment";
+
+export interface DocumentFact {
+  id: string;
+  type: DocumentFactType;
+  value: string;
+  pageNumber: number;
+  exactText: string;
+  confidence: ConfidenceLevel;
+}
+
+export interface UploadedAnalysisDocument {
+  id: string;
+  title: string;
+  category: UploadedDocumentCategory;
+  originalFileName: string;
+  storedFileName: string;
+  fileSizeBytes: number;
+  uploadedAt: string;
+  pageCount: number;
+  extractedPageCount: number;
+  extractionStatus: LegalDocumentExtractionStatus;
+  extractionError?: string;
+  pages: ExtractedPdfPage[];
+  facts: DocumentFact[];
+}
+
+export type LegalComparisonStatus =
+  | "potential_violation"
+  | "possible_risk"
+  | "insufficient_evidence"
+  | "no_issue_detected"
+  | "unverified";
+
+export interface LegalProvisionCitation {
+  legalDocumentId: string;
+  title: string;
+  documentType: string;
+  sourceUrl: string | null;
+  effectiveDate: string | null;
+  provisionId: string;
+  provisionType: LegalProvisionKind;
+  articleNumber?: string;
+  sectionNumber?: string;
+  clauseNumber?: string;
+  pageNumbers: number[];
+  exactText: string;
+}
+
+export interface DocumentPassageCitation {
+  uploadedDocumentId: string;
+  originalFileName: string;
+  factId: string;
+  pageNumber: number;
+  exactText: string;
+}
+
+export interface LegalComparisonFinding {
+  id: string;
+  status: LegalComparisonStatus;
+  legalProvision: LegalProvisionCitation;
+  documentPassage: DocumentPassageCitation;
+  explanation: string;
+  missingEvidence: string[];
+  confidence: ConfidenceLevel;
+  humanLegalReviewRequired: true;
+}
+
+export interface LegalComparisonReport {
+  id: string;
+  uploadedDocumentId: string;
+  createdAt: string;
+  status: LegalComparisonStatus;
+  documentOverview: {
+    title: string;
+    category: UploadedDocumentCategory;
+    originalFileName: string;
+    pageCount: number;
+    extractionStatus: LegalDocumentExtractionStatus;
+  };
+  extractedFacts: DocumentFact[];
+  findings: LegalComparisonFinding[];
+  relevantLaws: LegalProvisionCitation[];
+  missingEvidence: string[];
+  verificationSteps: string[];
+  confidence: ConfidenceLevel;
+  limitations: string[];
+  humanLegalReviewRequired: true;
+}
+
+export type ContractLegalFindingStatus =
+  | "possible_risk"
+  | "potential_legal_violation"
+  | "insufficient_evidence"
+  | "unverified"
+  | "no_issue_identified";
+
+export type ContractAnalysisReportStatus = "completed" | "unverified" | "not_called";
+
+export type ContractRiskLevel = "low" | "medium" | "high";
+
+export interface ContractDateConfirmation {
+  date: string;
+  origin: "user_confirmed";
+}
+
+export interface ContractAnalysisEvidence {
+  id: string;
+  fact_type: DocumentFactType | "page_text";
+  page_number: number;
+  exact_text: string;
+}
+
+export interface ContractAnalysisLegalProvision {
+  id: string;
+  legal_document_id: string;
+  law_name: string;
+  article_number: string;
+  exact_legal_text: string;
+  legal_source_url: string;
+  record_origin: "uploaded_pdf" | "provided_text";
+  verification_status: LegalVerificationStatus;
+  effective_from: string | null;
+  effective_to: string | null;
+  version: string | null;
+  notes: string;
+  legal_effective_date: string | null;
+  legal_pdf_page: number | null;
+  applicable_event_date: string | null;
+}
+
+export interface ContractLegalAnalysisInput {
+  contract: {
+    id: string;
+    title: string;
+    original_file_name: string;
+    category: UploadedDocumentCategory;
+    page_count: number;
+    extracted_page_count: number;
+    extraction_status: LegalDocumentExtractionStatus;
+  };
+  confirmed_signing_date: ContractDateConfirmation | null;
+  event_dates: Array<{
+    fact_type: "signing_date" | "effective_date";
+    date: string;
+    page_number: number;
+    exact_text: string;
+  }>;
+  contract_evidence: ContractAnalysisEvidence[];
+  legal_provisions: ContractAnalysisLegalProvision[];
+  missing_evidence: string[];
+  limitations: string[];
+}
+
+export interface ContractLegalFindingDraft {
+  finding_title: string;
+  risk_level: ContractRiskLevel;
+  finding_status: ContractLegalFindingStatus;
+  explanation: string;
+  contract_evidence_id: string;
+  legal_provision_id: string;
+  legal_comparison_explanation: string;
+  required_additional_evidence: string[];
+  confidence: ConfidenceLevel;
+}
+
+export interface ContractLegalAnalysisModelResponse {
+  findings: ContractLegalFindingDraft[];
+  content_observations?: ContractLegalContentObservationDraft[];
+  content_risks?: ContractContentRiskDraft[];
+  missing_evidence: string[];
+  limitations: string[];
+  verification_steps: string[];
+}
+
+export interface ContractLegalContentObservationDraft {
+  title: string;
+  observation: string;
+  contract_evidence_id: string;
+  confidence: ConfidenceLevel;
+}
+
+export interface ContractLegalContentObservation extends ContractLegalContentObservationDraft {
+  contract_quote: string;
+  contract_page: number;
+}
+
+export type ContractContentRiskCategory =
+  | "duration_delivery_mismatch"
+  | "payment_ambiguity"
+  | "price_change_unclear"
+  | "extension_or_approval_unclear"
+  | "termination_unclear"
+  | "liability_or_penalty_unclear"
+  | "acceptance_delivery_unclear"
+  | "unbalanced_obligations"
+  | "amendment_inconsistency"
+  | "supporting_documents_missing"
+  | "conflicting_clauses"
+  | "other";
+
+export interface ContractContentRiskDraft {
+  finding_title: string;
+  risk_category: ContractContentRiskCategory;
+  risk_level: ContractRiskLevel;
+  explanation: string;
+  contract_evidence_ids: string[];
+  required_additional_evidence: string[];
+  confidence: ConfidenceLevel;
+}
+
+export interface ContractContentRisk extends ContractContentRiskDraft {
+  finding_status: "possible_risk";
+  contract_evidence: Array<{
+    id: string;
+    clause_number: string | null;
+    exact_text: string;
+    page_number: number;
+  }>;
+}
+
+export interface ContractLegalFinding extends ContractLegalFindingDraft {
+  contract_quote: string;
+  contract_page: number;
+  legal_document_id: string;
+  law_name: string;
+  article_number: string;
+  exact_legal_text: string;
+  legal_source_url: string;
+  legal_record_origin: "uploaded_pdf" | "provided_text";
+  legal_verification_status: LegalVerificationStatus;
+  legal_effective_from: string | null;
+  legal_effective_to: string | null;
+  legal_version: string | null;
+  legal_notes: string;
+  legal_effective_date: string | null;
+  legal_page: number | null;
+  applicable_event_date: string | null;
+  human_review_required: true;
+}
+
+export interface ContractLegalAnalysisReport {
+  id: string;
+  uploadedDocumentId: string;
+  createdAt: string;
+  provider: string;
+  document_title: string;
+  original_file_name: string;
+  document_category: UploadedDocumentCategory;
+  page_count: number;
+  status: ContractAnalysisReportStatus | ContractLegalFindingStatus;
+  ai_called?: boolean;
+  not_called_reason?: string | null;
+  confirmed_signing_date?: ContractDateConfirmation | null;
+  extracted_facts: DocumentFact[];
+  event_dates: ContractLegalAnalysisInput["event_dates"];
+  content_observations?: ContractLegalContentObservation[];
+  content_risks?: ContractContentRisk[];
+  findings: ContractLegalFinding[];
+  missing_evidence: string[];
+  limitations: string[];
+  verification_steps: string[];
+  human_review_required: true;
 }
 
 export interface ScannedLinkCheck {

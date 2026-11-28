@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import type { AiAnalysisInput } from "@/types";
+import type { AiAnalysisInput, ContractLegalAnalysisInput } from "@/types";
 import { executeAiAnalysis } from "@/lib/ai/analyzer";
 import { configureAiProvider } from "@/lib/ai/configuration";
 import { GeminiAnalysisProvider } from "@/lib/ai/gemini-provider";
@@ -41,6 +41,50 @@ const input: AiAnalysisInput = {
     publishedAt: "2026-05-01T00:00:00.000Z",
     observation: "Төсвийн түлхүүр үг таарсан",
   }],
+};
+
+const contractInput: ContractLegalAnalysisInput = {
+  contract: {
+    id: "contract-1",
+    title: "Туршилтын гэрээ",
+    original_file_name: "contract.pdf",
+    category: "contract",
+    page_count: 2,
+    extracted_page_count: 2,
+    extraction_status: "parsed",
+  },
+  confirmed_signing_date: null,
+  event_dates: [{
+    fact_type: "signing_date",
+    date: "2025-03-15T00:00:00.000Z",
+    page_number: 1,
+    exact_text: "Гэрээ байгуулсан огноо: 2025-03-15",
+  }],
+  contract_evidence: [{
+    id: "contract-evidence-1",
+    fact_type: "payment_condition",
+    page_number: 2,
+    exact_text: "Төлбөрийн нөхцөл: гүйцэтгэгч хугацаанд хүргэлт төлнө.",
+  }],
+  legal_provisions: [{
+    id: "provision-evidence-1",
+    legal_document_id: "law-1",
+    law_name: "Худалдан авах ажиллагааны тухай хууль",
+    article_number: "7",
+    exact_legal_text: "7 дугаар зүйл. Гүйцэтгэгч хугацаанд хүргэлтийн төлбөрийг авна.",
+    legal_source_url: "https://legalinfo.mn/law/123",
+    record_origin: "uploaded_pdf",
+    verification_status: "verified",
+    effective_from: "2020-01-01T00:00:00.000Z",
+    effective_to: null,
+    version: null,
+    notes: "Test fixture.",
+    legal_effective_date: "2020-01-01T00:00:00.000Z",
+    legal_pdf_page: 4,
+    applicable_event_date: "2025-03-15T00:00:00.000Z",
+  }],
+  missing_evidence: [],
+  limitations: [],
 };
 
 function validOutput(evidenceIds = ["evidence-1"]) {
@@ -116,6 +160,47 @@ test("Gemini provider parses its structured response without putting the API key
     });
   });
   assert.deepEqual(await provider.analyze(input), validOutput());
+});
+
+test("Gemini contract request receives exact, page-referenced evidence with a strict JSON schema", async () => {
+  const provider = new GeminiAnalysisProvider("test-key", async (_url, init) => {
+    const requestBody = JSON.parse(String(init?.body)) as {
+      contents?: Array<{ parts?: Array<{ text?: string }> }>;
+      generationConfig?: { responseMimeType?: string; responseSchema?: { required?: string[] } };
+    };
+    const submittedInput = JSON.parse(requestBody.contents?.[0]?.parts?.[0]?.text ?? "{}") as ContractLegalAnalysisInput;
+    assert.deepEqual(submittedInput.contract_evidence, contractInput.contract_evidence);
+    assert.deepEqual(submittedInput.legal_provisions, contractInput.legal_provisions);
+    assert.deepEqual(submittedInput.confirmed_signing_date, null);
+    assert.equal(requestBody.generationConfig?.responseMimeType, "application/json");
+    assert.ok(requestBody.generationConfig?.responseSchema?.required?.includes("findings"));
+    assert.ok(requestBody.generationConfig?.responseSchema?.required?.includes("content_risks"));
+    return Response.json({
+      candidates: [{
+        content: {
+          parts: [{
+            text: JSON.stringify({
+              content_observations: [],
+              content_risks: [],
+              findings: [],
+              missing_evidence: ["Хэрэгжилтийн баримтыг хуульчаар нягтлах."],
+              limitations: ["Зөвхөн өгсөн эхүүдийг харьцуулсан."],
+              verification_steps: ["Эх PDF-ийг хуудсаар тулгах."],
+            }),
+          }],
+        },
+      }],
+    });
+  });
+  const output = await provider.analyzeContract(contractInput);
+  assert.deepEqual(output, {
+    content_observations: [],
+    content_risks: [],
+    findings: [],
+    missing_evidence: ["Хэрэгжилтийн баримтыг хуульчаар нягтлах."],
+    limitations: ["Зөвхөн өгсөн эхүүдийг харьцуулсан."],
+    verification_steps: ["Эх PDF-ийг хуудсаар тулгах."],
+  });
 });
 
 test("Gemini error responses map model, credential, and rate-limit failures safely", async () => {

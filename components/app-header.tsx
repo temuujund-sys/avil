@@ -8,7 +8,10 @@ const titles: Record<string, string> = {
   "/organizations": "Байгууллагууд",
   "/scans": "Ил тод байдлын шалгалт",
   "/findings": "Илэрсэн зөрүү",
+  "/comparison": "Байгууллагын харьцуулалт",
   "/requirements": "Хуулийн шаардлага",
+  "/legal-library": "Хуулийн номын сан",
+  "/document-analysis": "Баримтын шинжилгээ",
   "/reports": "Тайлан",
 };
 

@@ -1,9 +1,16 @@
-import type { AiAnalysisInput } from "@/types";
+import type { AiAnalysisInput, ContractLegalAnalysisInput } from "@/types";
 
 export interface AiAnalysisProvider {
   readonly name: string;
   analyze(input: AiAnalysisInput): Promise<unknown>;
 }
+
+export interface ContractLegalAnalysisProvider {
+  readonly name: string;
+  analyzeContract(input: ContractLegalAnalysisInput): Promise<unknown>;
+}
+
+export type ConfiguredAiProvider = AiAnalysisProvider & ContractLegalAnalysisProvider;
 
 export interface AiProviderFailureDetails {
   httpStatus: number;
@@ -33,5 +40,5 @@ export class AiProviderError extends Error {
 }
 
 export type AiProviderConfiguration =
-  | { provider: AiAnalysisProvider; available: true }
+  | { provider: ConfiguredAiProvider; available: true }
   | { provider: null; available: false; reason: "disabled" | "missing_api_key" | "unsupported_provider" };

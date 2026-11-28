@@ -177,7 +177,7 @@ export function DashboardPage() {
             <div className="table-empty"><div className="empty-icon"><FileCheck2 size={20} /></div><strong>Бодит скангийн үр дүн алга</strong><span>Харьцуулалт дахь UNVERIFIED төлөв нь ажиглалт бус, шалгалт хүлээж буй шаардлагыг тэмдэглэнэ.</span></div>
           ) : (
             <div className="table-scroll"><table><thead><tr><th>БАЙГУУЛЛАГА</th><th>ШААРДЛАГА</th><th>ТӨЛӨВ</th><th>ОГНОО</th></tr></thead><tbody>
-              {recentFindings.slice(0, 5).map(({ finding, organization }) => <tr key={`${organization.id}-${finding.requirementId}`}><td>{organization.name}</td><td>{legalRequirements.find((requirement) => requirement.id === finding.requirementId)?.category ?? "Тодорхойлоогүй"}</td><td>{pilotFindingStatusLabels[finding.status]}</td><td>{finding.scanTimestamp ? new Date(finding.scanTimestamp).toLocaleDateString("mn-MN") : "Скан хийгдээгүй"}</td></tr>)}
+              {recentFindings.slice(0, 5).map(({ finding, organization }) => <tr key={`${organization.id}-${finding.requirementId}`}><td>{organization.name}</td><td>{legalRequirements.find((requirement) => requirement.id === finding.requirementId)?.category ?? "Тодорхойлоогүй"}</td><td><span className="status-pill status-neutral">{pilotFindingStatusLabels[finding.status]}</span></td><td>{finding.scanTimestamp ? new Date(finding.scanTimestamp).toLocaleDateString("mn-MN") : "Скан хийгдээгүй"}</td></tr>)}
             </tbody></table></div>
           )}
         </section>

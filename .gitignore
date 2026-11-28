@@ -20,6 +20,13 @@
 # production
 /build
 
+# uploaded and analyzed legal documents (local MVP storage)
+/data/uploads/
+/data/legal-library.json
+/data/uploaded-documents.json
+/data/document-comparisons.json
+/data/contract-legal-analyses.json
+
 # misc
 .DS_Store
 *.pem

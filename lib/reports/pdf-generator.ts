@@ -7,7 +7,7 @@ import {
   complianceSeverityLabels,
   findingStatusLabels,
 } from "@/lib/data";
-import type { ScanReport } from "@/types";
+import type { ContractLegalAnalysisReport, ScanReport } from "@/types";
 
 const projectRequire = createRequire(path.join(process.cwd(), "package.json"));
 const REGULAR_FONT = projectRequire.resolve("@expo-google-fonts/noto-sans/400Regular/NotoSans_400Regular.ttf");
@@ -303,6 +303,176 @@ export async function generateReportPdf(report: ScanReport): Promise<Buffer> {
   addSection(doc, "Техникийн хязгаарлалт ба баталгаажаагүй хэсэг");
   for (const limitation of report.limitations) addParagraph(doc, `- ${limitation}`, { indent: 8 });
   addParagraph(doc, "Тайлан нь автомат ажиглалтын бүртгэл бөгөөд хууль зүйн дүгнэлт, зөрчил, авлигын нотолгоо биш.", { size: 8 });
+
+  addPageNumbers(doc);
+  return collectPdf(doc);
+}
+
+const CONTRACT_FACT_LABELS: Record<ContractLegalAnalysisReport["extracted_facts"][number]["type"], string> = {
+  party: "Гэрээлэгч тал",
+  contract_number: "Гэрээний дугаар",
+  registration_number: "Бүртгэлийн дугаар",
+  signing_date: "Байгуулсан огноо",
+  effective_date: "Хүчин төгөлдөр огноо",
+  expiry_date: "Дуусах огноо",
+  contract_duration: "Гэрээний хугацаа",
+  relevant_date: "Холбогдох огноо",
+  amount: "Гэрээний дүн",
+  obligation: "Үүрэг",
+  payment_condition: "Төлбөрийн нөхцөл",
+  delivery_schedule: "Хүргэлт, гүйцэтгэл",
+  penalty: "Алданги, торгууль",
+  liability: "Хариуцлага",
+  termination: "Цуцлалт",
+  extension: "Хугацаа сунгалт",
+  approval: "Зөвшөөрөл, баталгаа",
+  supporting_document: "Дэмжих баримт",
+  amendment: "Нэмэлт, өөрчлөлт",
+};
+
+const CONTRACT_STATUS_LABELS: Record<ContractLegalAnalysisReport["status"], string> = {
+  completed: "Шинжилгээ дууссан",
+  not_called: "Gemini дуудагдаагүй",
+  possible_risk: "Болзошгүй эрсдэл",
+  potential_legal_violation: "Хүний эрх зүйн нягтлал шаардлагатай",
+  insufficient_evidence: "Нотолгоо хангалтгүй",
+  unverified: "Баталгаажаагүй",
+  no_issue_identified: "Энэ хүрээнд асуудал илрээгүй",
+};
+
+const CONTRACT_RISK_LABELS: Record<ContractLegalAnalysisReport["findings"][number]["risk_level"], string> = {
+  low: "Бага",
+  medium: "Дунд",
+  high: "Өндөр",
+};
+
+const CONTRACT_FINDING_STATUS_LABELS: Record<ContractLegalAnalysisReport["findings"][number]["finding_status"], string> = {
+  possible_risk: "Болзошгүй эрсдэл",
+  potential_legal_violation: "Хүний эрх зүйн нягтлал шаардлагатай",
+  insufficient_evidence: "Нотолгоо хангалтгүй",
+  unverified: "Баталгаажаагүй",
+  no_issue_identified: "Энэ хүрээнд асуудал илрээгүй",
+};
+
+const CONTRACT_CONTENT_RISK_CATEGORY_LABELS: Record<
+  NonNullable<ContractLegalAnalysisReport["content_risks"]>[number]["risk_category"],
+  string
+> = {
+  duration_delivery_mismatch: "Гэрээний хугацаа ба хүргэлтийн хуваарь",
+  payment_ambiguity: "Төлбөрийн нөхцөл",
+  price_change_unclear: "Үнийн өөрчлөлт",
+  extension_or_approval_unclear: "Сунгалт, зөвшөөрөл",
+  termination_unclear: "Гэрээ цуцлах нөхцөл",
+  liability_or_penalty_unclear: "Хариуцлага, алданги",
+  acceptance_delivery_unclear: "Хүргэлт, хүлээн авалт",
+  unbalanced_obligations: "Талуудын үүргийн тэнцвэр",
+  amendment_inconsistency: "Нэмэлт гэрээний өөрчлөлт",
+  supporting_documents_missing: "Дэмжих баримт",
+  conflicting_clauses: "Заалтуудын зөрүү",
+  other: "Бусад нөхцөл",
+};
+
+export async function generateContractAnalysisPdf(report: ContractLegalAnalysisReport): Promise<Buffer> {
+  const doc = new PDFDocument({
+    size: "A4",
+    bufferPages: true,
+    margins: { top: 46, right: 48, bottom: 46, left: 48 },
+    info: {
+      Title: `Гэрээний эрх зүйн шинжилгээ - ${report.document_title}`,
+      Author: "Transparency Gap AI",
+      CreationDate: new Date(report.createdAt),
+    },
+  });
+  doc.registerFont("NotoRegular", REGULAR_FONT);
+  doc.registerFont("NotoBold", BOLD_FONT);
+  doc.font("NotoRegular").fillColor("#1c2b3d");
+
+  drawText(doc, "TRANSPARENCY GAP AI", { fontName: "NotoBold", fontSize: 18 });
+  doc.moveDown(0.2);
+  drawText(doc, "Гэрээний эрх зүйн AI шинжилгээ", { fontName: "NotoBold", fontSize: 15 });
+  addParagraph(doc, `Тайлан үүсгэсэн: ${formatDate(report.createdAt)}`, { size: 8 });
+
+  addSection(doc, "Гэрээний тойм");
+  addParagraph(doc, `Гэрээ: ${report.document_title}`);
+  addParagraph(doc, `Эх PDF: ${report.original_file_name} | Хуудас: ${report.page_count}`);
+  addParagraph(doc, `Ерөнхий төлөв: ${CONTRACT_STATUS_LABELS[report.status]}`);
+  addParagraph(doc, `Шинжилгээний үйлчилгээ: ${report.provider}`);
+  addParagraph(doc, `Gemini дуудагдсан эсэх: ${report.ai_called ?? report.provider !== "not_called" ? "тийм" : "үгүй"}`);
+  if (report.not_called_reason) addParagraph(doc, `Дуудагдаагүй шалтгаан: ${report.not_called_reason}`);
+  for (const date of report.event_dates) {
+    addParagraph(doc, `${date.fact_type === "signing_date" ? "Байгуулсан" : "Хүчин төгөлдөр болсон"} огноо: ${date.date} | Хуудас ${date.page_number} | ${date.exact_text}`, { size: 8 });
+  }
+  if (report.confirmed_signing_date) {
+    addParagraph(doc, `Хэрэглэгч баталгаажуулсан гарын үсгийн огноо: ${report.confirmed_signing_date.date} | Эх: user_confirmed. PDF-ээс ялгасан огноо тусад нь хадгалагдсан.`, { size: 8 });
+  }
+
+  addSection(doc, "PDF-ээс ялгасан баримтууд");
+  if (report.extracted_facts.length === 0) {
+    addParagraph(doc, "Баталгаажуулж болох баримтын талбар автоматаар ялгараагүй.");
+  }
+  for (const fact of report.extracted_facts) {
+    addParagraph(doc, `${CONTRACT_FACT_LABELS[fact.type]} (хуудас ${fact.pageNumber}): ${fact.exactText}`, { size: 8 });
+  }
+
+  addSection(doc, "A. Гэрээний агуулгын ажиглалт");
+  if (!report.content_observations?.length) {
+    addParagraph(doc, "Хуудастай эх эшлэлд тулгуурласан агуулгын ажиглалт үүсээгүй.");
+  }
+  for (const observation of report.content_observations ?? []) {
+    addParagraph(doc, `${observation.title} | Итгэлцэл: ${observation.confidence}`);
+    addParagraph(doc, observation.observation);
+    addParagraph(doc, `Гэрээний яг эшлэл (хуудас ${observation.contract_page}): ${observation.contract_quote}`, { size: 8 });
+  }
+
+  addSection(doc, "B. Болзошгүй эрсдэл — шалгах сэжүүр болохоос зөрчлийн дүгнэлт биш");
+  if (!report.content_risks?.length) {
+    addParagraph(doc, "Эх PDF-ийн эшлэлээр баталгаажсан агуулгын эрсдэл үүсээгүй. Энэ нь гэрээнд асуудал байхгүй гэсэн баталгаа биш.");
+  }
+  for (const risk of report.content_risks ?? []) {
+    addSection(doc, `${CONTRACT_RISK_LABELS[risk.risk_level]} эрсдэл · ${risk.finding_title}`);
+    addParagraph(doc, `Төрөл: ${CONTRACT_CONTENT_RISK_CATEGORY_LABELS[risk.risk_category]} | Төлөв: Болзошгүй эрсдэл | Итгэлцэл: ${risk.confidence}`, { size: 8 });
+    addParagraph(doc, risk.explanation);
+    for (const evidence of risk.contract_evidence) {
+      addParagraph(doc, `Гэрээний заалт: ${evidence.clause_number ?? "эх эшлэлд дугаар тусгагдаагүй"} | Хуудас ${evidence.page_number}: ${evidence.exact_text}`, { size: 8 });
+    }
+    addParagraph(doc, `Шалгах шаардлагатай баримт: ${risk.required_additional_evidence.join("; ") || "Тодорхойлоогүй."}`);
+  }
+
+  addSection(doc, "C. Хуультай холбоотой эрсдэл");
+  if (report.findings.length === 0) {
+    addParagraph(doc, "Хадгалсан, хамааралтай хуулийн заалттай холбосон эрсдэл үүсээгүй. Энэ нь гэрээний агуулгын асуудал байхгүй гэсэн баталгаа биш.");
+  }
+  const orderedFindings = [...report.findings].sort((left, right) =>
+    ["high", "medium", "low"].indexOf(left.risk_level) - ["high", "medium", "low"].indexOf(right.risk_level),
+  );
+  for (const finding of orderedFindings) {
+    addSection(doc, `${CONTRACT_RISK_LABELS[finding.risk_level]} эрсдэл · ${finding.finding_title}`);
+    addParagraph(doc, `Төлөв: ${CONTRACT_FINDING_STATUS_LABELS[finding.finding_status]} | Итгэлцэл: ${finding.confidence} | Хүний нягтлал шаардлагатай: тийм`, { size: 8 });
+    addParagraph(doc, "Эрсдэлийн төрөл: Хуультай харьцуулах шаардлагатай.", { size: 8 });
+    addParagraph(doc, `Тайлбар: ${finding.explanation}`);
+    addParagraph(doc, `Гэрээний яг эшлэл (хуудас ${finding.contract_page}): ${finding.contract_quote}`);
+    addParagraph(doc, `Хууль: ${finding.law_name}, ${finding.article_number}-р зүйл. Баталгаажуулалт: ${finding.legal_verification_status}; хувилбар: ${finding.legal_version ?? "тодорхойгүй"}; хүчинтэй хугацаа: ${formatDate(finding.legal_effective_from ?? undefined)}–${formatDate(finding.legal_effective_to ?? undefined)}; үйл явдлын огноо: ${formatDate(finding.applicable_event_date ?? undefined)}; хуулийн PDF хуудас: ${finding.legal_page ?? "тодорхойгүй"}.`);
+    addParagraph(doc, `Яг хуулийн эх: ${finding.exact_legal_text}`);
+    addParagraph(doc, `Legalinfo эх сурвалж: ${finding.legal_source_url}`, { link: finding.legal_source_url, size: 8 });
+    if (finding.legal_notes) addParagraph(doc, `Эх сурвалжийн тэмдэглэл: ${finding.legal_notes}`, { size: 8 });
+    addParagraph(doc, `Харьцуулалтын тайлбар: ${finding.legal_comparison_explanation}`);
+    addParagraph(doc, `Нэмэлтээр шаардагдах нотолгоо: ${finding.required_additional_evidence.join("; ") || "Тодорхойлоогүй."}`);
+  }
+
+  addSection(doc, "D. Нотолгоо дутуу асуудал");
+  for (const item of report.missing_evidence) addParagraph(doc, `- ${item}`, { indent: 8 });
+
+  addSection(doc, "E. Шалгах шаардлагатай баримт, алхам");
+  const requiredChecks = [...new Set([
+    ...(report.content_risks ?? []).flatMap((risk) => risk.required_additional_evidence),
+    ...report.findings.flatMap((finding) => finding.required_additional_evidence),
+    ...report.verification_steps,
+  ])];
+  for (const item of requiredChecks) addParagraph(doc, `- ${item}`, { indent: 8 });
+
+  addSection(doc, "Хязгаарлалт");
+  for (const item of report.limitations) addParagraph(doc, `- ${item}`, { indent: 8 });
+  addParagraph(doc, "Энэ нь хүний эрх зүйн хяналт шаардсан туслах шинжилгээ бөгөөд хууль зүйн эцсийн дүгнэлт, зөрчил, авлигын нотолгоо биш.", { size: 8 });
 
   addPageNumbers(doc);
   return collectPdf(doc);

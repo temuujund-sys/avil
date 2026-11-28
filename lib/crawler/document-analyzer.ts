@@ -1,7 +1,15 @@
+import { createRequire } from "node:module";
+import path from "node:path";
+import { pathToFileURL } from "node:url";
 import { Worker } from "node:worker_threads";
-import { getDocument, OPS } from "pdfjs-dist/legacy/build/pdf.mjs";
+import { getDocument, GlobalWorkerOptions, OPS } from "pdfjs-dist/legacy/build/pdf.mjs";
 import { parseExplicitDate, parseExplicitPublishedDate } from "@/lib/crawler/publication-date";
-import type { PdfAccessibilityResult } from "@/types";
+import type { ExtractedPdfPage, PdfAccessibilityResult } from "@/types";
+
+const projectRequire = createRequire(path.join(process.cwd(), "package.json"));
+GlobalWorkerOptions.workerSrc = pathToFileURL(
+  projectRequire.resolve("pdfjs-dist/legacy/build/pdf.worker.mjs"),
+).href;
 
 const PDF_PROCESSING_TIMEOUT_MS = 3_500;
 const MAX_PDF_PAGES = 20;
@@ -21,6 +29,26 @@ const IMAGE_OPERATIONS = new Set<number>([
 ]);
 
 export type PdfAnalysis = PdfAccessibilityResult;
+
+export interface PdfPagesExtraction {
+  pages: ExtractedPdfPage[];
+  pageCount: number;
+  extractedPageCount: number;
+  textLength: number;
+  hasExtractableText: boolean;
+  hasImages: boolean;
+  likelyScanned: boolean;
+  truncated: boolean;
+  title?: string;
+  publishedAt?: string;
+  extractionError?: string;
+}
+
+export interface PdfPagesExtractionLimits {
+  maxPages?: number;
+  maxTextLength?: number;
+  timeoutMs?: number;
+}
 
 export interface SpreadsheetAnalysis {
   textLength: number;
@@ -136,6 +164,134 @@ export async function analyzePdf(data: Uint8Array): Promise<PdfAnalysis> {
   }
 
   return analysis ?? failedAnalysis("PDF задлалтын үр дүн үүссэнгүй.");
+}
+
+function emptyPdfPagesExtraction(error?: unknown): PdfPagesExtraction {
+  return {
+    pages: [],
+    pageCount: 0,
+    extractedPageCount: 0,
+    textLength: 0,
+    hasExtractableText: false,
+    hasImages: false,
+    likelyScanned: false,
+    truncated: false,
+    ...(error === undefined ? {} : { extractionError: describeError(error) }),
+  };
+}
+
+function extractPageText(items: unknown[]): { text: string; truncated: boolean } {
+  const lines: string[] = [];
+  let lineParts: string[] = [];
+  let itemCount = 0;
+  let truncated = false;
+
+  for (const item of items) {
+    if (typeof item !== "object" || item === null || !("str" in item) || typeof item.str !== "string") continue;
+    itemCount += 1;
+    if (itemCount > 20_000) {
+      truncated = true;
+      break;
+    }
+    if (item.str.trim()) lineParts.push(item.str);
+    if ("hasEOL" in item && item.hasEOL === true) {
+      if (lineParts.length > 0) lines.push(lineParts.join(" ").trim());
+      lineParts = [];
+    }
+  }
+  if (lineParts.length > 0) lines.push(lineParts.join(" ").trim());
+  return { text: lines.join("\n").trim(), truncated };
+}
+
+export async function extractPdfPages(
+  data: Uint8Array,
+  limits: PdfPagesExtractionLimits = {},
+): Promise<PdfPagesExtraction> {
+  const maxPages = Math.max(1, Math.floor(limits.maxPages ?? MAX_PDF_PAGES));
+  const maxTextLength = Math.max(1, Math.floor(limits.maxTextLength ?? 1_000_000));
+  const timeoutMs = Math.max(1, Math.floor(limits.timeoutMs ?? PDF_PROCESSING_TIMEOUT_MS));
+  let loadingTask: ReturnType<typeof getDocument>;
+  try {
+    loadingTask = getDocument({ data: new Uint8Array(data), verbosity: 0 });
+  } catch (error) {
+    return emptyPdfPagesExtraction(error);
+  }
+
+  let timeout: ReturnType<typeof setTimeout> | undefined;
+  let result: PdfPagesExtraction | undefined;
+  try {
+    const extraction = (async (): Promise<PdfPagesExtraction> => {
+      const document = await loadingTask.promise;
+      const pageCount = document.numPages;
+      const extractedPageCount = Math.min(pageCount, maxPages);
+      const pages: ExtractedPdfPage[] = [];
+      let textLength = 0;
+      let storedTextLength = 0;
+      let truncated = pageCount > maxPages;
+
+      for (let pageNumber = 1; pageNumber <= extractedPageCount; pageNumber += 1) {
+        const page = await document.getPage(pageNumber);
+        const extracted = extractPageText((await page.getTextContent()).items);
+        const remainingTextLength = Math.max(0, maxTextLength - storedTextLength);
+        const text = extracted.text.slice(0, remainingTextLength);
+        textLength += extracted.text.length;
+        storedTextLength += text.length;
+        if (text.length < extracted.text.length || extracted.truncated) truncated = true;
+        pages.push({ pageNumber, text });
+      }
+
+      let hasImages = false;
+      if (textLength === 0 && pageCount <= maxPages) {
+        for (let pageNumber = 1; pageNumber <= extractedPageCount; pageNumber += 1) {
+          const page = await document.getPage(pageNumber);
+          const operatorList = await page.getOperatorList();
+          if (operatorList.fnArray.some((operation) => IMAGE_OPERATIONS.has(operation))) {
+            hasImages = true;
+            break;
+          }
+        }
+      }
+
+      const metadata = await document.getMetadata();
+      const info = metadata.info as Record<string, unknown>;
+      const title = typeof info.Title === "string" ? info.Title.trim() || undefined : undefined;
+      const publishedAt = parseExplicitPublishedDate(pages.map((page) => page.text).join("\n").slice(0, 5_000));
+
+      return {
+        pages,
+        pageCount,
+        extractedPageCount,
+        textLength,
+        hasExtractableText: textLength > 0,
+        hasImages,
+        likelyScanned: textLength === 0 && hasImages,
+        truncated,
+        title,
+        publishedAt,
+      };
+    })();
+
+    const timeoutPromise = new Promise<never>((_, reject) => {
+      timeout = setTimeout(() => {
+        void loadingTask.destroy();
+        reject(new Error(`PDF задлах хугацаа ${timeoutMs} мс-ээс хэтэрлээ.`));
+      }, timeoutMs);
+    });
+    result = await Promise.race([extraction, timeoutPromise]);
+  } catch (error) {
+    result = emptyPdfPagesExtraction(error);
+  } finally {
+    if (timeout) clearTimeout(timeout);
+    try {
+      await loadingTask.destroy();
+    } catch (error) {
+      result = result
+        ? { ...result, extractionError: result.extractionError ?? `PDF боловсруулах нөөцийг чөлөөлж чадсангүй: ${describeError(error)}` }
+        : emptyPdfPagesExtraction(error);
+    }
+  }
+
+  return result ?? emptyPdfPagesExtraction("PDF задлалтын үр дүн үүссэнгүй.");
 }
 
 function isSpreadsheetAnalysis(value: unknown): value is SpreadsheetAnalysis {

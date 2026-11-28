@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import {
   Activity,
+  BookOpen,
   Building2,
   FileCheck2,
   FileText,
@@ -20,6 +21,8 @@ const navigation = [
   { label: "Илэрсэн зөрүү", href: "/findings", icon: Activity },
   { label: "Байгууллагын харьцуулалт", href: "/comparison", icon: GitCompareArrows },
   { label: "Хуулийн шаардлага", href: "/requirements", icon: FileCheck2 },
+  { label: "Хуулийн номын сан", href: "/legal-library", icon: BookOpen },
+  { label: "Баримтын шинжилгээ", href: "/document-analysis", icon: FileText },
   { label: "Тайлан", href: "/reports", icon: FileText },
 ];
 

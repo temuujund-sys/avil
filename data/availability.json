@@ -8,14 +8,6 @@
     "finalUrl": "https://moe.gov.mn/v2"
   },
   {
-    "organizationId": "ulaanbaatar-city",
-    "status": "available",
-    "requestedUrl": "https://ulaanbaatar.mn/",
-    "checkedAt": "2026-11-27T21:35:16.217Z",
-    "httpStatus": 200,
-    "finalUrl": "https://ulaanbaatar.mn/home"
-  },
-  {
     "organizationId": "energy-ministry",
     "status": "unverified",
     "requestedUrl": "https://energy.gov.mn/finance-transparency",
@@ -29,5 +21,13 @@
     "checkedAt": "2026-11-28T02:37:10.539Z",
     "httpStatus": 200,
     "finalUrl": "https://publicinvestment.gov.mn/"
+  },
+  {
+    "organizationId": "ulaanbaatar-city",
+    "status": "available",
+    "requestedUrl": "https://ulaanbaatar.mn/",
+    "checkedAt": "2026-11-28T06:50:13.228Z",
+    "httpStatus": 200,
+    "finalUrl": "https://ulaanbaatar.mn/home"
   }
 ]
