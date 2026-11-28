@@ -1,0 +1,2125 @@
+[
+  {
+    "id": "9ee46b92-8a12-4295-af8a-b4535ec4572a",
+    "scanId": "fff87a4e-b2a8-4033-ba7c-10ede79a4cd7",
+    "organizationId": "energy-ministry",
+    "legalRequirementId": "budget",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://energy.gov.mn/finance-transparency"
+    ],
+    "scanDate": "2026-11-27T21:24:59.152Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. robots.txt хүсэлт амжилтгүй: fetch failed: unable to verify the first certificate; if the root CA is installed locally, try running Node.js with --use-system-ca; сайт руу хүсэлт явуулаагүй."
+  },
+  {
+    "id": "0ab2517b-770c-4df5-8bd0-9ab4dd1e339d",
+    "scanId": "fff87a4e-b2a8-4033-ba7c-10ede79a4cd7",
+    "organizationId": "energy-ministry",
+    "legalRequirementId": "budget-execution",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://energy.gov.mn/finance-transparency"
+    ],
+    "scanDate": "2026-11-27T21:24:59.152Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. robots.txt хүсэлт амжилтгүй: fetch failed: unable to verify the first certificate; if the root CA is installed locally, try running Node.js with --use-system-ca; сайт руу хүсэлт явуулаагүй."
+  },
+  {
+    "id": "06cf3e6a-24e7-4a86-9aff-4d48d038f286",
+    "scanId": "fff87a4e-b2a8-4033-ba7c-10ede79a4cd7",
+    "organizationId": "energy-ministry",
+    "legalRequirementId": "financial-statements",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://energy.gov.mn/finance-transparency"
+    ],
+    "scanDate": "2026-11-27T21:24:59.152Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. robots.txt хүсэлт амжилтгүй: fetch failed: unable to verify the first certificate; if the root CA is installed locally, try running Node.js with --use-system-ca; сайт руу хүсэлт явуулаагүй."
+  },
+  {
+    "id": "e208b5b1-4211-40f8-ac93-15067191c66d",
+    "scanId": "fff87a4e-b2a8-4033-ba7c-10ede79a4cd7",
+    "organizationId": "energy-ministry",
+    "legalRequirementId": "audit-opinion",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://energy.gov.mn/finance-transparency"
+    ],
+    "scanDate": "2026-11-27T21:24:59.152Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. robots.txt хүсэлт амжилтгүй: fetch failed: unable to verify the first certificate; if the root CA is installed locally, try running Node.js with --use-system-ca; сайт руу хүсэлт явуулаагүй."
+  },
+  {
+    "id": "02aa3d8b-0746-4c28-9b93-b01023f4c629",
+    "scanId": "fff87a4e-b2a8-4033-ba7c-10ede79a4cd7",
+    "organizationId": "energy-ministry",
+    "legalRequirementId": "procurement",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://energy.gov.mn/finance-transparency"
+    ],
+    "scanDate": "2026-11-27T21:24:59.152Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. robots.txt хүсэлт амжилтгүй: fetch failed: unable to verify the first certificate; if the root CA is installed locally, try running Node.js with --use-system-ca; сайт руу хүсэлт явуулаагүй."
+  },
+  {
+    "id": "87b4d4cf-97e7-40ca-b2c7-efaa7cc992b5",
+    "scanId": "fff87a4e-b2a8-4033-ba7c-10ede79a4cd7",
+    "organizationId": "energy-ministry",
+    "legalRequirementId": "tenders",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://energy.gov.mn/finance-transparency"
+    ],
+    "scanDate": "2026-11-27T21:24:59.152Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. robots.txt хүсэлт амжилтгүй: fetch failed: unable to verify the first certificate; if the root CA is installed locally, try running Node.js with --use-system-ca; сайт руу хүсэлт явуулаагүй."
+  },
+  {
+    "id": "4d271d1d-a727-4165-9b56-8ca20c69d138",
+    "scanId": "fff87a4e-b2a8-4033-ba7c-10ede79a4cd7",
+    "organizationId": "energy-ministry",
+    "legalRequirementId": "income-expenses",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://energy.gov.mn/finance-transparency"
+    ],
+    "scanDate": "2026-11-27T21:24:59.152Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. robots.txt хүсэлт амжилтгүй: fetch failed: unable to verify the first certificate; if the root CA is installed locally, try running Node.js with --use-system-ca; сайт руу хүсэлт явуулаагүй."
+  },
+  {
+    "id": "a52b152a-07ab-48c1-b5e4-23eb23f1a19a",
+    "scanId": "fff87a4e-b2a8-4033-ba7c-10ede79a4cd7",
+    "organizationId": "energy-ministry",
+    "legalRequirementId": "glass-account",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://energy.gov.mn/finance-transparency"
+    ],
+    "scanDate": "2026-11-27T21:24:59.152Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. robots.txt хүсэлт амжилтгүй: fetch failed: unable to verify the first certificate; if the root CA is installed locally, try running Node.js with --use-system-ca; сайт руу хүсэлт явуулаагүй."
+  },
+  {
+    "id": "7da05962-a921-4d7d-9b18-d0b6d389833f",
+    "scanId": "fff87a4e-b2a8-4033-ba7c-10ede79a4cd7",
+    "organizationId": "energy-ministry",
+    "legalRequirementId": "activity-report",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://energy.gov.mn/finance-transparency"
+    ],
+    "scanDate": "2026-11-27T21:24:59.152Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. robots.txt хүсэлт амжилтгүй: fetch failed: unable to verify the first certificate; if the root CA is installed locally, try running Node.js with --use-system-ca; сайт руу хүсэлт явуулаагүй."
+  },
+  {
+    "id": "169f8134-2ea7-441d-87b1-52a9c0e0506c",
+    "scanId": "fff87a4e-b2a8-4033-ba7c-10ede79a4cd7",
+    "organizationId": "energy-ministry",
+    "legalRequirementId": "human-resources",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://energy.gov.mn/finance-transparency"
+    ],
+    "scanDate": "2026-11-27T21:24:59.152Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. robots.txt хүсэлт амжилтгүй: fetch failed: unable to verify the first certificate; if the root CA is installed locally, try running Node.js with --use-system-ca; сайт руу хүсэлт явуулаагүй."
+  },
+  {
+    "id": "b088d75d-ff0d-4a3f-842f-070df846e200",
+    "scanId": "03eb15d1-9e8c-4cad-b41c-c1954fb937f9",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "budget",
+    "status": "published",
+    "evidence": {
+      "id": "78070f50-c2a0-4dd0-a825-f18536035e8b",
+      "scanId": "03eb15d1-9e8c-4cad-b41c-c1954fb937f9",
+      "organizationId": "ministry-finance-pimis",
+      "requirementId": "budget",
+      "url": "https://publicinvestment.gov.mn/",
+      "pageTitle": "Монгол Улсын Сангийн Яам",
+      "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+      "capturedAt": "2026-11-27T21:35:37.997Z",
+      "snippet": "Батлагдсан төсөв, хэрэгжиж буй төслийн мэдээллийг Төсвийн Ерөнхийлөн Захирагч / Аймгаар харах боломжтой.",
+      "httpStatus": 200,
+      "extractionStatus": "manual_review",
+      "extractedTextLength": 66525,
+      "matchReasons": [
+        "Хуудасны текстэд “төсөв” илэрсэн.",
+        "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн.",
+        "Хуудасны текстэд “батлагдсан төсөв” илэрсэн."
+      ]
+    },
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency"
+    ],
+    "scanDate": "2026-11-27T21:35:37.997Z",
+    "explanation": "Түлхүүр үгийн хамааралтай агуулга олдсон. Энэ нь хуулийн шаардлагад нийцсэн эсэхийг дангаараа батлахгүй."
+  },
+  {
+    "id": "78c5d9e9-7109-499b-89b7-aa1500feac92",
+    "scanId": "03eb15d1-9e8c-4cad-b41c-c1954fb937f9",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "budget-execution",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "scanDate": "2026-11-27T21:35:37.997Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+  },
+  {
+    "id": "c0c6b753-b713-4c98-8ecd-f6c11f73eda4",
+    "scanId": "03eb15d1-9e8c-4cad-b41c-c1954fb937f9",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "financial-statements",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "scanDate": "2026-11-27T21:35:37.997Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+  },
+  {
+    "id": "a2eb21e1-85f7-4a15-8e00-280abd14c411",
+    "scanId": "03eb15d1-9e8c-4cad-b41c-c1954fb937f9",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "audit-opinion",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "scanDate": "2026-11-27T21:35:37.997Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+  },
+  {
+    "id": "01041077-b6e4-41a7-8701-74f4c79bc25f",
+    "scanId": "03eb15d1-9e8c-4cad-b41c-c1954fb937f9",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "procurement",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "scanDate": "2026-11-27T21:35:37.997Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+  },
+  {
+    "id": "f6836ef6-aaed-4c91-8cf0-7fb5376412a8",
+    "scanId": "03eb15d1-9e8c-4cad-b41c-c1954fb937f9",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "tenders",
+    "status": "published",
+    "evidence": {
+      "id": "aa9fbe46-e6fa-4967-b4bd-120d81c52abf",
+      "scanId": "03eb15d1-9e8c-4cad-b41c-c1954fb937f9",
+      "organizationId": "ministry-finance-pimis",
+      "requirementId": "tenders",
+      "url": "https://publicinvestment.gov.mn/",
+      "pageTitle": "Монгол Улсын Сангийн Яам",
+      "capturedAt": "2026-11-27T21:35:37.997Z",
+      "snippet": "Төслийн гэрээ, тендер, санхүүжилтийн явцын мэдээллийг ил тод харах боломжтой.",
+      "httpStatus": 200,
+      "matchReasons": [
+        "Хуудасны текстэд “тендер” илэрсэн."
+      ]
+    },
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/"
+    ],
+    "scanDate": "2026-11-27T21:35:37.997Z",
+    "explanation": "Түлхүүр үгийн хамааралтай агуулга олдсон. Энэ нь хуулийн шаардлагад нийцсэн эсэхийг дангаараа батлахгүй."
+  },
+  {
+    "id": "adcb1f53-40f6-4509-982d-bdb1a0dcb402",
+    "scanId": "03eb15d1-9e8c-4cad-b41c-c1954fb937f9",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "income-expenses",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "scanDate": "2026-11-27T21:35:37.997Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+  },
+  {
+    "id": "0556bbbd-72c2-4ce8-9a2c-97f5336c57e2",
+    "scanId": "03eb15d1-9e8c-4cad-b41c-c1954fb937f9",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "glass-account",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "scanDate": "2026-11-27T21:35:37.997Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+  },
+  {
+    "id": "0d8205ca-9f8b-44fb-a08d-696e757c1f07",
+    "scanId": "03eb15d1-9e8c-4cad-b41c-c1954fb937f9",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "activity-report",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "scanDate": "2026-11-27T21:35:37.997Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+  },
+  {
+    "id": "2cde107a-40ae-49fb-8f2c-c31283f90633",
+    "scanId": "03eb15d1-9e8c-4cad-b41c-c1954fb937f9",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "human-resources",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "scanDate": "2026-11-27T21:35:37.997Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+  },
+  {
+    "id": "4d04e6a5-dc8b-44fd-942b-ba4a44ed5e37",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "legalRequirementId": "budget",
+    "status": "published",
+    "evidence": {
+      "id": "2cb3e94e-a3f1-4a04-b120-39c01e6fe5da",
+      "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+      "organizationId": "ministry-education",
+      "requirementId": "budget",
+      "url": "https://moe.gov.mn/v2",
+      "pageTitle": "Нүүр хуудас | Боловсролын яам",
+      "capturedAt": "2026-11-27T21:35:50.351Z",
+      "snippet": "…улсан зөвлөмжСУДАЛГААНАСАН ТУРШИЙН БОЛОВСРОЛБодлого, чиглэл Сургалтын хөтөлбөрСургалт, үйл ажиллагааТөсөв, санхүүСалбарын төсвийн шинэчлэлТайлан мэдээИнфографикОрон нутагНийслэлХудалдан авах ажиллагааны төлөвлөгөөУлсын төсвийн хөрөнгө оруулалтГадаадын зээ…",
+      "httpStatus": 200,
+      "matchReasons": [
+        "Хуудасны текстэд “төсөв” илэрсэн."
+      ]
+    },
+    "sourceUrls": [
+      "https://moe.gov.mn/v2",
+      "https://moe.gov.mn/posts?category_id=11411",
+      "https://moe.gov.mn/posts?category_id=15265",
+      "https://moe.gov.mn/posts?category_id=11404",
+      "https://moe.gov.mn/posts?category_id=11423",
+      "https://moe.gov.mn/posts?category_id=12414",
+      "https://moe.gov.mn/il-tod",
+      "https://moe.gov.mn/posts?category_id=11410",
+      "https://moe.gov.mn/posts?category_id=28540",
+      "https://moe.gov.mn/posts?category_id=11392",
+      "https://moe.gov.mn/posts?category_id=12813",
+      "https://moe.gov.mn/posts?category_id=12814"
+    ],
+    "scanDate": "2026-11-27T21:35:50.351Z",
+    "explanation": "Түлхүүр үгийн хамааралтай агуулга олдсон. Энэ нь хуулийн шаардлагад нийцсэн эсэхийг дангаараа батлахгүй."
+  },
+  {
+    "id": "def3109e-5e7e-4476-8af3-c12e648453ce",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "legalRequirementId": "budget-execution",
+    "status": "published",
+    "evidence": {
+      "id": "a5ef7edd-0791-4a34-9077-569675b99671",
+      "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+      "organizationId": "ministry-education",
+      "requirementId": "budget-execution",
+      "url": "https://moe.gov.mn/v2",
+      "pageTitle": "Нүүр хуудас | Боловсролын яам",
+      "capturedAt": "2026-11-27T21:35:50.351Z",
+      "snippet": "Төрийн албан хаагчийн гүйцэтгэлийн тайлан",
+      "httpStatus": 200,
+      "matchReasons": [
+        "Хуудасны текстэд “гүйцэтгэлийн тайлан” илэрсэн.",
+        "Холбоосын нэр эсвэл файлын нэрд “гүйцэтгэлийн тайлан” илэрсэн."
+      ]
+    },
+    "sourceUrls": [
+      "https://moe.gov.mn/v2",
+      "https://moe.gov.mn/posts?category_id=11411",
+      "https://moe.gov.mn/posts?category_id=15265",
+      "https://moe.gov.mn/posts?category_id=11404",
+      "https://moe.gov.mn/posts?category_id=11423",
+      "https://moe.gov.mn/posts?category_id=12414",
+      "https://moe.gov.mn/il-tod",
+      "https://moe.gov.mn/posts?category_id=11410",
+      "https://moe.gov.mn/posts?category_id=28540",
+      "https://moe.gov.mn/posts?category_id=11392",
+      "https://moe.gov.mn/posts?category_id=12813",
+      "https://moe.gov.mn/posts?category_id=12814"
+    ],
+    "scanDate": "2026-11-27T21:35:50.351Z",
+    "explanation": "Түлхүүр үгийн хамааралтай агуулга олдсон. Энэ нь хуулийн шаардлагад нийцсэн эсэхийг дангаараа батлахгүй."
+  },
+  {
+    "id": "8ece8821-e06c-4d52-b81a-fffa84a5c839",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "legalRequirementId": "financial-statements",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://moe.gov.mn/v2",
+      "https://moe.gov.mn/posts?category_id=11411",
+      "https://moe.gov.mn/posts?category_id=15265",
+      "https://moe.gov.mn/posts?category_id=11404",
+      "https://moe.gov.mn/posts?category_id=11423",
+      "https://moe.gov.mn/posts?category_id=12414",
+      "https://moe.gov.mn/il-tod",
+      "https://moe.gov.mn/posts?category_id=11410",
+      "https://moe.gov.mn/posts?category_id=28540",
+      "https://moe.gov.mn/posts?category_id=11392",
+      "https://moe.gov.mn/posts?category_id=12813",
+      "https://moe.gov.mn/posts?category_id=12814"
+    ],
+    "scanDate": "2026-11-27T21:35:50.351Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. Хуудасны тооны хязгаарт багтаагүй дотоод хуудсууд үлдсэн."
+  },
+  {
+    "id": "50c9ef91-e859-44a7-8a48-4e3fbbff5c5b",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "legalRequirementId": "audit-opinion",
+    "status": "published",
+    "evidence": {
+      "id": "e41ddbb6-44c5-4458-9170-bb3287261d9a",
+      "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+      "organizationId": "ministry-education",
+      "requirementId": "audit-opinion",
+      "url": "https://moe.gov.mn/v2",
+      "pageTitle": "Нүүр хуудас | Боловсролын яам",
+      "capturedAt": "2026-11-27T21:35:50.351Z",
+      "snippet": "Хяналт-шинжилгээ, үнэлгээ, дотоод аудитын тайлан, дүгнэлт",
+      "httpStatus": 200,
+      "matchReasons": [
+        "Хуудасны текстэд “аудитын тайлан” илэрсэн.",
+        "Холбоосын нэр эсвэл файлын нэрд “аудитын тайлан” илэрсэн.",
+        "Хуудасны текстэд “аудит” илэрсэн.",
+        "Холбоосын нэр эсвэл файлын нэрд “аудит” илэрсэн."
+      ]
+    },
+    "sourceUrls": [
+      "https://moe.gov.mn/v2",
+      "https://moe.gov.mn/posts?category_id=11411",
+      "https://moe.gov.mn/posts?category_id=15265",
+      "https://moe.gov.mn/posts?category_id=11404",
+      "https://moe.gov.mn/posts?category_id=11423",
+      "https://moe.gov.mn/posts?category_id=12414",
+      "https://moe.gov.mn/il-tod",
+      "https://moe.gov.mn/posts?category_id=11410",
+      "https://moe.gov.mn/posts?category_id=28540",
+      "https://moe.gov.mn/posts?category_id=11392",
+      "https://moe.gov.mn/posts?category_id=12813",
+      "https://moe.gov.mn/posts?category_id=12814"
+    ],
+    "scanDate": "2026-11-27T21:35:50.351Z",
+    "explanation": "Түлхүүр үгийн хамааралтай агуулга олдсон. Энэ нь хуулийн шаардлагад нийцсэн эсэхийг дангаараа батлахгүй."
+  },
+  {
+    "id": "52336c6e-1053-4efc-a3f3-d1215e370e0c",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "legalRequirementId": "procurement",
+    "status": "published",
+    "evidence": {
+      "id": "f5eb0a8b-32bb-48a3-bf83-958565a9b138",
+      "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+      "organizationId": "ministry-education",
+      "requirementId": "procurement",
+      "url": "https://moe.gov.mn/v2",
+      "pageTitle": "Нүүр хуудас | Боловсролын яам",
+      "capturedAt": "2026-11-27T21:35:50.351Z",
+      "snippet": "Худалдан авах ажиллагааны төлөвлөгөө",
+      "httpStatus": 200,
+      "matchReasons": [
+        "Хуудасны текстэд “худалдан авах ажиллагаа” илэрсэн.",
+        "Холбоосын нэр эсвэл файлын нэрд “худалдан авах ажиллагаа” илэрсэн."
+      ]
+    },
+    "sourceUrls": [
+      "https://moe.gov.mn/v2",
+      "https://moe.gov.mn/posts?category_id=11411",
+      "https://moe.gov.mn/posts?category_id=15265",
+      "https://moe.gov.mn/posts?category_id=11404",
+      "https://moe.gov.mn/posts?category_id=11423",
+      "https://moe.gov.mn/posts?category_id=12414",
+      "https://moe.gov.mn/il-tod",
+      "https://moe.gov.mn/posts?category_id=11410",
+      "https://moe.gov.mn/posts?category_id=28540",
+      "https://moe.gov.mn/posts?category_id=11392",
+      "https://moe.gov.mn/posts?category_id=12813",
+      "https://moe.gov.mn/posts?category_id=12814"
+    ],
+    "scanDate": "2026-11-27T21:35:50.351Z",
+    "explanation": "Түлхүүр үгийн хамааралтай агуулга олдсон. Энэ нь хуулийн шаардлагад нийцсэн эсэхийг дангаараа батлахгүй."
+  },
+  {
+    "id": "e8ad6cfb-6129-42a1-9ffe-7b55fd5149d2",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "legalRequirementId": "tenders",
+    "status": "published",
+    "evidence": {
+      "id": "5370330c-9035-4cb4-840e-769e39983af0",
+      "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+      "organizationId": "ministry-education",
+      "requirementId": "tenders",
+      "url": "https://moe.gov.mn/v2",
+      "pageTitle": "Нүүр хуудас | Боловсролын яам",
+      "capturedAt": "2026-11-27T21:35:50.351Z",
+      "snippet": "Тендерийн урилга",
+      "httpStatus": 200,
+      "matchReasons": [
+        "Хуудасны текстэд “тендер” илэрсэн.",
+        "Холбоосын нэр эсвэл файлын нэрд “тендер” илэрсэн.",
+        "Хуудасны текстэд “тендерийн урилга” илэрсэн.",
+        "Холбоосын нэр эсвэл файлын нэрд “тендерийн урилга” илэрсэн.",
+        "Хуудасны текстэд “тендерийн үр дүн” илэрсэн.",
+        "Холбоосын нэр эсвэл файлын нэрд “тендерийн үр дүн” илэрсэн."
+      ]
+    },
+    "sourceUrls": [
+      "https://moe.gov.mn/v2",
+      "https://moe.gov.mn/posts?category_id=11411",
+      "https://moe.gov.mn/posts?category_id=15265",
+      "https://moe.gov.mn/posts?category_id=11404",
+      "https://moe.gov.mn/posts?category_id=11423",
+      "https://moe.gov.mn/posts?category_id=12414",
+      "https://moe.gov.mn/il-tod",
+      "https://moe.gov.mn/posts?category_id=11410",
+      "https://moe.gov.mn/posts?category_id=28540",
+      "https://moe.gov.mn/posts?category_id=11392",
+      "https://moe.gov.mn/posts?category_id=12813",
+      "https://moe.gov.mn/posts?category_id=12814"
+    ],
+    "scanDate": "2026-11-27T21:35:50.351Z",
+    "explanation": "Түлхүүр үгийн хамааралтай агуулга олдсон. Энэ нь хуулийн шаардлагад нийцсэн эсэхийг дангаараа батлахгүй."
+  },
+  {
+    "id": "c3c9f045-2ef5-4a48-b6dc-13d6efc2093e",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "legalRequirementId": "income-expenses",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://moe.gov.mn/v2",
+      "https://moe.gov.mn/posts?category_id=11411",
+      "https://moe.gov.mn/posts?category_id=15265",
+      "https://moe.gov.mn/posts?category_id=11404",
+      "https://moe.gov.mn/posts?category_id=11423",
+      "https://moe.gov.mn/posts?category_id=12414",
+      "https://moe.gov.mn/il-tod",
+      "https://moe.gov.mn/posts?category_id=11410",
+      "https://moe.gov.mn/posts?category_id=28540",
+      "https://moe.gov.mn/posts?category_id=11392",
+      "https://moe.gov.mn/posts?category_id=12813",
+      "https://moe.gov.mn/posts?category_id=12814"
+    ],
+    "scanDate": "2026-11-27T21:35:50.351Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. Хуудасны тооны хязгаарт багтаагүй дотоод хуудсууд үлдсэн."
+  },
+  {
+    "id": "af01c802-9096-4134-b3c2-569a56dafc28",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "legalRequirementId": "glass-account",
+    "status": "published",
+    "evidence": {
+      "id": "e41c37c5-a90a-4e5f-8de6-da47744fe777",
+      "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+      "organizationId": "ministry-education",
+      "requirementId": "glass-account",
+      "url": "https://moe.gov.mn/v2",
+      "pageTitle": "Нүүр хуудас | Боловсролын яам",
+      "capturedAt": "2026-11-27T21:35:50.351Z",
+      "snippet": "…урьдчилан сэргийлэх төлөвлөгөөний тайланЗөвлөмж, гарын авлагаУрьдчилан сэргийлэх, соён гэгээрүүлэх Шилэн дансТөсвийн ерөнхийлөн захирагчТөсвийн шууд захирагчТөрийн болон албаны нууцЖендэр 11-11 ТӨВE-ZASAGИЛГЭЭЛТ-2100 Facebook Twitter Youtube card яамны тухайС…",
+      "httpStatus": 200,
+      "matchReasons": [
+        "Хуудасны текстэд “шилэн данс” илэрсэн."
+      ]
+    },
+    "sourceUrls": [
+      "https://moe.gov.mn/v2",
+      "https://moe.gov.mn/posts?category_id=11411",
+      "https://moe.gov.mn/posts?category_id=15265",
+      "https://moe.gov.mn/posts?category_id=11404",
+      "https://moe.gov.mn/posts?category_id=11423",
+      "https://moe.gov.mn/posts?category_id=12414",
+      "https://moe.gov.mn/il-tod",
+      "https://moe.gov.mn/posts?category_id=11410",
+      "https://moe.gov.mn/posts?category_id=28540",
+      "https://moe.gov.mn/posts?category_id=11392",
+      "https://moe.gov.mn/posts?category_id=12813",
+      "https://moe.gov.mn/posts?category_id=12814"
+    ],
+    "scanDate": "2026-11-27T21:35:50.351Z",
+    "explanation": "Түлхүүр үгийн хамааралтай агуулга олдсон. Энэ нь хуулийн шаардлагад нийцсэн эсэхийг дангаараа батлахгүй."
+  },
+  {
+    "id": "7877a180-ccb9-4d82-808f-588968cd32e2",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "legalRequirementId": "activity-report",
+    "status": "published",
+    "evidence": {
+      "id": "3d7fff15-5c98-4aeb-9bf4-5c6db0c15aaa",
+      "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+      "organizationId": "ministry-education",
+      "requirementId": "activity-report",
+      "url": "https://moe.gov.mn/v2",
+      "pageTitle": "Нүүр хуудас | Боловсролын яам",
+      "capturedAt": "2026-11-27T21:35:50.351Z",
+      "snippet": "Хяналт-шинжилгээ, үнэлгээ, дотоод аудитын тайлан, дүгнэлт",
+      "httpStatus": 200,
+      "matchReasons": [
+        "Хуудасны текстэд “хяналт-шинжилгээ” илэрсэн.",
+        "Холбоосын нэр эсвэл файлын нэрд “хяналт-шинжилгээ” илэрсэн.",
+        "Хуудасны текстэд “дотоод аудит” илэрсэн.",
+        "Холбоосын нэр эсвэл файлын нэрд “дотоод аудит” илэрсэн."
+      ]
+    },
+    "sourceUrls": [
+      "https://moe.gov.mn/v2",
+      "https://moe.gov.mn/posts?category_id=11411",
+      "https://moe.gov.mn/posts?category_id=15265",
+      "https://moe.gov.mn/posts?category_id=11404",
+      "https://moe.gov.mn/posts?category_id=11423",
+      "https://moe.gov.mn/posts?category_id=12414",
+      "https://moe.gov.mn/il-tod",
+      "https://moe.gov.mn/posts?category_id=11410",
+      "https://moe.gov.mn/posts?category_id=28540",
+      "https://moe.gov.mn/posts?category_id=11392",
+      "https://moe.gov.mn/posts?category_id=12813",
+      "https://moe.gov.mn/posts?category_id=12814"
+    ],
+    "scanDate": "2026-11-27T21:35:50.351Z",
+    "explanation": "Түлхүүр үгийн хамааралтай агуулга олдсон. Энэ нь хуулийн шаардлагад нийцсэн эсэхийг дангаараа батлахгүй."
+  },
+  {
+    "id": "a5e491b2-7705-493d-b9ed-077a9f87eea7",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "legalRequirementId": "human-resources",
+    "status": "published",
+    "evidence": {
+      "id": "4b983fd3-b9bb-4e1d-bc32-3c45e868416d",
+      "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+      "organizationId": "ministry-education",
+      "requirementId": "human-resources",
+      "url": "https://moe.gov.mn/v2",
+      "pageTitle": "Нүүр хуудас | Боловсролын яам",
+      "capturedAt": "2026-11-27T21:35:50.351Z",
+      "snippet": "Хүний нөөц",
+      "httpStatus": 200,
+      "matchReasons": [
+        "Хуудасны текстэд “хүний нөөц” илэрсэн.",
+        "Холбоосын нэр эсвэл файлын нэрд “хүний нөөц” илэрсэн.",
+        "Хуудасны текстэд “сул орон тоо” илэрсэн.",
+        "Холбоосын нэр эсвэл файлын нэрд “сул орон тоо” илэрсэн.",
+        "Хуудасны текстэд “сонгон шалгаруулалт” илэрсэн.",
+        "Холбоосын нэр эсвэл файлын нэрд “сонгон шалгаруулалт” илэрсэн."
+      ]
+    },
+    "sourceUrls": [
+      "https://moe.gov.mn/v2",
+      "https://moe.gov.mn/posts?category_id=11411",
+      "https://moe.gov.mn/posts?category_id=15265",
+      "https://moe.gov.mn/posts?category_id=11404",
+      "https://moe.gov.mn/posts?category_id=11423",
+      "https://moe.gov.mn/posts?category_id=12414",
+      "https://moe.gov.mn/il-tod",
+      "https://moe.gov.mn/posts?category_id=11410",
+      "https://moe.gov.mn/posts?category_id=28540",
+      "https://moe.gov.mn/posts?category_id=11392",
+      "https://moe.gov.mn/posts?category_id=12813",
+      "https://moe.gov.mn/posts?category_id=12814"
+    ],
+    "scanDate": "2026-11-27T21:35:50.351Z",
+    "explanation": "Түлхүүр үгийн хамааралтай агуулга олдсон. Энэ нь хуулийн шаардлагад нийцсэн эсэхийг дангаараа батлахгүй."
+  },
+  {
+    "id": "f4ba2d27-ea97-4628-b25e-67d48d32aef2",
+    "scanId": "739b67a7-a800-4dc5-8ed9-2fc6d4034224",
+    "organizationId": "ulaanbaatar-city",
+    "legalRequirementId": "budget",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://ulaanbaatar.mn/",
+      "https://ulaanbaatar.mn/search",
+      "https://ulaanbaatar.mn/government",
+      "https://ulaanbaatar.mn/http://tsag-agaar.mn",
+      "https://ulaanbaatar.mn/http://agaar.mn/index",
+      "https://ulaanbaatar.mn/https://www.facebook.com/niisleliinmedeee",
+      "https://ulaanbaatar.mn/https://twitter.com/MayorofUB",
+      "https://ulaanbaatar.mn/https://www.youtube.com/user/MongoliaUlaanbaatar/videos",
+      "https://ulaanbaatar.mn/https://252bi.digitalcity.mn/public/628?pkey=e4a2875b-fc0e-501d-a5a5-e655e75ff191",
+      "https://ulaanbaatar.mn/news-type/TIME_HISTORY",
+      "https://ulaanbaatar.mn/news-type/PLACE",
+      "https://ulaanbaatar.mn/news-type/ISSUE_REVIEW"
+    ],
+    "scanDate": "2026-11-27T21:35:52.195Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. Хуудасны тооны хязгаарт багтаагүй дотоод хуудсууд үлдсэн."
+  },
+  {
+    "id": "9f977cb6-178f-4360-9af6-a5c52092463e",
+    "scanId": "739b67a7-a800-4dc5-8ed9-2fc6d4034224",
+    "organizationId": "ulaanbaatar-city",
+    "legalRequirementId": "budget-execution",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://ulaanbaatar.mn/",
+      "https://ulaanbaatar.mn/search",
+      "https://ulaanbaatar.mn/government",
+      "https://ulaanbaatar.mn/http://tsag-agaar.mn",
+      "https://ulaanbaatar.mn/http://agaar.mn/index",
+      "https://ulaanbaatar.mn/https://www.facebook.com/niisleliinmedeee",
+      "https://ulaanbaatar.mn/https://twitter.com/MayorofUB",
+      "https://ulaanbaatar.mn/https://www.youtube.com/user/MongoliaUlaanbaatar/videos",
+      "https://ulaanbaatar.mn/https://252bi.digitalcity.mn/public/628?pkey=e4a2875b-fc0e-501d-a5a5-e655e75ff191",
+      "https://ulaanbaatar.mn/news-type/TIME_HISTORY",
+      "https://ulaanbaatar.mn/news-type/PLACE",
+      "https://ulaanbaatar.mn/news-type/ISSUE_REVIEW"
+    ],
+    "scanDate": "2026-11-27T21:35:52.195Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. Хуудасны тооны хязгаарт багтаагүй дотоод хуудсууд үлдсэн."
+  },
+  {
+    "id": "27e4ebdf-6ce8-49a8-9e13-04e7a4013278",
+    "scanId": "739b67a7-a800-4dc5-8ed9-2fc6d4034224",
+    "organizationId": "ulaanbaatar-city",
+    "legalRequirementId": "financial-statements",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://ulaanbaatar.mn/",
+      "https://ulaanbaatar.mn/search",
+      "https://ulaanbaatar.mn/government",
+      "https://ulaanbaatar.mn/http://tsag-agaar.mn",
+      "https://ulaanbaatar.mn/http://agaar.mn/index",
+      "https://ulaanbaatar.mn/https://www.facebook.com/niisleliinmedeee",
+      "https://ulaanbaatar.mn/https://twitter.com/MayorofUB",
+      "https://ulaanbaatar.mn/https://www.youtube.com/user/MongoliaUlaanbaatar/videos",
+      "https://ulaanbaatar.mn/https://252bi.digitalcity.mn/public/628?pkey=e4a2875b-fc0e-501d-a5a5-e655e75ff191",
+      "https://ulaanbaatar.mn/news-type/TIME_HISTORY",
+      "https://ulaanbaatar.mn/news-type/PLACE",
+      "https://ulaanbaatar.mn/news-type/ISSUE_REVIEW"
+    ],
+    "scanDate": "2026-11-27T21:35:52.195Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. Хуудасны тооны хязгаарт багтаагүй дотоод хуудсууд үлдсэн."
+  },
+  {
+    "id": "bb765175-ca11-488d-940e-98249db3ca15",
+    "scanId": "739b67a7-a800-4dc5-8ed9-2fc6d4034224",
+    "organizationId": "ulaanbaatar-city",
+    "legalRequirementId": "audit-opinion",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://ulaanbaatar.mn/",
+      "https://ulaanbaatar.mn/search",
+      "https://ulaanbaatar.mn/government",
+      "https://ulaanbaatar.mn/http://tsag-agaar.mn",
+      "https://ulaanbaatar.mn/http://agaar.mn/index",
+      "https://ulaanbaatar.mn/https://www.facebook.com/niisleliinmedeee",
+      "https://ulaanbaatar.mn/https://twitter.com/MayorofUB",
+      "https://ulaanbaatar.mn/https://www.youtube.com/user/MongoliaUlaanbaatar/videos",
+      "https://ulaanbaatar.mn/https://252bi.digitalcity.mn/public/628?pkey=e4a2875b-fc0e-501d-a5a5-e655e75ff191",
+      "https://ulaanbaatar.mn/news-type/TIME_HISTORY",
+      "https://ulaanbaatar.mn/news-type/PLACE",
+      "https://ulaanbaatar.mn/news-type/ISSUE_REVIEW"
+    ],
+    "scanDate": "2026-11-27T21:35:52.195Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. Хуудасны тооны хязгаарт багтаагүй дотоод хуудсууд үлдсэн."
+  },
+  {
+    "id": "9f69bc04-a3ad-4f84-8b3e-b142f8fbc683",
+    "scanId": "739b67a7-a800-4dc5-8ed9-2fc6d4034224",
+    "organizationId": "ulaanbaatar-city",
+    "legalRequirementId": "procurement",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://ulaanbaatar.mn/",
+      "https://ulaanbaatar.mn/search",
+      "https://ulaanbaatar.mn/government",
+      "https://ulaanbaatar.mn/http://tsag-agaar.mn",
+      "https://ulaanbaatar.mn/http://agaar.mn/index",
+      "https://ulaanbaatar.mn/https://www.facebook.com/niisleliinmedeee",
+      "https://ulaanbaatar.mn/https://twitter.com/MayorofUB",
+      "https://ulaanbaatar.mn/https://www.youtube.com/user/MongoliaUlaanbaatar/videos",
+      "https://ulaanbaatar.mn/https://252bi.digitalcity.mn/public/628?pkey=e4a2875b-fc0e-501d-a5a5-e655e75ff191",
+      "https://ulaanbaatar.mn/news-type/TIME_HISTORY",
+      "https://ulaanbaatar.mn/news-type/PLACE",
+      "https://ulaanbaatar.mn/news-type/ISSUE_REVIEW"
+    ],
+    "scanDate": "2026-11-27T21:35:52.195Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. Хуудасны тооны хязгаарт багтаагүй дотоод хуудсууд үлдсэн."
+  },
+  {
+    "id": "39166961-b6f4-4fd7-841b-7ffe4e98d847",
+    "scanId": "739b67a7-a800-4dc5-8ed9-2fc6d4034224",
+    "organizationId": "ulaanbaatar-city",
+    "legalRequirementId": "tenders",
+    "status": "published",
+    "evidence": {
+      "id": "f985d5e3-18ac-4775-b17b-64aa4a4b5801",
+      "scanId": "739b67a7-a800-4dc5-8ed9-2fc6d4034224",
+      "organizationId": "ulaanbaatar-city",
+      "requirementId": "tenders",
+      "url": "https://ulaanbaatar.mn/home",
+      "pageTitle": "Улаанбаатар хот",
+      "capturedAt": "2026-11-27T21:35:52.195Z",
+      "snippet": "…Хамгийн их авсан үйлчилгээҮйлчилгээнүүдУлаанбаатар хотын СтатистикНийслэлийн шуурхайТогтоол захирамжТендерДэлгэрэнгүй Цахим системүүдНийслэлийн нутгийн захиргааны байгууллагуудаас үзүүлж байгаа төрийн үйлчилгээнд мэдээллийн технологийн ухаалаг шийдлүүдийг…",
+      "httpStatus": 200,
+      "matchReasons": [
+        "Дэд гарчигт “тендер” илэрсэн."
+      ]
+    },
+    "sourceUrls": [
+      "https://ulaanbaatar.mn/home"
+    ],
+    "scanDate": "2026-11-27T21:35:52.195Z",
+    "explanation": "Түлхүүр үгийн хамааралтай агуулга олдсон. Энэ нь хуулийн шаардлагад нийцсэн эсэхийг дангаараа батлахгүй."
+  },
+  {
+    "id": "70f7c095-faf5-4a85-bfcd-7bbee4af31a6",
+    "scanId": "739b67a7-a800-4dc5-8ed9-2fc6d4034224",
+    "organizationId": "ulaanbaatar-city",
+    "legalRequirementId": "income-expenses",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://ulaanbaatar.mn/",
+      "https://ulaanbaatar.mn/search",
+      "https://ulaanbaatar.mn/government",
+      "https://ulaanbaatar.mn/http://tsag-agaar.mn",
+      "https://ulaanbaatar.mn/http://agaar.mn/index",
+      "https://ulaanbaatar.mn/https://www.facebook.com/niisleliinmedeee",
+      "https://ulaanbaatar.mn/https://twitter.com/MayorofUB",
+      "https://ulaanbaatar.mn/https://www.youtube.com/user/MongoliaUlaanbaatar/videos",
+      "https://ulaanbaatar.mn/https://252bi.digitalcity.mn/public/628?pkey=e4a2875b-fc0e-501d-a5a5-e655e75ff191",
+      "https://ulaanbaatar.mn/news-type/TIME_HISTORY",
+      "https://ulaanbaatar.mn/news-type/PLACE",
+      "https://ulaanbaatar.mn/news-type/ISSUE_REVIEW"
+    ],
+    "scanDate": "2026-11-27T21:35:52.195Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. Хуудасны тооны хязгаарт багтаагүй дотоод хуудсууд үлдсэн."
+  },
+  {
+    "id": "6d6ca5e0-e28a-4ccf-a0d1-ce1349d321f1",
+    "scanId": "739b67a7-a800-4dc5-8ed9-2fc6d4034224",
+    "organizationId": "ulaanbaatar-city",
+    "legalRequirementId": "glass-account",
+    "status": "published",
+    "evidence": {
+      "id": "82025b58-7f08-429c-9320-952801db3e5d",
+      "scanId": "739b67a7-a800-4dc5-8ed9-2fc6d4034224",
+      "organizationId": "ulaanbaatar-city",
+      "requirementId": "glass-account",
+      "url": "https://ulaanbaatar.mn/home",
+      "pageTitle": "Улаанбаатар хот",
+      "capturedAt": "2026-11-27T21:35:52.195Z",
+      "snippet": "…, мэдээлэл ···24 Мега төсөл ···Захирамж шийдвэр ···Харьяа байгууллагууд···Aвлигын эсрэг шинэтгэл ···Шилэн данс ···Нийслэлийн бонд···Санал асуулга···-°Шинэ мэдээLiveФото сурвалжилгаПостерПодкастЦаг үеийн мэдээХарьяа газрын мэдээХэвлэлийн тоймФото сурвалжилгаХам…",
+      "httpStatus": 200,
+      "matchReasons": [
+        "Хуудасны текстэд “шилэн данс” илэрсэн."
+      ]
+    },
+    "sourceUrls": [
+      "https://ulaanbaatar.mn/home",
+      "https://ulaanbaatar.mn/search",
+      "https://ulaanbaatar.mn/government",
+      "https://ulaanbaatar.mn/http://tsag-agaar.mn",
+      "https://ulaanbaatar.mn/http://agaar.mn/index",
+      "https://ulaanbaatar.mn/https://www.facebook.com/niisleliinmedeee",
+      "https://ulaanbaatar.mn/https://twitter.com/MayorofUB",
+      "https://ulaanbaatar.mn/https://www.youtube.com/user/MongoliaUlaanbaatar/videos",
+      "https://ulaanbaatar.mn/https://252bi.digitalcity.mn/public/628?pkey=e4a2875b-fc0e-501d-a5a5-e655e75ff191",
+      "https://ulaanbaatar.mn/news-type/TIME_HISTORY",
+      "https://ulaanbaatar.mn/news-type/PLACE",
+      "https://ulaanbaatar.mn/news-type/ISSUE_REVIEW"
+    ],
+    "scanDate": "2026-11-27T21:35:52.195Z",
+    "explanation": "Түлхүүр үгийн хамааралтай агуулга олдсон. Энэ нь хуулийн шаардлагад нийцсэн эсэхийг дангаараа батлахгүй."
+  },
+  {
+    "id": "207f117a-b72b-4ea8-8fe2-23d54dbc8866",
+    "scanId": "739b67a7-a800-4dc5-8ed9-2fc6d4034224",
+    "organizationId": "ulaanbaatar-city",
+    "legalRequirementId": "activity-report",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://ulaanbaatar.mn/",
+      "https://ulaanbaatar.mn/search",
+      "https://ulaanbaatar.mn/government",
+      "https://ulaanbaatar.mn/http://tsag-agaar.mn",
+      "https://ulaanbaatar.mn/http://agaar.mn/index",
+      "https://ulaanbaatar.mn/https://www.facebook.com/niisleliinmedeee",
+      "https://ulaanbaatar.mn/https://twitter.com/MayorofUB",
+      "https://ulaanbaatar.mn/https://www.youtube.com/user/MongoliaUlaanbaatar/videos",
+      "https://ulaanbaatar.mn/https://252bi.digitalcity.mn/public/628?pkey=e4a2875b-fc0e-501d-a5a5-e655e75ff191",
+      "https://ulaanbaatar.mn/news-type/TIME_HISTORY",
+      "https://ulaanbaatar.mn/news-type/PLACE",
+      "https://ulaanbaatar.mn/news-type/ISSUE_REVIEW"
+    ],
+    "scanDate": "2026-11-27T21:35:52.195Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. Хуудасны тооны хязгаарт багтаагүй дотоод хуудсууд үлдсэн."
+  },
+  {
+    "id": "2468196c-8746-4fac-a9a9-12696064576f",
+    "scanId": "739b67a7-a800-4dc5-8ed9-2fc6d4034224",
+    "organizationId": "ulaanbaatar-city",
+    "legalRequirementId": "human-resources",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://ulaanbaatar.mn/",
+      "https://ulaanbaatar.mn/search",
+      "https://ulaanbaatar.mn/government",
+      "https://ulaanbaatar.mn/http://tsag-agaar.mn",
+      "https://ulaanbaatar.mn/http://agaar.mn/index",
+      "https://ulaanbaatar.mn/https://www.facebook.com/niisleliinmedeee",
+      "https://ulaanbaatar.mn/https://twitter.com/MayorofUB",
+      "https://ulaanbaatar.mn/https://www.youtube.com/user/MongoliaUlaanbaatar/videos",
+      "https://ulaanbaatar.mn/https://252bi.digitalcity.mn/public/628?pkey=e4a2875b-fc0e-501d-a5a5-e655e75ff191",
+      "https://ulaanbaatar.mn/news-type/TIME_HISTORY",
+      "https://ulaanbaatar.mn/news-type/PLACE",
+      "https://ulaanbaatar.mn/news-type/ISSUE_REVIEW"
+    ],
+    "scanDate": "2026-11-27T21:35:52.195Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. Хуудасны тооны хязгаарт багтаагүй дотоод хуудсууд үлдсэн."
+  },
+  {
+    "id": "4cb445b5-2dfc-4d93-b2c9-684c35af56e5",
+    "scanId": "9bbca299-2523-452d-8dfc-dd6cfadc3a4d",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "budget",
+    "status": "published",
+    "evidence": {
+      "id": "ac246bc0-da2b-4f35-8cb7-ab12bae57741",
+      "scanId": "9bbca299-2523-452d-8dfc-dd6cfadc3a4d",
+      "organizationId": "ministry-finance-pimis",
+      "requirementId": "budget",
+      "url": "https://publicinvestment.gov.mn/",
+      "pageTitle": "Монгол Улсын Сангийн Яам",
+      "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+      "capturedAt": "2026-11-27T21:25:09.993Z",
+      "snippet": "Батлагдсан төсөв, хэрэгжиж буй төслийн мэдээллийг Төсвийн Ерөнхийлөн Захирагч / Аймгаар харах боломжтой.",
+      "httpStatus": 200,
+      "matchReasons": [
+        "Хуудасны текстэд “төсөв” илэрсэн.",
+        "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн.",
+        "Хуудасны текстэд “батлагдсан төсөв” илэрсэн."
+      ]
+    },
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency"
+    ],
+    "scanDate": "2026-11-27T21:25:09.993Z",
+    "explanation": "Түлхүүр үгийн хамааралтай агуулга олдсон. Энэ нь хуулийн шаардлагад нийцсэн эсэхийг дангаараа батлахгүй."
+  },
+  {
+    "id": "003fec03-045b-4033-bd7f-c00d79702702",
+    "scanId": "9bbca299-2523-452d-8dfc-dd6cfadc3a4d",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "budget-execution",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "scanDate": "2026-11-27T21:25:10.028Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+  },
+  {
+    "id": "bcae61cc-a0a7-4998-aa0d-316f73490c24",
+    "scanId": "9bbca299-2523-452d-8dfc-dd6cfadc3a4d",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "financial-statements",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "scanDate": "2026-11-27T21:25:10.028Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+  },
+  {
+    "id": "ac4084f5-4a7c-4a9f-8660-90395b7a4d1c",
+    "scanId": "9bbca299-2523-452d-8dfc-dd6cfadc3a4d",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "audit-opinion",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "scanDate": "2026-11-27T21:25:10.028Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+  },
+  {
+    "id": "a54f36a7-015d-4af2-abbc-1960e9fd17f7",
+    "scanId": "9bbca299-2523-452d-8dfc-dd6cfadc3a4d",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "procurement",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "scanDate": "2026-11-27T21:25:10.028Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+  },
+  {
+    "id": "fa25246a-90d3-48ef-9f63-df215f93aaa6",
+    "scanId": "9bbca299-2523-452d-8dfc-dd6cfadc3a4d",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "tenders",
+    "status": "published",
+    "evidence": {
+      "id": "07a77797-70be-4765-9ba8-f207d6f20f01",
+      "scanId": "9bbca299-2523-452d-8dfc-dd6cfadc3a4d",
+      "organizationId": "ministry-finance-pimis",
+      "requirementId": "tenders",
+      "url": "https://publicinvestment.gov.mn/",
+      "pageTitle": "Монгол Улсын Сангийн Яам",
+      "capturedAt": "2026-11-27T21:25:09.993Z",
+      "snippet": "Төслийн гэрээ, тендер, санхүүжилтийн явцын мэдээллийг ил тод харах боломжтой.",
+      "httpStatus": 200,
+      "matchReasons": [
+        "Хуудасны текстэд “тендер” илэрсэн."
+      ]
+    },
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/"
+    ],
+    "scanDate": "2026-11-27T21:25:09.993Z",
+    "explanation": "Түлхүүр үгийн хамааралтай агуулга олдсон. Энэ нь хуулийн шаардлагад нийцсэн эсэхийг дангаараа батлахгүй."
+  },
+  {
+    "id": "c4a9c753-7576-4b1b-b93d-aa31ce5e26cb",
+    "scanId": "9bbca299-2523-452d-8dfc-dd6cfadc3a4d",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "income-expenses",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "scanDate": "2026-11-27T21:25:10.028Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+  },
+  {
+    "id": "d784b98b-7492-41a9-9dcf-c64763d2a24e",
+    "scanId": "9bbca299-2523-452d-8dfc-dd6cfadc3a4d",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "glass-account",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "scanDate": "2026-11-27T21:25:10.028Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+  },
+  {
+    "id": "ad9c64e0-30f2-4e16-a306-fd17ad71b408",
+    "scanId": "9bbca299-2523-452d-8dfc-dd6cfadc3a4d",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "activity-report",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "scanDate": "2026-11-27T21:25:10.028Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+  },
+  {
+    "id": "731999c8-1250-4d0f-895f-e4c60639dc1b",
+    "scanId": "9bbca299-2523-452d-8dfc-dd6cfadc3a4d",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "human-resources",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "scanDate": "2026-11-27T21:25:10.028Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+  },
+  {
+    "id": "5e0758d4-0d8d-40dc-b660-cb6c5b525fcf",
+    "scanId": "e78b9779-0f94-4667-a169-1f5a5a34231a",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "budget",
+    "status": "published",
+    "evidence": {
+      "id": "d8a84a7f-b26c-4ec4-a7c6-a28caf2b8f5a",
+      "scanId": "e78b9779-0f94-4667-a169-1f5a5a34231a",
+      "organizationId": "ministry-finance-pimis",
+      "requirementId": "budget",
+      "url": "https://publicinvestment.gov.mn/",
+      "pageTitle": "Монгол Улсын Сангийн Яам",
+      "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+      "capturedAt": "2026-11-28T01:05:35.912Z",
+      "snippet": "Батлагдсан төсөв, хэрэгжиж буй төслийн мэдээллийг Төсвийн Ерөнхийлөн Захирагч / Аймгаар харах боломжтой.",
+      "httpStatus": 200,
+      "extractionStatus": "failed",
+      "extractedTextLength": 0,
+      "matchReasons": [
+        "Хуудасны текстэд “төсөв” илэрсэн.",
+        "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн.",
+        "Хуудасны текстэд “батлагдсан төсөв” илэрсэн."
+      ]
+    },
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency"
+    ],
+    "scanDate": "2026-11-28T01:05:35.912Z",
+    "explanation": "Түлхүүр үгийн хамааралтай агуулга олдсон. Энэ нь хуулийн шаардлагад нийцсэн эсэхийг дангаараа батлахгүй."
+  },
+  {
+    "id": "ab7be472-64e4-4a3f-8b29-5806cf5123e2",
+    "scanId": "e78b9779-0f94-4667-a169-1f5a5a34231a",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "budget-execution",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "scanDate": "2026-11-28T01:05:35.912Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+  },
+  {
+    "id": "d9985bb2-434f-458d-80b1-0f11c50d7072",
+    "scanId": "e78b9779-0f94-4667-a169-1f5a5a34231a",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "financial-statements",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "scanDate": "2026-11-28T01:05:35.912Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+  },
+  {
+    "id": "112e1d1a-9202-4cbb-9a94-291548a2e84b",
+    "scanId": "e78b9779-0f94-4667-a169-1f5a5a34231a",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "audit-opinion",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "scanDate": "2026-11-28T01:05:35.912Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+  },
+  {
+    "id": "51b9efa5-7be3-47fc-b775-6a364b37b594",
+    "scanId": "e78b9779-0f94-4667-a169-1f5a5a34231a",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "procurement",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "scanDate": "2026-11-28T01:05:35.912Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+  },
+  {
+    "id": "abc33951-4d7f-44fb-8c05-64c3299f89e1",
+    "scanId": "e78b9779-0f94-4667-a169-1f5a5a34231a",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "tenders",
+    "status": "published",
+    "evidence": {
+      "id": "96c468f3-a78b-4f56-848e-c844d3f37ff2",
+      "scanId": "e78b9779-0f94-4667-a169-1f5a5a34231a",
+      "organizationId": "ministry-finance-pimis",
+      "requirementId": "tenders",
+      "url": "https://publicinvestment.gov.mn/",
+      "pageTitle": "Монгол Улсын Сангийн Яам",
+      "capturedAt": "2026-11-28T01:05:35.912Z",
+      "snippet": "Төслийн гэрээ, тендер, санхүүжилтийн явцын мэдээллийг ил тод харах боломжтой.",
+      "httpStatus": 200,
+      "matchReasons": [
+        "Хуудасны текстэд “тендер” илэрсэн."
+      ]
+    },
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/"
+    ],
+    "scanDate": "2026-11-28T01:05:35.912Z",
+    "explanation": "Түлхүүр үгийн хамааралтай агуулга олдсон. Энэ нь хуулийн шаардлагад нийцсэн эсэхийг дангаараа батлахгүй."
+  },
+  {
+    "id": "1bca5303-f61b-48d7-9f12-d6385b794a91",
+    "scanId": "e78b9779-0f94-4667-a169-1f5a5a34231a",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "income-expenses",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "scanDate": "2026-11-28T01:05:35.912Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+  },
+  {
+    "id": "d4e66784-792c-4aab-9643-4ab43e616505",
+    "scanId": "e78b9779-0f94-4667-a169-1f5a5a34231a",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "glass-account",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "scanDate": "2026-11-28T01:05:35.912Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+  },
+  {
+    "id": "645083e8-ab57-4632-ad98-051f6138f8a0",
+    "scanId": "e78b9779-0f94-4667-a169-1f5a5a34231a",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "activity-report",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "scanDate": "2026-11-28T01:05:35.912Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+  },
+  {
+    "id": "941c4b97-c77e-419f-9318-c9c23db2a751",
+    "scanId": "e78b9779-0f94-4667-a169-1f5a5a34231a",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "human-resources",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "scanDate": "2026-11-28T01:05:35.912Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+  },
+  {
+    "id": "4f4b6281-bae3-4785-914a-d3446a995e19",
+    "scanId": "b03fd538-ad23-4820-99b4-8a229ff87dc8",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "budget",
+    "status": "published",
+    "evidence": {
+      "id": "07811e66-2384-4a74-b495-58189004dd58",
+      "scanId": "b03fd538-ad23-4820-99b4-8a229ff87dc8",
+      "organizationId": "ministry-finance-pimis",
+      "requirementId": "budget",
+      "url": "https://publicinvestment.gov.mn/",
+      "pageTitle": "Монгол Улсын Сангийн Яам",
+      "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+      "capturedAt": "2026-11-28T01:34:26.544Z",
+      "snippet": "Батлагдсан төсөв, хэрэгжиж буй төслийн мэдээллийг Төсвийн Ерөнхийлөн Захирагч / Аймгаар харах боломжтой.",
+      "httpStatus": 200,
+      "extractionStatus": "failed",
+      "extractedTextLength": 0,
+      "matchReasons": [
+        "Хуудасны текстэд “төсөв” илэрсэн.",
+        "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн.",
+        "Хуудасны текстэд “батлагдсан төсөв” илэрсэн."
+      ]
+    },
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency"
+    ],
+    "scanDate": "2026-11-28T01:34:26.544Z",
+    "explanation": "Түлхүүр үгийн хамааралтай агуулга олдсон. Энэ нь хуулийн шаардлагад нийцсэн эсэхийг дангаараа батлахгүй."
+  },
+  {
+    "id": "19b69a22-b0a6-4f60-8095-538c12088489",
+    "scanId": "b03fd538-ad23-4820-99b4-8a229ff87dc8",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "budget-execution",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "scanDate": "2026-11-28T01:34:26.544Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+  },
+  {
+    "id": "f04f8e11-6be3-4457-9c85-4ccb0faec31d",
+    "scanId": "b03fd538-ad23-4820-99b4-8a229ff87dc8",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "financial-statements",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "scanDate": "2026-11-28T01:34:26.544Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+  },
+  {
+    "id": "9de17f3b-f7a0-400d-8c8b-46382f87f891",
+    "scanId": "b03fd538-ad23-4820-99b4-8a229ff87dc8",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "audit-opinion",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "scanDate": "2026-11-28T01:34:26.544Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+  },
+  {
+    "id": "e8a9103b-bdcc-4cfa-b6da-d4b83de2fbfb",
+    "scanId": "b03fd538-ad23-4820-99b4-8a229ff87dc8",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "procurement",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "scanDate": "2026-11-28T01:34:26.544Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+  },
+  {
+    "id": "78fed00c-575c-4edd-877b-36ebdef20ba1",
+    "scanId": "b03fd538-ad23-4820-99b4-8a229ff87dc8",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "tenders",
+    "status": "published",
+    "evidence": {
+      "id": "33e42b74-84f4-44ce-a3cb-3d3abe048546",
+      "scanId": "b03fd538-ad23-4820-99b4-8a229ff87dc8",
+      "organizationId": "ministry-finance-pimis",
+      "requirementId": "tenders",
+      "url": "https://publicinvestment.gov.mn/",
+      "pageTitle": "Монгол Улсын Сангийн Яам",
+      "capturedAt": "2026-11-28T01:34:26.544Z",
+      "snippet": "Төслийн гэрээ, тендер, санхүүжилтийн явцын мэдээллийг ил тод харах боломжтой.",
+      "httpStatus": 200,
+      "matchReasons": [
+        "Хуудасны текстэд “тендер” илэрсэн."
+      ]
+    },
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/"
+    ],
+    "scanDate": "2026-11-28T01:34:26.544Z",
+    "explanation": "Түлхүүр үгийн хамааралтай агуулга олдсон. Энэ нь хуулийн шаардлагад нийцсэн эсэхийг дангаараа батлахгүй."
+  },
+  {
+    "id": "cbca4974-d99b-4872-8045-bd3cb1a94be4",
+    "scanId": "b03fd538-ad23-4820-99b4-8a229ff87dc8",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "income-expenses",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "scanDate": "2026-11-28T01:34:26.544Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+  },
+  {
+    "id": "69d494ee-9c31-4f5a-8494-2ba140299f50",
+    "scanId": "b03fd538-ad23-4820-99b4-8a229ff87dc8",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "glass-account",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "scanDate": "2026-11-28T01:34:26.544Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+  },
+  {
+    "id": "d924ad42-48ab-475c-86a9-43f47cb56b96",
+    "scanId": "b03fd538-ad23-4820-99b4-8a229ff87dc8",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "activity-report",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "scanDate": "2026-11-28T01:34:26.544Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+  },
+  {
+    "id": "5f5631f7-8026-4146-aba2-e3ce9090c2e7",
+    "scanId": "b03fd538-ad23-4820-99b4-8a229ff87dc8",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "human-resources",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "scanDate": "2026-11-28T01:34:26.544Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+  },
+  {
+    "id": "06eb8005-a2ea-452e-b1cc-11bfed54348d",
+    "scanId": "49100fb1-6799-4cbc-945d-6a9f5bdc9102",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "budget",
+    "status": "published",
+    "evidence": {
+      "id": "145ebd3a-f9cc-4553-982b-313820de7a2a",
+      "scanId": "49100fb1-6799-4cbc-945d-6a9f5bdc9102",
+      "organizationId": "ministry-finance-pimis",
+      "requirementId": "budget",
+      "url": "https://publicinvestment.gov.mn/",
+      "pageTitle": "Монгол Улсын Сангийн Яам",
+      "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+      "capturedAt": "2026-11-28T01:39:45.652Z",
+      "snippet": "Батлагдсан төсөв, хэрэгжиж буй төслийн мэдээллийг Төсвийн Ерөнхийлөн Захирагч / Аймгаар харах боломжтой.",
+      "httpStatus": 200,
+      "extractionStatus": "failed",
+      "extractedTextLength": 0,
+      "matchReasons": [
+        "Хуудасны текстэд “төсөв” илэрсэн.",
+        "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн.",
+        "Хуудасны текстэд “батлагдсан төсөв” илэрсэн."
+      ]
+    },
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency"
+    ],
+    "scanDate": "2026-11-28T01:39:45.652Z",
+    "explanation": "Түлхүүр үгийн хамааралтай агуулга олдсон. Энэ нь хуулийн шаардлагад нийцсэн эсэхийг дангаараа батлахгүй."
+  },
+  {
+    "id": "f2ac5d49-d868-4bac-9987-ff30f03e48c5",
+    "scanId": "49100fb1-6799-4cbc-945d-6a9f5bdc9102",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "budget-execution",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "scanDate": "2026-11-28T01:39:45.652Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+  },
+  {
+    "id": "c6863bc5-00d9-4e9d-b1f4-37dc151092e7",
+    "scanId": "49100fb1-6799-4cbc-945d-6a9f5bdc9102",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "financial-statements",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "scanDate": "2026-11-28T01:39:45.652Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+  },
+  {
+    "id": "61604860-d3a1-46ee-8387-331644a3604a",
+    "scanId": "49100fb1-6799-4cbc-945d-6a9f5bdc9102",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "audit-opinion",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "scanDate": "2026-11-28T01:39:45.652Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+  },
+  {
+    "id": "ff7b1caa-bb99-41d2-bc46-1f69d8fa5d3c",
+    "scanId": "49100fb1-6799-4cbc-945d-6a9f5bdc9102",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "procurement",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "scanDate": "2026-11-28T01:39:45.652Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+  },
+  {
+    "id": "6bedd94b-19b2-4d70-8982-bb718005643b",
+    "scanId": "49100fb1-6799-4cbc-945d-6a9f5bdc9102",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "tenders",
+    "status": "published",
+    "evidence": {
+      "id": "5fb39944-f8ca-4dbb-bc35-0a2619f8cd6d",
+      "scanId": "49100fb1-6799-4cbc-945d-6a9f5bdc9102",
+      "organizationId": "ministry-finance-pimis",
+      "requirementId": "tenders",
+      "url": "https://publicinvestment.gov.mn/",
+      "pageTitle": "Монгол Улсын Сангийн Яам",
+      "capturedAt": "2026-11-28T01:39:45.652Z",
+      "snippet": "Төслийн гэрээ, тендер, санхүүжилтийн явцын мэдээллийг ил тод харах боломжтой.",
+      "httpStatus": 200,
+      "matchReasons": [
+        "Хуудасны текстэд “тендер” илэрсэн."
+      ]
+    },
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/"
+    ],
+    "scanDate": "2026-11-28T01:39:45.652Z",
+    "explanation": "Түлхүүр үгийн хамааралтай агуулга олдсон. Энэ нь хуулийн шаардлагад нийцсэн эсэхийг дангаараа батлахгүй."
+  },
+  {
+    "id": "f8c10452-3411-4442-8809-c948197b7637",
+    "scanId": "49100fb1-6799-4cbc-945d-6a9f5bdc9102",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "income-expenses",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "scanDate": "2026-11-28T01:39:45.652Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+  },
+  {
+    "id": "e1c0fdac-a5fc-43b4-931d-70f3b711f37a",
+    "scanId": "49100fb1-6799-4cbc-945d-6a9f5bdc9102",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "glass-account",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "scanDate": "2026-11-28T01:39:45.652Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+  },
+  {
+    "id": "075e5e14-a96c-4a34-b1b3-c6c37e5c1897",
+    "scanId": "49100fb1-6799-4cbc-945d-6a9f5bdc9102",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "activity-report",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "scanDate": "2026-11-28T01:39:45.652Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+  },
+  {
+    "id": "190afe73-d35d-43bc-8e56-b39636bda2e1",
+    "scanId": "49100fb1-6799-4cbc-945d-6a9f5bdc9102",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "human-resources",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "scanDate": "2026-11-28T01:39:45.652Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+  },
+  {
+    "id": "0511c63e-76d0-42d9-b854-92153dcc3f86",
+    "scanId": "33e1c4ab-9040-4c9b-85e9-0bb43612f27e",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "budget",
+    "status": "published",
+    "evidence": {
+      "id": "7f5d606d-d9f4-4c97-90c2-3896d9be468b",
+      "scanId": "33e1c4ab-9040-4c9b-85e9-0bb43612f27e",
+      "organizationId": "ministry-finance-pimis",
+      "requirementId": "budget",
+      "url": "https://publicinvestment.gov.mn/",
+      "pageTitle": "Монгол Улсын Сангийн Яам",
+      "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+      "capturedAt": "2026-11-28T02:37:11.893Z",
+      "snippet": "Батлагдсан төсөв, хэрэгжиж буй төслийн мэдээллийг Төсвийн Ерөнхийлөн Захирагч / Аймгаар харах боломжтой.",
+      "httpStatus": 200,
+      "extractionStatus": "failed",
+      "extractedTextLength": 0,
+      "matchReasons": [
+        "Хуудасны текстэд “төсөв” илэрсэн.",
+        "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн.",
+        "Хуудасны текстэд “батлагдсан төсөв” илэрсэн."
+      ]
+    },
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency"
+    ],
+    "scanDate": "2026-11-28T02:37:11.893Z",
+    "explanation": "Түлхүүр үгийн хамааралтай агуулга олдсон. Энэ нь хуулийн шаардлагад нийцсэн эсэхийг дангаараа батлахгүй."
+  },
+  {
+    "id": "75b3f029-9bb1-4b60-b2e5-0297f10934f8",
+    "scanId": "33e1c4ab-9040-4c9b-85e9-0bb43612f27e",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "budget-execution",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "scanDate": "2026-11-28T02:37:11.893Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+  },
+  {
+    "id": "2df4bceb-915c-4a26-b397-eac2c6454a89",
+    "scanId": "33e1c4ab-9040-4c9b-85e9-0bb43612f27e",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "financial-statements",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "scanDate": "2026-11-28T02:37:11.893Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+  },
+  {
+    "id": "dbd81a48-8709-4c7a-b9f9-148d0da7f6f3",
+    "scanId": "33e1c4ab-9040-4c9b-85e9-0bb43612f27e",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "audit-opinion",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "scanDate": "2026-11-28T02:37:11.893Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+  },
+  {
+    "id": "1529069c-82b5-4c48-8acb-51e9c9c2495a",
+    "scanId": "33e1c4ab-9040-4c9b-85e9-0bb43612f27e",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "procurement",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "scanDate": "2026-11-28T02:37:11.893Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+  },
+  {
+    "id": "08c95889-f53b-462e-961f-0465bec1b4f6",
+    "scanId": "33e1c4ab-9040-4c9b-85e9-0bb43612f27e",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "tenders",
+    "status": "published",
+    "evidence": {
+      "id": "8ba23614-90c8-4c9a-91c0-cfa75d2ed0ac",
+      "scanId": "33e1c4ab-9040-4c9b-85e9-0bb43612f27e",
+      "organizationId": "ministry-finance-pimis",
+      "requirementId": "tenders",
+      "url": "https://publicinvestment.gov.mn/",
+      "pageTitle": "Монгол Улсын Сангийн Яам",
+      "capturedAt": "2026-11-28T02:37:11.893Z",
+      "snippet": "Төслийн гэрээ, тендер, санхүүжилтийн явцын мэдээллийг ил тод харах боломжтой.",
+      "httpStatus": 200,
+      "matchReasons": [
+        "Хуудасны текстэд “тендер” илэрсэн."
+      ]
+    },
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/"
+    ],
+    "scanDate": "2026-11-28T02:37:11.893Z",
+    "explanation": "Түлхүүр үгийн хамааралтай агуулга олдсон. Энэ нь хуулийн шаардлагад нийцсэн эсэхийг дангаараа батлахгүй."
+  },
+  {
+    "id": "2455ced6-662a-42a1-b4e9-5a0641200c4b",
+    "scanId": "33e1c4ab-9040-4c9b-85e9-0bb43612f27e",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "income-expenses",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "scanDate": "2026-11-28T02:37:11.893Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+  },
+  {
+    "id": "9f6b780c-ac32-4eac-891d-b81d4b2352fb",
+    "scanId": "33e1c4ab-9040-4c9b-85e9-0bb43612f27e",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "glass-account",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "scanDate": "2026-11-28T02:37:11.893Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+  },
+  {
+    "id": "090bf742-610e-40c7-af39-f5af9ddeae09",
+    "scanId": "33e1c4ab-9040-4c9b-85e9-0bb43612f27e",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "activity-report",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "scanDate": "2026-11-28T02:37:11.893Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+  },
+  {
+    "id": "698acf7c-6213-4d78-b999-92eadbda022c",
+    "scanId": "33e1c4ab-9040-4c9b-85e9-0bb43612f27e",
+    "organizationId": "ministry-finance-pimis",
+    "legalRequirementId": "human-resources",
+    "status": "unverified",
+    "sourceUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "scanDate": "2026-11-28T02:37:11.893Z",
+    "explanation": "Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+  }
+]

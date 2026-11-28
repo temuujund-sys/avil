@@ -1,0 +1,2976 @@
+[
+  {
+    "id": "0e615033-b2cb-4d60-b2eb-0e378ceb0659",
+    "scanId": "509fcecc-f0ed-4c08-a6e8-388ed6b997c4",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-27T21:25:05.038Z",
+    "snippet": "Батлагдсан төсөв, хэрэгжиж буй төслийн мэдээллийг Төсвийн Ерөнхийлөн Захирагч / Аймгаар харах боломжтой.",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн.",
+      "Хуудасны текстэд “батлагдсан төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "fd0e714e-224e-43fb-a20a-97bc3d518f3d",
+    "scanId": "509fcecc-f0ed-4c08-a6e8-388ed6b997c4",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/news",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-27T21:25:05.038Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "a19ed771-3620-4ba5-b7c1-452f8d4be822",
+    "scanId": "509fcecc-f0ed-4c08-a6e8-388ed6b997c4",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/law",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-27T21:25:05.038Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "98ceba94-7770-4687-81ad-877414c312c0",
+    "scanId": "509fcecc-f0ed-4c08-a6e8-388ed6b997c4",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/amg",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-27T21:25:05.038Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "ef795f7f-8699-4fc3-9b5b-2d39303572a1",
+    "scanId": "509fcecc-f0ed-4c08-a6e8-388ed6b997c4",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/tez",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-27T21:25:05.038Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "32f6b398-3a55-4803-ac11-02f1cb5fff25",
+    "scanId": "509fcecc-f0ed-4c08-a6e8-388ed6b997c4",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/sum",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-27T21:25:05.038Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "238627dc-94af-42a1-8fad-530cba1b0e28",
+    "scanId": "509fcecc-f0ed-4c08-a6e8-388ed6b997c4",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/executor",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-27T21:25:05.038Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "7abf39e2-3499-4c69-a4aa-d2e2e70296d1",
+    "scanId": "509fcecc-f0ed-4c08-a6e8-388ed6b997c4",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/category",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-27T21:25:05.038Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "d4f9b6bc-6c13-45c2-9596-68728a0d1ec5",
+    "scanId": "509fcecc-f0ed-4c08-a6e8-388ed6b997c4",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/agency",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-27T21:25:05.038Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "7bb7daff-8eb7-45ca-93cd-3e3975815530",
+    "scanId": "509fcecc-f0ed-4c08-a6e8-388ed6b997c4",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "tenders",
+    "url": "https://publicinvestment.gov.mn/",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "capturedAt": "2026-11-27T21:25:05.038Z",
+    "snippet": "Төслийн гэрээ, тендер, санхүүжилтийн явцын мэдээллийг ил тод харах боломжтой.",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “тендер” илэрсэн."
+    ]
+  },
+  {
+    "id": "ac246bc0-da2b-4f35-8cb7-ab12bae57741",
+    "scanId": "9bbca299-2523-452d-8dfc-dd6cfadc3a4d",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-27T21:25:09.993Z",
+    "snippet": "Батлагдсан төсөв, хэрэгжиж буй төслийн мэдээллийг Төсвийн Ерөнхийлөн Захирагч / Аймгаар харах боломжтой.",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн.",
+      "Хуудасны текстэд “батлагдсан төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "bd0862cd-1800-4452-bf24-d18cd513de46",
+    "scanId": "9bbca299-2523-452d-8dfc-dd6cfadc3a4d",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/news",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-27T21:25:09.993Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "039fcbb4-95ea-4a2a-ad3b-462d6eacc0bb",
+    "scanId": "9bbca299-2523-452d-8dfc-dd6cfadc3a4d",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/law",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-27T21:25:09.993Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "43e07f5c-4cc4-4d32-8f1f-cadfdda58160",
+    "scanId": "9bbca299-2523-452d-8dfc-dd6cfadc3a4d",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/amg",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-27T21:25:09.993Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "d701108c-9735-422a-b5a5-9a745feb42cb",
+    "scanId": "9bbca299-2523-452d-8dfc-dd6cfadc3a4d",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/tez",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-27T21:25:09.993Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "075f53b0-dfaa-4a22-bcc6-96a8fd0ee306",
+    "scanId": "9bbca299-2523-452d-8dfc-dd6cfadc3a4d",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/sum",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-27T21:25:09.993Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "c6f0d290-602d-4e39-a69b-670ba1377904",
+    "scanId": "9bbca299-2523-452d-8dfc-dd6cfadc3a4d",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/executor",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-27T21:25:09.993Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "faaf16ba-5561-4ebb-9a9c-782007a35175",
+    "scanId": "9bbca299-2523-452d-8dfc-dd6cfadc3a4d",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/category",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-27T21:25:09.993Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "2f010ed8-f5ef-4622-bb1b-263832e68227",
+    "scanId": "9bbca299-2523-452d-8dfc-dd6cfadc3a4d",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/agency",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-27T21:25:09.993Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "07a77797-70be-4765-9ba8-f207d6f20f01",
+    "scanId": "9bbca299-2523-452d-8dfc-dd6cfadc3a4d",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "tenders",
+    "url": "https://publicinvestment.gov.mn/",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "capturedAt": "2026-11-27T21:25:09.993Z",
+    "snippet": "Төслийн гэрээ, тендер, санхүүжилтийн явцын мэдээллийг ил тод харах боломжтой.",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “тендер” илэрсэн."
+    ]
+  },
+  {
+    "id": "78070f50-c2a0-4dd0-a825-f18536035e8b",
+    "scanId": "03eb15d1-9e8c-4cad-b41c-c1954fb937f9",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-27T21:35:37.997Z",
+    "snippet": "Батлагдсан төсөв, хэрэгжиж буй төслийн мэдээллийг Төсвийн Ерөнхийлөн Захирагч / Аймгаар харах боломжтой.",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн.",
+      "Хуудасны текстэд “батлагдсан төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "5476cc8f-4f13-46c4-a6d9-0f42bcaab643",
+    "scanId": "03eb15d1-9e8c-4cad-b41c-c1954fb937f9",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/news",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-27T21:35:37.997Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "807e6d12-cdf1-4546-a704-79dbaae7c383",
+    "scanId": "03eb15d1-9e8c-4cad-b41c-c1954fb937f9",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/law",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-27T21:35:37.997Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "fa98a8dd-9458-4db1-b8fc-3f7f71939524",
+    "scanId": "03eb15d1-9e8c-4cad-b41c-c1954fb937f9",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/amg",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-27T21:35:37.997Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "bf4826b9-6bb7-4e6c-ad0d-86676a4955e2",
+    "scanId": "03eb15d1-9e8c-4cad-b41c-c1954fb937f9",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/tez",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-27T21:35:37.997Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "75426b7c-de01-47b5-8389-f0401625b505",
+    "scanId": "03eb15d1-9e8c-4cad-b41c-c1954fb937f9",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/sum",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-27T21:35:37.997Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "3b22a71a-97e5-4a6a-a8cd-8d15db367cac",
+    "scanId": "03eb15d1-9e8c-4cad-b41c-c1954fb937f9",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/executor",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-27T21:35:37.997Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "d3052f6b-8114-4f2b-b263-78d9650161c4",
+    "scanId": "03eb15d1-9e8c-4cad-b41c-c1954fb937f9",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/category",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-27T21:35:37.997Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "152f1790-8380-46e8-9a14-a6c6b0afc95d",
+    "scanId": "03eb15d1-9e8c-4cad-b41c-c1954fb937f9",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/agency",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-27T21:35:37.997Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "aa9fbe46-e6fa-4967-b4bd-120d81c52abf",
+    "scanId": "03eb15d1-9e8c-4cad-b41c-c1954fb937f9",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "tenders",
+    "url": "https://publicinvestment.gov.mn/",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "capturedAt": "2026-11-27T21:35:37.997Z",
+    "snippet": "Төслийн гэрээ, тендер, санхүүжилтийн явцын мэдээллийг ил тод харах боломжтой.",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “тендер” илэрсэн."
+    ]
+  },
+  {
+    "id": "2cb3e94e-a3f1-4a04-b120-39c01e6fe5da",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "budget",
+    "url": "https://moe.gov.mn/v2",
+    "pageTitle": "Нүүр хуудас | Боловсролын яам",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "…улсан зөвлөмжСУДАЛГААНАСАН ТУРШИЙН БОЛОВСРОЛБодлого, чиглэл Сургалтын хөтөлбөрСургалт, үйл ажиллагааТөсөв, санхүүСалбарын төсвийн шинэчлэлТайлан мэдээИнфографикОрон нутагНийслэлХудалдан авах ажиллагааны төлөвлөгөөУлсын төсвийн хөрөнгө оруулалтГадаадын зээ…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "278c690e-8233-4255-a278-968863fa1260",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "budget",
+    "url": "https://moe.gov.mn/posts?category_id=11411",
+    "pageTitle": "Хяналт-шинжилгээ, үнэлгээ, дотоод аудитын тайлан, дүгнэлт | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "…улсан зөвлөмжСУДАЛГААНАСАН ТУРШИЙН БОЛОВСРОЛБодлого, чиглэл Сургалтын хөтөлбөрСургалт, үйл ажиллагааТөсөв, санхүүСалбарын төсвийн шинэчлэлТайлан мэдээИнфографикОрон нутагНийслэлХудалдан авах ажиллагааны төлөвлөгөөУлсын төсвийн хөрөнгө оруулалтГадаадын зээ…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "abd50f89-a498-455e-8e6f-ea411ee5aea9",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "budget",
+    "url": "https://moe.gov.mn/posts?category_id=15265",
+    "pageTitle": "Салбарын төсвийн шинэчлэл | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "…улсан зөвлөмжСУДАЛГААНАСАН ТУРШИЙН БОЛОВСРОЛБодлого, чиглэл Сургалтын хөтөлбөрСургалт, үйл ажиллагааТөсөв, санхүүСалбарын төсвийн шинэчлэлТайлан мэдээИнфографикОрон нутагНийслэлХудалдан авах ажиллагааны төлөвлөгөөУлсын төсвийн хөрөнгө оруулалтГадаадын зээ…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "7acd40a6-c1e0-4d9f-af03-115e844e062a",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "budget",
+    "url": "https://moe.gov.mn/posts?category_id=11404",
+    "pageTitle": "Хөрөнгө оруулалтын тайлан | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "…улсан зөвлөмжСУДАЛГААНАСАН ТУРШИЙН БОЛОВСРОЛБодлого, чиглэл Сургалтын хөтөлбөрСургалт, үйл ажиллагааТөсөв, санхүүСалбарын төсвийн шинэчлэлТайлан мэдээИнфографикОрон нутагНийслэлХудалдан авах ажиллагааны төлөвлөгөөУлсын төсвийн хөрөнгө оруулалтГадаадын зээ…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "aebb4886-ede9-4d3e-ade8-a0e4825d7749",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "budget",
+    "url": "https://moe.gov.mn/posts?category_id=11423",
+    "pageTitle": "Худалдан авах ажиллагааны төлөвлөгөө | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Төсөв санхүүгийн ил тод байдал",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Дэд гарчигт “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "5ea9d416-7323-4640-98cb-47e6159f1f6b",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "budget",
+    "url": "https://moe.gov.mn/posts?category_id=12414",
+    "pageTitle": "Улсын төсвийн хөрөнгө оруулалт | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "…улсан зөвлөмжСУДАЛГААНАСАН ТУРШИЙН БОЛОВСРОЛБодлого, чиглэл Сургалтын хөтөлбөрСургалт, үйл ажиллагааТөсөв, санхүүСалбарын төсвийн шинэчлэлТайлан мэдээИнфографикОрон нутагНийслэлХудалдан авах ажиллагааны төлөвлөгөөУлсын төсвийн хөрөнгө оруулалтГадаадын зээ…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "ccb1c939-14e5-4ea6-908f-5ebe6c485ffd",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "budget",
+    "url": "https://moe.gov.mn/il-tod",
+    "pageTitle": "Ил тод",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "…улсан зөвлөмжСУДАЛГААНАСАН ТУРШИЙН БОЛОВСРОЛБодлого, чиглэл Сургалтын хөтөлбөрСургалт, үйл ажиллагааТөсөв, санхүүСалбарын төсвийн шинэчлэлТайлан мэдээИнфографикОрон нутагНийслэлХудалдан авах ажиллагааны төлөвлөгөөУлсын төсвийн хөрөнгө оруулалтГадаадын зээ…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "76bf756e-863b-40f1-afb6-ee7a81c52e5f",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "budget",
+    "url": "https://moe.gov.mn/posts?category_id=11410",
+    "pageTitle": "Хүний нөөцийн удирдлагын ил тод байдал | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "…улсан зөвлөмжСУДАЛГААНАСАН ТУРШИЙН БОЛОВСРОЛБодлого, чиглэл Сургалтын хөтөлбөрСургалт, үйл ажиллагааТөсөв, санхүүСалбарын төсвийн шинэчлэлТайлан мэдээИнфографикОрон нутагНийслэлХудалдан авах ажиллагааны төлөвлөгөөУлсын төсвийн хөрөнгө оруулалтГадаадын зээ…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "7e3d6afc-fd9f-44e5-a822-e032b8a21bc0",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "budget",
+    "url": "https://moe.gov.mn/posts?category_id=28540",
+    "pageTitle": "Төрийн албан хаагчийн гүйцэтгэлийн тайлан | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "…улсан зөвлөмжСУДАЛГААНАСАН ТУРШИЙН БОЛОВСРОЛБодлого, чиглэл Сургалтын хөтөлбөрСургалт, үйл ажиллагааТөсөв, санхүүСалбарын төсвийн шинэчлэлТайлан мэдээИнфографикОрон нутагНийслэлХудалдан авах ажиллагааны төлөвлөгөөУлсын төсвийн хөрөнгө оруулалтГадаадын зээ…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "1c8edf2a-c025-44a4-a3ec-3b16f98b8a13",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "budget",
+    "url": "https://moe.gov.mn/posts?category_id=11392",
+    "pageTitle": "Худалдан авах ажиллагаа | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Төсөв санхүүгийн ил тод байдал",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Дэд гарчигт “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "1775f07b-4e19-4412-981f-8849fd9f1fa1",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "budget",
+    "url": "https://moe.gov.mn/posts?category_id=12813",
+    "pageTitle": "Тендерийн урилга | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "…улсан зөвлөмжСУДАЛГААНАСАН ТУРШИЙН БОЛОВСРОЛБодлого, чиглэл Сургалтын хөтөлбөрСургалт, үйл ажиллагааТөсөв, санхүүСалбарын төсвийн шинэчлэлТайлан мэдээИнфографикОрон нутагНийслэлХудалдан авах ажиллагааны төлөвлөгөөУлсын төсвийн хөрөнгө оруулалтГадаадын зээ…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "8f6a004b-d6fb-4a37-a0d6-6624b02adf38",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "budget",
+    "url": "https://moe.gov.mn/posts?category_id=12814",
+    "pageTitle": "Тендерийн үр дүн | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "…улсан зөвлөмжСУДАЛГААНАСАН ТУРШИЙН БОЛОВСРОЛБодлого, чиглэл Сургалтын хөтөлбөрСургалт, үйл ажиллагааТөсөв, санхүүСалбарын төсвийн шинэчлэлТайлан мэдээИнфографикОрон нутагНийслэлХудалдан авах ажиллагааны төлөвлөгөөУлсын төсвийн хөрөнгө оруулалтГадаадын зээ…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "a5ef7edd-0791-4a34-9077-569675b99671",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "budget-execution",
+    "url": "https://moe.gov.mn/v2",
+    "pageTitle": "Нүүр хуудас | Боловсролын яам",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Төрийн албан хаагчийн гүйцэтгэлийн тайлан",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “гүйцэтгэлийн тайлан” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “гүйцэтгэлийн тайлан” илэрсэн."
+    ]
+  },
+  {
+    "id": "07ef8834-9ffa-4493-9d3a-c012ea8cad2f",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "budget-execution",
+    "url": "https://moe.gov.mn/posts?category_id=11411",
+    "pageTitle": "Хяналт-шинжилгээ, үнэлгээ, дотоод аудитын тайлан, дүгнэлт | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "БОЛОВСРОЛЫН ЯАМНЫ 2026 ОНЫ ХАГАС ЖИЛИЙН ГҮЙЦЭТГЭЛИЙН ТАЙЛАН",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Дэд гарчигт “гүйцэтгэлийн тайлан” илэрсэн.",
+      "Хуудасны текстэд “гүйцэтгэлийн тайлан” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “гүйцэтгэлийн тайлан” илэрсэн."
+    ]
+  },
+  {
+    "id": "c4321c65-6b3c-499f-aa9a-b37e3c0af578",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "budget-execution",
+    "url": "https://moe.gov.mn/posts?category_id=15265",
+    "pageTitle": "Салбарын төсвийн шинэчлэл | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Төрийн албан хаагчийн гүйцэтгэлийн тайлан",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “гүйцэтгэлийн тайлан” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “гүйцэтгэлийн тайлан” илэрсэн."
+    ]
+  },
+  {
+    "id": "15f92ff2-a459-4b32-b770-808d5906db41",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "budget-execution",
+    "url": "https://moe.gov.mn/posts?category_id=11404",
+    "pageTitle": "Хөрөнгө оруулалтын тайлан | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Төрийн албан хаагчийн гүйцэтгэлийн тайлан",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “гүйцэтгэлийн тайлан” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “гүйцэтгэлийн тайлан” илэрсэн."
+    ]
+  },
+  {
+    "id": "fae21d8c-c588-4b0e-a135-818beb9e7f2e",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "budget-execution",
+    "url": "https://moe.gov.mn/posts?category_id=11423",
+    "pageTitle": "Худалдан авах ажиллагааны төлөвлөгөө | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Төрийн албан хаагчийн гүйцэтгэлийн тайлан",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “гүйцэтгэлийн тайлан” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “гүйцэтгэлийн тайлан” илэрсэн."
+    ]
+  },
+  {
+    "id": "2b27bbe3-48be-4da1-8528-597e51eb8193",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "budget-execution",
+    "url": "https://moe.gov.mn/posts?category_id=12414",
+    "pageTitle": "Улсын төсвийн хөрөнгө оруулалт | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Төрийн албан хаагчийн гүйцэтгэлийн тайлан",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “гүйцэтгэлийн тайлан” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “гүйцэтгэлийн тайлан” илэрсэн."
+    ]
+  },
+  {
+    "id": "6ff6b19e-e3d4-4c1a-ae6b-0c5546b23023",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "budget-execution",
+    "url": "https://moe.gov.mn/il-tod",
+    "pageTitle": "Ил тод",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Төрийн албан хаагчийн гүйцэтгэлийн тайлан",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “гүйцэтгэлийн тайлан” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “гүйцэтгэлийн тайлан” илэрсэн."
+    ]
+  },
+  {
+    "id": "966adeb0-774d-49cb-9832-39a6fbde8111",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "budget-execution",
+    "url": "https://moe.gov.mn/posts?category_id=11410",
+    "pageTitle": "Хүний нөөцийн удирдлагын ил тод байдал | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Төрийн албан хаагчийн гүйцэтгэлийн тайлан",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “гүйцэтгэлийн тайлан” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “гүйцэтгэлийн тайлан” илэрсэн."
+    ]
+  },
+  {
+    "id": "8bb9667a-fc3b-46a5-a972-3355633d05a5",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "budget-execution",
+    "url": "https://moe.gov.mn/posts?category_id=28540",
+    "pageTitle": "Төрийн албан хаагчийн гүйцэтгэлийн тайлан | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Төрийн албан хаагчийн гүйцэтгэлийн тайлан | Боловсролын яам.",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны гарчигт “гүйцэтгэлийн тайлан” илэрсэн.",
+      "Дэд гарчигт “гүйцэтгэлийн тайлан” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “гүйцэтгэлийн тайлан” илэрсэн."
+    ]
+  },
+  {
+    "id": "7d0a52c2-a17e-4b48-8fd2-5aa623e506b2",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "budget-execution",
+    "url": "https://moe.gov.mn/posts?category_id=11392",
+    "pageTitle": "Худалдан авах ажиллагаа | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Төрийн албан хаагчийн гүйцэтгэлийн тайлан",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “гүйцэтгэлийн тайлан” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “гүйцэтгэлийн тайлан” илэрсэн."
+    ]
+  },
+  {
+    "id": "3353d3cf-d65d-46ac-902e-ac5d4bf41f61",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "budget-execution",
+    "url": "https://moe.gov.mn/posts?category_id=12813",
+    "pageTitle": "Тендерийн урилга | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Төрийн албан хаагчийн гүйцэтгэлийн тайлан",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “гүйцэтгэлийн тайлан” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “гүйцэтгэлийн тайлан” илэрсэн."
+    ]
+  },
+  {
+    "id": "bc879e38-0707-4486-8bb6-ed999ba69fd5",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "budget-execution",
+    "url": "https://moe.gov.mn/posts?category_id=12814",
+    "pageTitle": "Тендерийн үр дүн | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Төрийн албан хаагчийн гүйцэтгэлийн тайлан",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “гүйцэтгэлийн тайлан” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “гүйцэтгэлийн тайлан” илэрсэн."
+    ]
+  },
+  {
+    "id": "e41ddbb6-44c5-4458-9170-bb3287261d9a",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "audit-opinion",
+    "url": "https://moe.gov.mn/v2",
+    "pageTitle": "Нүүр хуудас | Боловсролын яам",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Хяналт-шинжилгээ, үнэлгээ, дотоод аудитын тайлан, дүгнэлт",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “аудитын тайлан” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “аудитын тайлан” илэрсэн.",
+      "Хуудасны текстэд “аудит” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “аудит” илэрсэн."
+    ]
+  },
+  {
+    "id": "82c3e609-a806-44f4-af4c-ed756d67090c",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "audit-opinion",
+    "url": "https://moe.gov.mn/posts?category_id=11411",
+    "pageTitle": "Хяналт-шинжилгээ, үнэлгээ, дотоод аудитын тайлан, дүгнэлт | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Хяналт-шинжилгээ, үнэлгээ, дотоод аудитын тайлан, дүгнэлт | Боловсролын яам.",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны гарчигт “аудитын тайлан” илэрсэн.",
+      "Дэд гарчигт “аудитын тайлан” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “аудитын тайлан” илэрсэн.",
+      "Хуудасны гарчигт “аудит” илэрсэн.",
+      "Дэд гарчигт “аудит” илэрсэн.",
+      "Хуудасны текстэд “аудит” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “аудит” илэрсэн."
+    ]
+  },
+  {
+    "id": "47abe4ca-02b7-4377-be31-2e56971fa49e",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "audit-opinion",
+    "url": "https://moe.gov.mn/posts?category_id=15265",
+    "pageTitle": "Салбарын төсвийн шинэчлэл | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Хяналт-шинжилгээ, үнэлгээ, дотоод аудитын тайлан, дүгнэлт",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “аудитын тайлан” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “аудитын тайлан” илэрсэн.",
+      "Хуудасны текстэд “аудит” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “аудит” илэрсэн."
+    ]
+  },
+  {
+    "id": "e654394c-8dc4-46b3-a2f8-c18655fb1ac9",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "audit-opinion",
+    "url": "https://moe.gov.mn/posts?category_id=11404",
+    "pageTitle": "Хөрөнгө оруулалтын тайлан | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Хяналт-шинжилгээ, үнэлгээ, дотоод аудитын тайлан, дүгнэлт",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “аудитын тайлан” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “аудитын тайлан” илэрсэн.",
+      "Хуудасны текстэд “аудит” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “аудит” илэрсэн."
+    ]
+  },
+  {
+    "id": "51832188-a517-4b01-9c27-09a36c0df6e1",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "audit-opinion",
+    "url": "https://moe.gov.mn/posts?category_id=11423",
+    "pageTitle": "Худалдан авах ажиллагааны төлөвлөгөө | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Хяналт-шинжилгээ, үнэлгээ, дотоод аудитын тайлан, дүгнэлт",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “аудитын тайлан” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “аудитын тайлан” илэрсэн.",
+      "Хуудасны текстэд “аудит” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “аудит” илэрсэн."
+    ]
+  },
+  {
+    "id": "675304fc-dbf4-4ff5-841f-7c53d2256fe6",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "audit-opinion",
+    "url": "https://moe.gov.mn/posts?category_id=12414",
+    "pageTitle": "Улсын төсвийн хөрөнгө оруулалт | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Хяналт-шинжилгээ, үнэлгээ, дотоод аудитын тайлан, дүгнэлт",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “аудитын тайлан” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “аудитын тайлан” илэрсэн.",
+      "Хуудасны текстэд “аудит” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “аудит” илэрсэн."
+    ]
+  },
+  {
+    "id": "98f03d83-89c0-4868-9f6b-190d052ade7f",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "audit-opinion",
+    "url": "https://moe.gov.mn/il-tod",
+    "pageTitle": "Ил тод",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Хяналт-шинжилгээ, үнэлгээ, дотоод аудитын тайлан, дүгнэлт",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “аудитын тайлан” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “аудитын тайлан” илэрсэн.",
+      "Хуудасны текстэд “аудит” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “аудит” илэрсэн."
+    ]
+  },
+  {
+    "id": "13028ae0-45bc-4cbe-9f86-135443ef41da",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "audit-opinion",
+    "url": "https://moe.gov.mn/posts?category_id=11410",
+    "pageTitle": "Хүний нөөцийн удирдлагын ил тод байдал | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Хяналт-шинжилгээ, үнэлгээ, дотоод аудитын тайлан, дүгнэлт",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “аудитын тайлан” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “аудитын тайлан” илэрсэн.",
+      "Хуудасны текстэд “аудит” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “аудит” илэрсэн."
+    ]
+  },
+  {
+    "id": "ad6d221c-c3b0-4fbd-afd5-79c1dea76bc1",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "audit-opinion",
+    "url": "https://moe.gov.mn/posts?category_id=28540",
+    "pageTitle": "Төрийн албан хаагчийн гүйцэтгэлийн тайлан | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Хяналт-шинжилгээ, үнэлгээ, дотоод аудитын тайлан, дүгнэлт",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “аудитын тайлан” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “аудитын тайлан” илэрсэн.",
+      "Хуудасны текстэд “аудит” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “аудит” илэрсэн."
+    ]
+  },
+  {
+    "id": "3047fcfc-c903-44f4-b74a-ca37d9e6640e",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "audit-opinion",
+    "url": "https://moe.gov.mn/posts?category_id=11392",
+    "pageTitle": "Худалдан авах ажиллагаа | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Хяналт-шинжилгээ, үнэлгээ, дотоод аудитын тайлан, дүгнэлт",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “аудитын тайлан” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “аудитын тайлан” илэрсэн.",
+      "Хуудасны текстэд “аудит” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “аудит” илэрсэн."
+    ]
+  },
+  {
+    "id": "2d5a3492-8ee8-4859-974c-3d2321147732",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "audit-opinion",
+    "url": "https://moe.gov.mn/posts?category_id=12813",
+    "pageTitle": "Тендерийн урилга | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Хяналт-шинжилгээ, үнэлгээ, дотоод аудитын тайлан, дүгнэлт",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “аудитын тайлан” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “аудитын тайлан” илэрсэн.",
+      "Хуудасны текстэд “аудит” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “аудит” илэрсэн."
+    ]
+  },
+  {
+    "id": "fdba7f48-9cfe-46b2-9ba6-749b6046bc5d",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "audit-opinion",
+    "url": "https://moe.gov.mn/posts?category_id=12814",
+    "pageTitle": "Тендерийн үр дүн | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "…н нутгийн төсвийн 2021 оны хөрөнгө оруулалтын төлөвлөгөөний хэрэгжилт үр дүн\"-д хийсэн гүйцэтгэлийн аудитын тайланг төлбөрийн актын хамт Төрийн аудитын тухай хуулийн 33 дугаар зүйлийн 33.6 дахь хэсэгт заасны дагуу хүргүүлж байна.",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “аудитын тайлан” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “аудитын тайлан” илэрсэн.",
+      "Дэд гарчигт “аудит” илэрсэн.",
+      "Хуудасны текстэд “аудит” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “аудит” илэрсэн."
+    ]
+  },
+  {
+    "id": "f5eb0a8b-32bb-48a3-bf83-958565a9b138",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "procurement",
+    "url": "https://moe.gov.mn/v2",
+    "pageTitle": "Нүүр хуудас | Боловсролын яам",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Худалдан авах ажиллагааны төлөвлөгөө",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “худалдан авах ажиллагаа” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “худалдан авах ажиллагаа” илэрсэн."
+    ]
+  },
+  {
+    "id": "43b2df9d-91fa-43c8-a809-73224098d7c9",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "procurement",
+    "url": "https://moe.gov.mn/posts?category_id=11411",
+    "pageTitle": "Хяналт-шинжилгээ, үнэлгээ, дотоод аудитын тайлан, дүгнэлт | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Худалдан авах ажиллагааны төлөвлөгөө",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “худалдан авах ажиллагаа” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “худалдан авах ажиллагаа” илэрсэн."
+    ]
+  },
+  {
+    "id": "a2f55387-0900-45ec-b34e-e548a92f40df",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "procurement",
+    "url": "https://moe.gov.mn/posts?category_id=15265",
+    "pageTitle": "Салбарын төсвийн шинэчлэл | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Худалдан авах ажиллагааны төлөвлөгөө",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “худалдан авах ажиллагаа” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “худалдан авах ажиллагаа” илэрсэн."
+    ]
+  },
+  {
+    "id": "d543ca63-1e33-4866-ae07-09176df5f364",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "procurement",
+    "url": "https://moe.gov.mn/posts?category_id=11404",
+    "pageTitle": "Хөрөнгө оруулалтын тайлан | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Боловсрол, шинжлэх ухааны яамны худалдан авах ажиллагааны явцыг мэдээг тухай бүрд шинэчлэн олон нийтэд ил тод байдлаар хүргүүлж байна.",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Дэд гарчигт “худалдан авах ажиллагаа” илэрсэн.",
+      "Хуудасны текстэд “худалдан авах ажиллагаа” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “худалдан авах ажиллагаа” илэрсэн."
+    ]
+  },
+  {
+    "id": "f84b142f-4998-442e-8965-d867b57a7136",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "procurement",
+    "url": "https://moe.gov.mn/posts?category_id=11423",
+    "pageTitle": "Худалдан авах ажиллагааны төлөвлөгөө | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Худалдан авах ажиллагааны төлөвлөгөө | Боловсролын яам.",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны гарчигт “худалдан авах ажиллагаа” илэрсэн.",
+      "Дэд гарчигт “худалдан авах ажиллагаа” илэрсэн.",
+      "Хуудасны текстэд “худалдан авах ажиллагаа” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “худалдан авах ажиллагаа” илэрсэн."
+    ]
+  },
+  {
+    "id": "9ff666f1-f32f-4e7d-80e6-f05efd027054",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "procurement",
+    "url": "https://moe.gov.mn/posts?category_id=12414",
+    "pageTitle": "Улсын төсвийн хөрөнгө оруулалт | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Худалдан авах ажиллагааны төлөвлөгөө",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “худалдан авах ажиллагаа” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “худалдан авах ажиллагаа” илэрсэн."
+    ]
+  },
+  {
+    "id": "e0d338f0-d49f-48ae-8bb8-e445e71de319",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "procurement",
+    "url": "https://moe.gov.mn/il-tod",
+    "pageTitle": "Ил тод",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Худалдан авах ажиллагааны төлөвлөгөө",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “худалдан авах ажиллагаа” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “худалдан авах ажиллагаа” илэрсэн."
+    ]
+  },
+  {
+    "id": "22cb54d7-a389-4863-81a7-028a39a2dae4",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "procurement",
+    "url": "https://moe.gov.mn/posts?category_id=11410",
+    "pageTitle": "Хүний нөөцийн удирдлагын ил тод байдал | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Худалдан авах ажиллагааны төлөвлөгөө",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “худалдан авах ажиллагаа” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “худалдан авах ажиллагаа” илэрсэн."
+    ]
+  },
+  {
+    "id": "cf89911d-afac-449e-804a-c36a46a5549e",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "procurement",
+    "url": "https://moe.gov.mn/posts?category_id=28540",
+    "pageTitle": "Төрийн албан хаагчийн гүйцэтгэлийн тайлан | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Худалдан авах ажиллагааны төлөвлөгөө",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “худалдан авах ажиллагаа” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “худалдан авах ажиллагаа” илэрсэн."
+    ]
+  },
+  {
+    "id": "eeca83b8-63e3-4dfa-a66c-950346147b82",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "procurement",
+    "url": "https://moe.gov.mn/posts?category_id=11392",
+    "pageTitle": "Худалдан авах ажиллагаа | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Худалдан авах ажиллагаа | Боловсролын яам.",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны гарчигт “худалдан авах ажиллагаа” илэрсэн.",
+      "Дэд гарчигт “худалдан авах ажиллагаа” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “худалдан авах ажиллагаа” илэрсэн."
+    ]
+  },
+  {
+    "id": "60073aed-a3a0-4b38-a70c-f90d1381b41b",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "procurement",
+    "url": "https://moe.gov.mn/posts?category_id=12813",
+    "pageTitle": "Тендерийн урилга | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Худалдан авах ажиллагааны төлөвлөгөө",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “худалдан авах ажиллагаа” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “худалдан авах ажиллагаа” илэрсэн."
+    ]
+  },
+  {
+    "id": "8850a3df-75df-4fa8-a51f-175636cef2b0",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "procurement",
+    "url": "https://moe.gov.mn/posts?category_id=12814",
+    "pageTitle": "Тендерийн үр дүн | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "БОЛОВСРОЛ, ШИНЖЛЭХ УХААНЫ ЯАМНЫ 2022 ОНЫ ХУДАЛДАН АВАХ АЖИЛЛАГААНЫ ТАЙЛАН.",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Дэд гарчигт “худалдан авах ажиллагаа” илэрсэн.",
+      "Хуудасны текстэд “худалдан авах ажиллагаа” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “худалдан авах ажиллагаа” илэрсэн.",
+      "Хуудасны текстэд “худалдан авалт” илэрсэн."
+    ]
+  },
+  {
+    "id": "5370330c-9035-4cb4-840e-769e39983af0",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "tenders",
+    "url": "https://moe.gov.mn/v2",
+    "pageTitle": "Нүүр хуудас | Боловсролын яам",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Тендерийн урилга",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “тендер” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “тендер” илэрсэн.",
+      "Хуудасны текстэд “тендерийн урилга” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “тендерийн урилга” илэрсэн.",
+      "Хуудасны текстэд “тендерийн үр дүн” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “тендерийн үр дүн” илэрсэн."
+    ]
+  },
+  {
+    "id": "371e6674-74a6-4dca-ae52-df58d40e0997",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "tenders",
+    "url": "https://moe.gov.mn/posts?category_id=11411",
+    "pageTitle": "Хяналт-шинжилгээ, үнэлгээ, дотоод аудитын тайлан, дүгнэлт | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Тендерийн урилга",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “тендер” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “тендер” илэрсэн.",
+      "Хуудасны текстэд “тендерийн урилга” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “тендерийн урилга” илэрсэн.",
+      "Хуудасны текстэд “тендерийн үр дүн” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “тендерийн үр дүн” илэрсэн."
+    ]
+  },
+  {
+    "id": "7caaf8ca-80fe-4c69-a3df-85517e3b95a8",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "tenders",
+    "url": "https://moe.gov.mn/posts?category_id=15265",
+    "pageTitle": "Салбарын төсвийн шинэчлэл | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Тендерийн урилга",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “тендер” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “тендер” илэрсэн.",
+      "Хуудасны текстэд “тендерийн урилга” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “тендерийн урилга” илэрсэн.",
+      "Хуудасны текстэд “тендерийн үр дүн” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “тендерийн үр дүн” илэрсэн."
+    ]
+  },
+  {
+    "id": "f643a73b-b637-4d90-9937-f09b7466ec64",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "tenders",
+    "url": "https://moe.gov.mn/posts?category_id=11404",
+    "pageTitle": "Хөрөнгө оруулалтын тайлан | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Тендерийн урилга",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “тендер” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “тендер” илэрсэн.",
+      "Хуудасны текстэд “тендерийн урилга” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “тендерийн урилга” илэрсэн.",
+      "Хуудасны текстэд “тендерийн үр дүн” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “тендерийн үр дүн” илэрсэн."
+    ]
+  },
+  {
+    "id": "b33669a5-e1ac-46c7-9e4c-752cf674344d",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "tenders",
+    "url": "https://moe.gov.mn/posts?category_id=11423",
+    "pageTitle": "Худалдан авах ажиллагааны төлөвлөгөө | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Тендерийн урилга",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “тендер” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “тендер” илэрсэн.",
+      "Хуудасны текстэд “тендерийн урилга” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “тендерийн урилга” илэрсэн.",
+      "Хуудасны текстэд “тендерийн үр дүн” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “тендерийн үр дүн” илэрсэн."
+    ]
+  },
+  {
+    "id": "0769042b-259c-46a3-a98d-9ce68fc13eec",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "tenders",
+    "url": "https://moe.gov.mn/posts?category_id=12414",
+    "pageTitle": "Улсын төсвийн хөрөнгө оруулалт | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Тендерийн урилга",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “тендер” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “тендер” илэрсэн.",
+      "Хуудасны текстэд “тендерийн урилга” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “тендерийн урилга” илэрсэн.",
+      "Хуудасны текстэд “тендерийн үр дүн” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “тендерийн үр дүн” илэрсэн."
+    ]
+  },
+  {
+    "id": "a0146d63-efe6-4e97-a451-8666d3de5d7d",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "tenders",
+    "url": "https://moe.gov.mn/il-tod",
+    "pageTitle": "Ил тод",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Тендерийн урилга",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “тендер” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “тендер” илэрсэн.",
+      "Хуудасны текстэд “тендерийн урилга” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “тендерийн урилга” илэрсэн.",
+      "Хуудасны текстэд “тендерийн үр дүн” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “тендерийн үр дүн” илэрсэн."
+    ]
+  },
+  {
+    "id": "6d192338-24bc-4819-9b87-5d29c267eed0",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "tenders",
+    "url": "https://moe.gov.mn/posts?category_id=11410",
+    "pageTitle": "Хүний нөөцийн удирдлагын ил тод байдал | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Тендерийн урилга",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “тендер” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “тендер” илэрсэн.",
+      "Хуудасны текстэд “тендерийн урилга” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “тендерийн урилга” илэрсэн.",
+      "Хуудасны текстэд “тендерийн үр дүн” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “тендерийн үр дүн” илэрсэн."
+    ]
+  },
+  {
+    "id": "f0207eaf-872e-4585-b1fe-f87818e9a5e7",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "tenders",
+    "url": "https://moe.gov.mn/posts?category_id=28540",
+    "pageTitle": "Төрийн албан хаагчийн гүйцэтгэлийн тайлан | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Тендерийн урилга",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “тендер” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “тендер” илэрсэн.",
+      "Хуудасны текстэд “тендерийн урилга” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “тендерийн урилга” илэрсэн.",
+      "Хуудасны текстэд “тендерийн үр дүн” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “тендерийн үр дүн” илэрсэн."
+    ]
+  },
+  {
+    "id": "b11117c9-0cc9-4694-886e-38b82b489ca0",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "tenders",
+    "url": "https://moe.gov.mn/posts?category_id=11392",
+    "pageTitle": "Худалдан авах ажиллагаа | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Тендерийн урилга",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Дэд гарчигт “тендер” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “тендер” илэрсэн.",
+      "Дэд гарчигт “тендерийн урилга” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “тендерийн урилга” илэрсэн.",
+      "Хуудасны текстэд “тендерийн үр дүн” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “тендерийн үр дүн” илэрсэн."
+    ]
+  },
+  {
+    "id": "6c0a5ec7-1bc5-48db-a3da-51859cdffbe8",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "tenders",
+    "url": "https://moe.gov.mn/posts?category_id=12813",
+    "pageTitle": "Тендерийн урилга | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Тендерийн урилга | Боловсролын яам.",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны гарчигт “тендер” илэрсэн.",
+      "Дэд гарчигт “тендер” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “тендер” илэрсэн.",
+      "Хуудасны гарчигт “тендерийн урилга” илэрсэн.",
+      "Дэд гарчигт “тендерийн урилга” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “тендерийн урилга” илэрсэн.",
+      "Хуудасны текстэд “тендерийн үр дүн” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “тендерийн үр дүн” илэрсэн."
+    ]
+  },
+  {
+    "id": "61a0d7e2-3f49-4528-abab-e00bd013f9ce",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "tenders",
+    "url": "https://moe.gov.mn/posts?category_id=12814",
+    "pageTitle": "Тендерийн үр дүн | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Тендерийн үр дүн | Боловсролын яам.",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны гарчигт “тендер” илэрсэн.",
+      "Дэд гарчигт “тендер” илэрсэн.",
+      "Хуудасны текстэд “тендер” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “тендер” илэрсэн.",
+      "Хуудасны текстэд “тендерийн урилга” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “тендерийн урилга” илэрсэн.",
+      "Хуудасны гарчигт “тендерийн үр дүн” илэрсэн.",
+      "Дэд гарчигт “тендерийн үр дүн” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “тендерийн үр дүн” илэрсэн."
+    ]
+  },
+  {
+    "id": "e41c37c5-a90a-4e5f-8de6-da47744fe777",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "glass-account",
+    "url": "https://moe.gov.mn/v2",
+    "pageTitle": "Нүүр хуудас | Боловсролын яам",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "…урьдчилан сэргийлэх төлөвлөгөөний тайланЗөвлөмж, гарын авлагаУрьдчилан сэргийлэх, соён гэгээрүүлэх Шилэн дансТөсвийн ерөнхийлөн захирагчТөсвийн шууд захирагчТөрийн болон албаны нууцЖендэр 11-11 ТӨВE-ZASAGИЛГЭЭЛТ-2100 Facebook Twitter Youtube card яамны тухайС…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “шилэн данс” илэрсэн."
+    ]
+  },
+  {
+    "id": "8c46f863-490f-4fa0-a9b0-b7997926e50c",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "glass-account",
+    "url": "https://moe.gov.mn/posts?category_id=11411",
+    "pageTitle": "Хяналт-шинжилгээ, үнэлгээ, дотоод аудитын тайлан, дүгнэлт | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "…ийдвэрлэсэн байдал, нягтлан бодох бүртгэлийн хөтлөлт, санхүүгийн болон бусад тайлангийн тайлагналт, шилэн дансны тухай хуулийн хэрэгжилтийн байдалд төлөвлөгөөт дотоод аудитыг хийж ажиллалаа.",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Дэд гарчигт “шилэн данс” илэрсэн.",
+      "Хуудасны текстэд “шилэн данс” илэрсэн."
+    ]
+  },
+  {
+    "id": "067546f5-a45c-417b-ab33-d354846c3ffd",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "glass-account",
+    "url": "https://moe.gov.mn/posts?category_id=15265",
+    "pageTitle": "Салбарын төсвийн шинэчлэл | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "…урьдчилан сэргийлэх төлөвлөгөөний тайланЗөвлөмж, гарын авлагаУрьдчилан сэргийлэх, соён гэгээрүүлэх Шилэн дансТөсвийн ерөнхийлөн захирагчТөсвийн шууд захирагчТөрийн болон албаны нууцЖендэр 11-11 ТӨВE-ZASAGИЛГЭЭЛТ-2100 Facebook Twitter Youtube card яамны тухайС…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Дэд гарчигт “шилэн данс” илэрсэн."
+    ]
+  },
+  {
+    "id": "54203ffa-75b8-4004-9e00-03479443cab9",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "glass-account",
+    "url": "https://moe.gov.mn/posts?category_id=11404",
+    "pageTitle": "Хөрөнгө оруулалтын тайлан | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "…урьдчилан сэргийлэх төлөвлөгөөний тайланЗөвлөмж, гарын авлагаУрьдчилан сэргийлэх, соён гэгээрүүлэх Шилэн дансТөсвийн ерөнхийлөн захирагчТөсвийн шууд захирагчТөрийн болон албаны нууцЖендэр 11-11 ТӨВE-ZASAGИЛГЭЭЛТ-2100 Facebook Twitter Youtube card яамны тухайС…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Дэд гарчигт “шилэн данс” илэрсэн."
+    ]
+  },
+  {
+    "id": "156081c7-7863-4abc-a40f-1bb6b2374d31",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "glass-account",
+    "url": "https://moe.gov.mn/posts?category_id=11423",
+    "pageTitle": "Худалдан авах ажиллагааны төлөвлөгөө | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "…урьдчилан сэргийлэх төлөвлөгөөний тайланЗөвлөмж, гарын авлагаУрьдчилан сэргийлэх, соён гэгээрүүлэх Шилэн дансТөсвийн ерөнхийлөн захирагчТөсвийн шууд захирагчТөрийн болон албаны нууцЖендэр 11-11 ТӨВE-ZASAGИЛГЭЭЛТ-2100 Facebook Twitter Youtube card яамны тухайС…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Дэд гарчигт “шилэн данс” илэрсэн."
+    ]
+  },
+  {
+    "id": "9317432e-75ee-4bc5-8a89-7e0423380bcc",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "glass-account",
+    "url": "https://moe.gov.mn/posts?category_id=12414",
+    "pageTitle": "Улсын төсвийн хөрөнгө оруулалт | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "…урьдчилан сэргийлэх төлөвлөгөөний тайланЗөвлөмж, гарын авлагаУрьдчилан сэргийлэх, соён гэгээрүүлэх Шилэн дансТөсвийн ерөнхийлөн захирагчТөсвийн шууд захирагчТөрийн болон албаны нууцЖендэр 11-11 ТӨВE-ZASAGИЛГЭЭЛТ-2100 Facebook Twitter Youtube card яамны тухайС…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Дэд гарчигт “шилэн данс” илэрсэн."
+    ]
+  },
+  {
+    "id": "6195d71e-39c0-4fdc-a74f-11c90a51a67f",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "glass-account",
+    "url": "https://moe.gov.mn/il-tod",
+    "pageTitle": "Ил тод",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "…урьдчилан сэргийлэх төлөвлөгөөний тайланЗөвлөмж, гарын авлагаУрьдчилан сэргийлэх, соён гэгээрүүлэх Шилэн дансТөсвийн ерөнхийлөн захирагчТөсвийн шууд захирагчТөрийн болон албаны нууцЖендэр 11-11 ТӨВE-ZASAGИЛГЭЭЛТ-2100 Facebook Twitter Youtube card яамны тухайС…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “шилэн данс” илэрсэн."
+    ]
+  },
+  {
+    "id": "c35860f8-79c8-4baf-ba7d-588fb1f6634d",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "glass-account",
+    "url": "https://moe.gov.mn/posts?category_id=11410",
+    "pageTitle": "Хүний нөөцийн удирдлагын ил тод байдал | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "…урьдчилан сэргийлэх төлөвлөгөөний тайланЗөвлөмж, гарын авлагаУрьдчилан сэргийлэх, соён гэгээрүүлэх Шилэн дансТөсвийн ерөнхийлөн захирагчТөсвийн шууд захирагчТөрийн болон албаны нууцЖендэр 11-11 ТӨВE-ZASAGИЛГЭЭЛТ-2100 Facebook Twitter Youtube card яамны тухайС…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Дэд гарчигт “шилэн данс” илэрсэн."
+    ]
+  },
+  {
+    "id": "aec79721-ac9e-45e5-bef1-d4dca8987903",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "glass-account",
+    "url": "https://moe.gov.mn/posts?category_id=28540",
+    "pageTitle": "Төрийн албан хаагчийн гүйцэтгэлийн тайлан | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "…урьдчилан сэргийлэх төлөвлөгөөний тайланЗөвлөмж, гарын авлагаУрьдчилан сэргийлэх, соён гэгээрүүлэх Шилэн дансТөсвийн ерөнхийлөн захирагчТөсвийн шууд захирагчТөрийн болон албаны нууцЖендэр 11-11 ТӨВE-ZASAGИЛГЭЭЛТ-2100 Facebook Twitter Youtube card яамны тухайС…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Дэд гарчигт “шилэн данс” илэрсэн."
+    ]
+  },
+  {
+    "id": "17a79973-b281-4bad-be8c-1fa3c5db0295",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "glass-account",
+    "url": "https://moe.gov.mn/posts?category_id=11392",
+    "pageTitle": "Худалдан авах ажиллагаа | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "…урьдчилан сэргийлэх төлөвлөгөөний тайланЗөвлөмж, гарын авлагаУрьдчилан сэргийлэх, соён гэгээрүүлэх Шилэн дансТөсвийн ерөнхийлөн захирагчТөсвийн шууд захирагчТөрийн болон албаны нууцЖендэр 11-11 ТӨВE-ZASAGИЛГЭЭЛТ-2100 Facebook Twitter Youtube card яамны тухайС…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Дэд гарчигт “шилэн данс” илэрсэн."
+    ]
+  },
+  {
+    "id": "99908cfa-4512-446c-9e97-75daaf0c73cb",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "glass-account",
+    "url": "https://moe.gov.mn/posts?category_id=12813",
+    "pageTitle": "Тендерийн урилга | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "…урьдчилан сэргийлэх төлөвлөгөөний тайланЗөвлөмж, гарын авлагаУрьдчилан сэргийлэх, соён гэгээрүүлэх Шилэн дансТөсвийн ерөнхийлөн захирагчТөсвийн шууд захирагчТөрийн болон албаны нууцЖендэр 11-11 ТӨВE-ZASAGИЛГЭЭЛТ-2100 Facebook Twitter Youtube card яамны тухайС…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Дэд гарчигт “шилэн данс” илэрсэн."
+    ]
+  },
+  {
+    "id": "500173a8-6ff3-45c2-b45d-756fe62ebe67",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "glass-account",
+    "url": "https://moe.gov.mn/posts?category_id=12814",
+    "pageTitle": "Тендерийн үр дүн | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "…урьдчилан сэргийлэх төлөвлөгөөний тайланЗөвлөмж, гарын авлагаУрьдчилан сэргийлэх, соён гэгээрүүлэх Шилэн дансТөсвийн ерөнхийлөн захирагчТөсвийн шууд захирагчТөрийн болон албаны нууцЖендэр 11-11 ТӨВE-ZASAGИЛГЭЭЛТ-2100 Facebook Twitter Youtube card яамны тухайС…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Дэд гарчигт “шилэн данс” илэрсэн."
+    ]
+  },
+  {
+    "id": "3d7fff15-5c98-4aeb-9bf4-5c6db0c15aaa",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "activity-report",
+    "url": "https://moe.gov.mn/v2",
+    "pageTitle": "Нүүр хуудас | Боловсролын яам",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Хяналт-шинжилгээ, үнэлгээ, дотоод аудитын тайлан, дүгнэлт",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “хяналт-шинжилгээ” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “хяналт-шинжилгээ” илэрсэн.",
+      "Хуудасны текстэд “дотоод аудит” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “дотоод аудит” илэрсэн."
+    ]
+  },
+  {
+    "id": "b6e59027-68b0-401b-a454-c2a920ae070c",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "activity-report",
+    "url": "https://moe.gov.mn/posts?category_id=11411",
+    "pageTitle": "Хяналт-шинжилгээ, үнэлгээ, дотоод аудитын тайлан, дүгнэлт | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Хяналт-шинжилгээ, үнэлгээ, дотоод аудитын тайлан, дүгнэлт | Боловсролын яам.",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны гарчигт “хяналт-шинжилгээ” илэрсэн.",
+      "Дэд гарчигт “хяналт-шинжилгээ” илэрсэн.",
+      "Хуудасны текстэд “хяналт-шинжилгээ” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “хяналт-шинжилгээ” илэрсэн.",
+      "Дэд гарчигт “үнэлгээний тайлан” илэрсэн.",
+      "Хуудасны текстэд “үнэлгээний тайлан” илэрсэн.",
+      "Хуудасны гарчигт “дотоод аудит” илэрсэн.",
+      "Дэд гарчигт “дотоод аудит” илэрсэн.",
+      "Хуудасны текстэд “дотоод аудит” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “дотоод аудит” илэрсэн."
+    ]
+  },
+  {
+    "id": "aff4a292-2d10-4385-98d7-7c656dbabaa6",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "activity-report",
+    "url": "https://moe.gov.mn/posts?category_id=15265",
+    "pageTitle": "Салбарын төсвийн шинэчлэл | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Хяналт-шинжилгээ, үнэлгээ, дотоод аудитын тайлан, дүгнэлт",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “хяналт-шинжилгээ” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “хяналт-шинжилгээ” илэрсэн.",
+      "Хуудасны текстэд “дотоод аудит” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “дотоод аудит” илэрсэн."
+    ]
+  },
+  {
+    "id": "7f793298-8fc8-4737-ac78-e81f69cf8227",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "activity-report",
+    "url": "https://moe.gov.mn/posts?category_id=11404",
+    "pageTitle": "Хөрөнгө оруулалтын тайлан | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Хяналт-шинжилгээ, үнэлгээ, дотоод аудитын тайлан, дүгнэлт",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “хяналт-шинжилгээ” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “хяналт-шинжилгээ” илэрсэн.",
+      "Хуудасны текстэд “дотоод аудит” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “дотоод аудит” илэрсэн."
+    ]
+  },
+  {
+    "id": "118491a9-34d8-4f64-a82c-958242a70c8f",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "activity-report",
+    "url": "https://moe.gov.mn/posts?category_id=11423",
+    "pageTitle": "Худалдан авах ажиллагааны төлөвлөгөө | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Хяналт-шинжилгээ, үнэлгээ, дотоод аудитын тайлан, дүгнэлт",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “хяналт-шинжилгээ” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “хяналт-шинжилгээ” илэрсэн.",
+      "Хуудасны текстэд “дотоод аудит” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “дотоод аудит” илэрсэн."
+    ]
+  },
+  {
+    "id": "3d53b01a-6f99-44d8-8680-54642e507890",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "activity-report",
+    "url": "https://moe.gov.mn/posts?category_id=12414",
+    "pageTitle": "Улсын төсвийн хөрөнгө оруулалт | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Хяналт-шинжилгээ, үнэлгээ, дотоод аудитын тайлан, дүгнэлт",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “хяналт-шинжилгээ” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “хяналт-шинжилгээ” илэрсэн.",
+      "Хуудасны текстэд “дотоод аудит” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “дотоод аудит” илэрсэн."
+    ]
+  },
+  {
+    "id": "a16ea6bf-9a85-4d80-a1f5-7db60a6958d2",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "activity-report",
+    "url": "https://moe.gov.mn/il-tod",
+    "pageTitle": "Ил тод",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Хяналт-шинжилгээ, үнэлгээ, дотоод аудитын тайлан, дүгнэлт",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “хяналт-шинжилгээ” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “хяналт-шинжилгээ” илэрсэн.",
+      "Хуудасны текстэд “дотоод аудит” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “дотоод аудит” илэрсэн."
+    ]
+  },
+  {
+    "id": "f530ff4e-992a-4827-aa01-424504125c56",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "activity-report",
+    "url": "https://moe.gov.mn/posts?category_id=11410",
+    "pageTitle": "Хүний нөөцийн удирдлагын ил тод байдал | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Хяналт-шинжилгээ, үнэлгээ, дотоод аудитын тайлан, дүгнэлт",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “хяналт-шинжилгээ” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “хяналт-шинжилгээ” илэрсэн.",
+      "Хуудасны текстэд “дотоод аудит” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “дотоод аудит” илэрсэн."
+    ]
+  },
+  {
+    "id": "d6f75154-ca85-4620-80f0-09c6bc8a8dc2",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "activity-report",
+    "url": "https://moe.gov.mn/posts?category_id=28540",
+    "pageTitle": "Төрийн албан хаагчийн гүйцэтгэлийн тайлан | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Хяналт-шинжилгээ, үнэлгээ, дотоод аудитын тайлан, дүгнэлт",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “хяналт-шинжилгээ” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “хяналт-шинжилгээ” илэрсэн.",
+      "Хуудасны текстэд “дотоод аудит” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “дотоод аудит” илэрсэн."
+    ]
+  },
+  {
+    "id": "338ca54c-5599-47b7-a0a5-08a2aea35bab",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "activity-report",
+    "url": "https://moe.gov.mn/posts?category_id=11392",
+    "pageTitle": "Худалдан авах ажиллагаа | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Хяналт-шинжилгээ, үнэлгээ, дотоод аудитын тайлан, дүгнэлт",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “хяналт-шинжилгээ” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “хяналт-шинжилгээ” илэрсэн.",
+      "Хуудасны текстэд “дотоод аудит” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “дотоод аудит” илэрсэн."
+    ]
+  },
+  {
+    "id": "d5c14fed-feab-48a5-b8de-d1130384d13e",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "activity-report",
+    "url": "https://moe.gov.mn/posts?category_id=12813",
+    "pageTitle": "Тендерийн урилга | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Хяналт-шинжилгээ, үнэлгээ, дотоод аудитын тайлан, дүгнэлт",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “хяналт-шинжилгээ” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “хяналт-шинжилгээ” илэрсэн.",
+      "Хуудасны текстэд “дотоод аудит” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “дотоод аудит” илэрсэн."
+    ]
+  },
+  {
+    "id": "a41bc965-452b-4060-b646-5339ec80e1c6",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "activity-report",
+    "url": "https://moe.gov.mn/posts?category_id=12814",
+    "pageTitle": "Тендерийн үр дүн | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "…рэгжүүлж буй “Боловсролын чанарын шинэчлэл” төслийн хүрээнд эрх бүхий тендерт оролцогчдоос “Төслийн хяналт-шинжилгээ, үнэлгээний зөвлөх”-ийн сонгон шалгаруулалтад хүсэлт ирүүлэхийг урьсан. 2022 оны 6 дугаар сарын 21-ний өдөр дараахь хувь хүнд гэрээ байгуулах эрх олг…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “хяналт-шинжилгээ” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “хяналт-шинжилгээ” илэрсэн.",
+      "Хуудасны текстэд “дотоод аудит” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “дотоод аудит” илэрсэн."
+    ]
+  },
+  {
+    "id": "4b983fd3-b9bb-4e1d-bc32-3c45e868416d",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "human-resources",
+    "url": "https://moe.gov.mn/v2",
+    "pageTitle": "Нүүр хуудас | Боловсролын яам",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Хүний нөөц",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “хүний нөөц” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “хүний нөөц” илэрсэн.",
+      "Хуудасны текстэд “сул орон тоо” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “сул орон тоо” илэрсэн.",
+      "Хуудасны текстэд “сонгон шалгаруулалт” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “сонгон шалгаруулалт” илэрсэн."
+    ]
+  },
+  {
+    "id": "b8a8972f-2c73-4579-8480-10779cd70c49",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "human-resources",
+    "url": "https://moe.gov.mn/posts?category_id=11411",
+    "pageTitle": "Хяналт-шинжилгээ, үнэлгээ, дотоод аудитын тайлан, дүгнэлт | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "…жүүлэх замаар оюуны өндөр боловсролтой, ёс суртахууны төлөвшилтэй, эрүүл чийрэг, өрсөлдөх чадвартай хүний нөөцийг бэлтгэх, хөгжүүлэхэд оршино.\" гэсэн эрхэм зорилгын хүрээнд үйл ажиллагааны стратегийн зорилт, зорилго, тэргүүлэх чиглэлээ тодорхойлон хэрэгжүүлж б…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “хүний нөөц” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “хүний нөөц” илэрсэн.",
+      "Хуудасны текстэд “сул орон тоо” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “сул орон тоо” илэрсэн.",
+      "Хуудасны текстэд “сонгон шалгаруулалт” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “сонгон шалгаруулалт” илэрсэн."
+    ]
+  },
+  {
+    "id": "e25ee8a4-d565-4bb7-94f9-620ca48e5158",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "human-resources",
+    "url": "https://moe.gov.mn/posts?category_id=15265",
+    "pageTitle": "Салбарын төсвийн шинэчлэл | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Хүний нөөц",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “хүний нөөц” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “хүний нөөц” илэрсэн.",
+      "Хуудасны текстэд “сул орон тоо” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “сул орон тоо” илэрсэн.",
+      "Хуудасны текстэд “сонгон шалгаруулалт” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “сонгон шалгаруулалт” илэрсэн."
+    ]
+  },
+  {
+    "id": "a33dcf05-08bf-478f-a2b0-f3a5fbf6117b",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "human-resources",
+    "url": "https://moe.gov.mn/posts?category_id=11404",
+    "pageTitle": "Хөрөнгө оруулалтын тайлан | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Хүний нөөц",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “хүний нөөц” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “хүний нөөц” илэрсэн.",
+      "Хуудасны текстэд “сул орон тоо” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “сул орон тоо” илэрсэн.",
+      "Хуудасны текстэд “сонгон шалгаруулалт” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “сонгон шалгаруулалт” илэрсэн."
+    ]
+  },
+  {
+    "id": "ed6e95f1-b871-412e-b245-183420885cb1",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "human-resources",
+    "url": "https://moe.gov.mn/posts?category_id=11423",
+    "pageTitle": "Худалдан авах ажиллагааны төлөвлөгөө | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Хүний нөөц",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “хүний нөөц” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “хүний нөөц” илэрсэн.",
+      "Хуудасны текстэд “сул орон тоо” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “сул орон тоо” илэрсэн.",
+      "Хуудасны текстэд “сонгон шалгаруулалт” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “сонгон шалгаруулалт” илэрсэн."
+    ]
+  },
+  {
+    "id": "2c607d5b-617f-4cea-ad2a-b835847e80af",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "human-resources",
+    "url": "https://moe.gov.mn/posts?category_id=12414",
+    "pageTitle": "Улсын төсвийн хөрөнгө оруулалт | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Хүний нөөц",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “хүний нөөц” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “хүний нөөц” илэрсэн.",
+      "Хуудасны текстэд “сул орон тоо” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “сул орон тоо” илэрсэн.",
+      "Хуудасны текстэд “сонгон шалгаруулалт” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “сонгон шалгаруулалт” илэрсэн."
+    ]
+  },
+  {
+    "id": "d6656892-c562-4454-9aff-98aaa955d7c6",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "human-resources",
+    "url": "https://moe.gov.mn/il-tod",
+    "pageTitle": "Ил тод",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Хүний нөөц",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “хүний нөөц” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “хүний нөөц” илэрсэн.",
+      "Хуудасны текстэд “сул орон тоо” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “сул орон тоо” илэрсэн.",
+      "Хуудасны текстэд “сонгон шалгаруулалт” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “сонгон шалгаруулалт” илэрсэн."
+    ]
+  },
+  {
+    "id": "2b91a2bc-9d38-4057-bd0b-6300f139c946",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "human-resources",
+    "url": "https://moe.gov.mn/posts?category_id=11410",
+    "pageTitle": "Хүний нөөцийн удирдлагын ил тод байдал | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Хүний нөөцийн удирдлагын ил тод байдал | Боловсролын яам.",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны гарчигт “хүний нөөц” илэрсэн.",
+      "Дэд гарчигт “хүний нөөц” илэрсэн.",
+      "Хуудасны текстэд “хүний нөөц” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “хүний нөөц” илэрсэн.",
+      "Хуудасны текстэд “сул орон тоо” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “сул орон тоо” илэрсэн.",
+      "Дэд гарчигт “сонгон шалгаруулалт” илэрсэн.",
+      "Хуудасны текстэд “сонгон шалгаруулалт” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “сонгон шалгаруулалт” илэрсэн."
+    ]
+  },
+  {
+    "id": "b0c9e6f9-731f-4d7d-b44f-9efca74dd4c5",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "human-resources",
+    "url": "https://moe.gov.mn/posts?category_id=28540",
+    "pageTitle": "Төрийн албан хаагчийн гүйцэтгэлийн тайлан | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Хүний нөөц",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “хүний нөөц” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “хүний нөөц” илэрсэн.",
+      "Хуудасны текстэд “сул орон тоо” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “сул орон тоо” илэрсэн.",
+      "Хуудасны текстэд “сонгон шалгаруулалт” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “сонгон шалгаруулалт” илэрсэн."
+    ]
+  },
+  {
+    "id": "b2b6b6b3-512f-49b7-9ae4-3e861cc93b8e",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "human-resources",
+    "url": "https://moe.gov.mn/posts?category_id=11392",
+    "pageTitle": "Худалдан авах ажиллагаа | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Хүний нөөц",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “хүний нөөц” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “хүний нөөц” илэрсэн.",
+      "Хуудасны текстэд “сул орон тоо” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “сул орон тоо” илэрсэн.",
+      "Хуудасны текстэд “сонгон шалгаруулалт” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “сонгон шалгаруулалт” илэрсэн."
+    ]
+  },
+  {
+    "id": "578fbf97-7173-4a41-a3f5-2f9805397062",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "human-resources",
+    "url": "https://moe.gov.mn/posts?category_id=12813",
+    "pageTitle": "Тендерийн урилга | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Хүний нөөц",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “хүний нөөц” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “хүний нөөц” илэрсэн.",
+      "Хуудасны текстэд “сул орон тоо” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “сул орон тоо” илэрсэн.",
+      "Хуудасны текстэд “сонгон шалгаруулалт” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “сонгон шалгаруулалт” илэрсэн."
+    ]
+  },
+  {
+    "id": "04c6abd7-723b-40c9-85ee-66fe212e57a1",
+    "scanId": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "requirementId": "human-resources",
+    "url": "https://moe.gov.mn/posts?category_id=12814",
+    "pageTitle": "Тендерийн үр дүн | Боловсролын яам.",
+    "capturedAt": "2026-11-27T21:35:50.351Z",
+    "snippet": "Хүний нөөц",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “хүний нөөц” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “хүний нөөц” илэрсэн.",
+      "Хуудасны текстэд “сул орон тоо” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “сул орон тоо” илэрсэн.",
+      "Хуудасны текстэд “сонгон шалгаруулалт” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “сонгон шалгаруулалт” илэрсэн."
+    ]
+  },
+  {
+    "id": "f985d5e3-18ac-4775-b17b-64aa4a4b5801",
+    "scanId": "739b67a7-a800-4dc5-8ed9-2fc6d4034224",
+    "organizationId": "ulaanbaatar-city",
+    "requirementId": "tenders",
+    "url": "https://ulaanbaatar.mn/home",
+    "pageTitle": "Улаанбаатар хот",
+    "capturedAt": "2026-11-27T21:35:52.195Z",
+    "snippet": "…Хамгийн их авсан үйлчилгээҮйлчилгээнүүдУлаанбаатар хотын СтатистикНийслэлийн шуурхайТогтоол захирамжТендерДэлгэрэнгүй Цахим системүүдНийслэлийн нутгийн захиргааны байгууллагуудаас үзүүлж байгаа төрийн үйлчилгээнд мэдээллийн технологийн ухаалаг шийдлүүдийг…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Дэд гарчигт “тендер” илэрсэн."
+    ]
+  },
+  {
+    "id": "82025b58-7f08-429c-9320-952801db3e5d",
+    "scanId": "739b67a7-a800-4dc5-8ed9-2fc6d4034224",
+    "organizationId": "ulaanbaatar-city",
+    "requirementId": "glass-account",
+    "url": "https://ulaanbaatar.mn/home",
+    "pageTitle": "Улаанбаатар хот",
+    "capturedAt": "2026-11-27T21:35:52.195Z",
+    "snippet": "…, мэдээлэл ···24 Мега төсөл ···Захирамж шийдвэр ···Харьяа байгууллагууд···Aвлигын эсрэг шинэтгэл ···Шилэн данс ···Нийслэлийн бонд···Санал асуулга···-°Шинэ мэдээLiveФото сурвалжилгаПостерПодкастЦаг үеийн мэдээХарьяа газрын мэдээХэвлэлийн тоймФото сурвалжилгаХам…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “шилэн данс” илэрсэн."
+    ]
+  },
+  {
+    "id": "d72d857b-00c0-40e5-93ae-cb0965296648",
+    "scanId": "739b67a7-a800-4dc5-8ed9-2fc6d4034224",
+    "organizationId": "ulaanbaatar-city",
+    "requirementId": "glass-account",
+    "url": "https://ulaanbaatar.mn/search",
+    "pageTitle": "Улаанбаатар хот",
+    "capturedAt": "2026-11-27T21:35:52.195Z",
+    "snippet": "…, мэдээлэл ···24 Мега төсөл ···Захирамж шийдвэр ···Харьяа байгууллагууд···Aвлигын эсрэг шинэтгэл ···Шилэн данс ···Нийслэлийн бонд···Санал асуулга···-°Түлхүүр үгМэдээний төрөлХайх Цэвэрлэх010 / pageХаягМонгол Улс, Улаанбаатар хот, Хан-Уул дүүрэг, Наадамчдын зам…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “шилэн данс” илэрсэн."
+    ]
+  },
+  {
+    "id": "c0efc5cb-599a-485a-bd68-10a3ce40f0ef",
+    "scanId": "739b67a7-a800-4dc5-8ed9-2fc6d4034224",
+    "organizationId": "ulaanbaatar-city",
+    "requirementId": "glass-account",
+    "url": "https://ulaanbaatar.mn/government",
+    "pageTitle": "Улаанбаатар хот",
+    "capturedAt": "2026-11-27T21:35:52.195Z",
+    "snippet": "…, мэдээлэл ···24 Мега төсөл ···Захирамж шийдвэр ···Харьяа байгууллагууд···Aвлигын эсрэг шинэтгэл ···Шилэн данс ···Нийслэлийн бонд···Санал асуулга···-°No Data0ХаягМонгол Улс, Улаанбаатар хот, Хан-Уул дүүрэг, Наадамчдын зам 1200, Арцатын ам, 23-р хороо, 17100Бид…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “шилэн данс” илэрсэн."
+    ]
+  },
+  {
+    "id": "ffeefb32-6aa0-4feb-a455-83eab0185279",
+    "scanId": "739b67a7-a800-4dc5-8ed9-2fc6d4034224",
+    "organizationId": "ulaanbaatar-city",
+    "requirementId": "glass-account",
+    "url": "https://ulaanbaatar.mn/http://tsag-agaar.mn",
+    "pageTitle": "Улаанбаатар хот",
+    "capturedAt": "2026-11-27T21:35:52.195Z",
+    "snippet": "…, мэдээлэл ···24 Мега төсөл ···Захирамж шийдвэр ···Харьяа байгууллагууд···Aвлигын эсрэг шинэтгэл ···Шилэн данс ···Нийслэлийн бонд···Санал асуулга···-°404Уучлаарай, хуудас олдсонгүйНүүр хуудасруу буцахХаягМонгол Улс, Улаанбаатар хот, Хан-Уул дүүрэг, Наадамчдын…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “шилэн данс” илэрсэн."
+    ]
+  },
+  {
+    "id": "232447e5-c3cc-474f-bbd8-eb1dbc38d536",
+    "scanId": "739b67a7-a800-4dc5-8ed9-2fc6d4034224",
+    "organizationId": "ulaanbaatar-city",
+    "requirementId": "glass-account",
+    "url": "https://ulaanbaatar.mn/http://agaar.mn/index",
+    "pageTitle": "Улаанбаатар хот",
+    "capturedAt": "2026-11-27T21:35:52.195Z",
+    "snippet": "…, мэдээлэл ···24 Мега төсөл ···Захирамж шийдвэр ···Харьяа байгууллагууд···Aвлигын эсрэг шинэтгэл ···Шилэн данс ···Нийслэлийн бонд···Санал асуулга···-°404Уучлаарай, хуудас олдсонгүйНүүр хуудасруу буцахХаягМонгол Улс, Улаанбаатар хот, Хан-Уул дүүрэг, Наадамчдын…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “шилэн данс” илэрсэн."
+    ]
+  },
+  {
+    "id": "6cbc6752-d0bd-4b2d-ba8b-90061a3ad4b3",
+    "scanId": "739b67a7-a800-4dc5-8ed9-2fc6d4034224",
+    "organizationId": "ulaanbaatar-city",
+    "requirementId": "glass-account",
+    "url": "https://ulaanbaatar.mn/https://www.facebook.com/niisleliinmedeee",
+    "pageTitle": "Улаанбаатар хот",
+    "capturedAt": "2026-11-27T21:35:52.195Z",
+    "snippet": "…, мэдээлэл ···24 Мега төсөл ···Захирамж шийдвэр ···Харьяа байгууллагууд···Aвлигын эсрэг шинэтгэл ···Шилэн данс ···Нийслэлийн бонд···Санал асуулга···-°404Уучлаарай, хуудас олдсонгүйНүүр хуудасруу буцахХаягМонгол Улс, Улаанбаатар хот, Хан-Уул дүүрэг, Наадамчдын…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “шилэн данс” илэрсэн."
+    ]
+  },
+  {
+    "id": "c4fc6308-98c0-4809-b85a-f7d0b1ff9a9b",
+    "scanId": "739b67a7-a800-4dc5-8ed9-2fc6d4034224",
+    "organizationId": "ulaanbaatar-city",
+    "requirementId": "glass-account",
+    "url": "https://ulaanbaatar.mn/https://twitter.com/MayorofUB",
+    "pageTitle": "Улаанбаатар хот",
+    "capturedAt": "2026-11-27T21:35:52.195Z",
+    "snippet": "…, мэдээлэл ···24 Мега төсөл ···Захирамж шийдвэр ···Харьяа байгууллагууд···Aвлигын эсрэг шинэтгэл ···Шилэн данс ···Нийслэлийн бонд···Санал асуулга···-°404Уучлаарай, хуудас олдсонгүйНүүр хуудасруу буцахХаягМонгол Улс, Улаанбаатар хот, Хан-Уул дүүрэг, Наадамчдын…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “шилэн данс” илэрсэн."
+    ]
+  },
+  {
+    "id": "15162d75-0e07-4d86-9934-4cc51e2e332c",
+    "scanId": "739b67a7-a800-4dc5-8ed9-2fc6d4034224",
+    "organizationId": "ulaanbaatar-city",
+    "requirementId": "glass-account",
+    "url": "https://ulaanbaatar.mn/https://www.youtube.com/user/MongoliaUlaanbaatar/videos",
+    "pageTitle": "Улаанбаатар хот",
+    "capturedAt": "2026-11-27T21:35:52.195Z",
+    "snippet": "…, мэдээлэл ···24 Мега төсөл ···Захирамж шийдвэр ···Харьяа байгууллагууд···Aвлигын эсрэг шинэтгэл ···Шилэн данс ···Нийслэлийн бонд···Санал асуулга···-°404Уучлаарай, хуудас олдсонгүйНүүр хуудасруу буцахХаягМонгол Улс, Улаанбаатар хот, Хан-Уул дүүрэг, Наадамчдын…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “шилэн данс” илэрсэн."
+    ]
+  },
+  {
+    "id": "d457d8b7-ea78-476b-94c6-81340d2c26fa",
+    "scanId": "739b67a7-a800-4dc5-8ed9-2fc6d4034224",
+    "organizationId": "ulaanbaatar-city",
+    "requirementId": "glass-account",
+    "url": "https://ulaanbaatar.mn/https://252bi.digitalcity.mn/public/628?pkey=e4a2875b-fc0e-501d-a5a5-e655e75ff191",
+    "pageTitle": "Улаанбаатар хот",
+    "capturedAt": "2026-11-27T21:35:52.195Z",
+    "snippet": "…, мэдээлэл ···24 Мега төсөл ···Захирамж шийдвэр ···Харьяа байгууллагууд···Aвлигын эсрэг шинэтгэл ···Шилэн данс ···Нийслэлийн бонд···Санал асуулга···-°404Уучлаарай, хуудас олдсонгүйНүүр хуудасруу буцахХаягМонгол Улс, Улаанбаатар хот, Хан-Уул дүүрэг, Наадамчдын…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “шилэн данс” илэрсэн."
+    ]
+  },
+  {
+    "id": "4839be3d-f065-4e63-9e78-22538bdbced8",
+    "scanId": "739b67a7-a800-4dc5-8ed9-2fc6d4034224",
+    "organizationId": "ulaanbaatar-city",
+    "requirementId": "glass-account",
+    "url": "https://ulaanbaatar.mn/news-type/TIME_HISTORY",
+    "pageTitle": "Улаанбаатар хот",
+    "capturedAt": "2026-11-27T21:35:52.195Z",
+    "snippet": "…, мэдээлэл ···24 Мега төсөл ···Захирамж шийдвэр ···Харьяа байгууллагууд···Aвлигын эсрэг шинэтгэл ···Шилэн данс ···Нийслэлийн бонд···Санал асуулга···-°TIME_HISTORYХаягМонгол Улс, Улаанбаатар хот, Хан-Уул дүүрэг, Наадамчдын зам 1200, Арцатын ам, 23-р хороо, 1710…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “шилэн данс” илэрсэн."
+    ]
+  },
+  {
+    "id": "84adc64e-1cce-433b-934a-26fda8a0fa31",
+    "scanId": "739b67a7-a800-4dc5-8ed9-2fc6d4034224",
+    "organizationId": "ulaanbaatar-city",
+    "requirementId": "glass-account",
+    "url": "https://ulaanbaatar.mn/news-type/PLACE",
+    "pageTitle": "Улаанбаатар хот",
+    "capturedAt": "2026-11-27T21:35:52.195Z",
+    "snippet": "…, мэдээлэл ···24 Мега төсөл ···Захирамж шийдвэр ···Харьяа байгууллагууд···Aвлигын эсрэг шинэтгэл ···Шилэн данс ···Нийслэлийн бонд···Санал асуулга···-°TIME_HISTORYХаягМонгол Улс, Улаанбаатар хот, Хан-Уул дүүрэг, Наадамчдын зам 1200, Арцатын ам, 23-р хороо, 1710…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “шилэн данс” илэрсэн."
+    ]
+  },
+  {
+    "id": "d53c3d18-6f0f-4271-9adb-b618f1fcd7bf",
+    "scanId": "739b67a7-a800-4dc5-8ed9-2fc6d4034224",
+    "organizationId": "ulaanbaatar-city",
+    "requirementId": "glass-account",
+    "url": "https://ulaanbaatar.mn/news-type/ISSUE_REVIEW",
+    "pageTitle": "Улаанбаатар хот",
+    "capturedAt": "2026-11-27T21:35:52.195Z",
+    "snippet": "…, мэдээлэл ···24 Мега төсөл ···Захирамж шийдвэр ···Харьяа байгууллагууд···Aвлигын эсрэг шинэтгэл ···Шилэн данс ···Нийслэлийн бонд···Санал асуулга···-°TIME_HISTORYХаягМонгол Улс, Улаанбаатар хот, Хан-Уул дүүрэг, Наадамчдын зам 1200, Арцатын ам, 23-р хороо, 1710…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “шилэн данс” илэрсэн."
+    ]
+  },
+  {
+    "id": "d8a84a7f-b26c-4ec4-a7c6-a28caf2b8f5a",
+    "scanId": "e78b9779-0f94-4667-a169-1f5a5a34231a",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T01:05:35.912Z",
+    "snippet": "Батлагдсан төсөв, хэрэгжиж буй төслийн мэдээллийг Төсвийн Ерөнхийлөн Захирагч / Аймгаар харах боломжтой.",
+    "httpStatus": 200,
+    "extractionStatus": "failed",
+    "extractedTextLength": 0,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн.",
+      "Хуудасны текстэд “батлагдсан төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "9f790b3d-5fb2-4651-8128-30a52476b65e",
+    "scanId": "e78b9779-0f94-4667-a169-1f5a5a34231a",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/news",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T01:05:35.912Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "failed",
+    "extractedTextLength": 0,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "f4b7c5d3-5e34-4b71-8f1e-5ccb5fc42594",
+    "scanId": "e78b9779-0f94-4667-a169-1f5a5a34231a",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/law",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T01:05:35.912Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "failed",
+    "extractedTextLength": 0,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "aa0c7b42-6391-472b-9330-9d9c0250ca70",
+    "scanId": "e78b9779-0f94-4667-a169-1f5a5a34231a",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/amg",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T01:05:35.912Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "failed",
+    "extractedTextLength": 0,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "5e3a210d-cb4a-49c8-8739-fe4d18320e0a",
+    "scanId": "e78b9779-0f94-4667-a169-1f5a5a34231a",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/tez",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T01:05:35.912Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "failed",
+    "extractedTextLength": 0,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "ebcf6212-e434-4341-bd58-97ea4ef168f4",
+    "scanId": "e78b9779-0f94-4667-a169-1f5a5a34231a",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/sum",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T01:05:35.912Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "failed",
+    "extractedTextLength": 0,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "a25e4057-5b82-4dd1-9469-1139d7c64298",
+    "scanId": "e78b9779-0f94-4667-a169-1f5a5a34231a",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/executor",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T01:05:35.912Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "failed",
+    "extractedTextLength": 0,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "7827f209-af8b-4d5e-a61d-3f3c208f4968",
+    "scanId": "e78b9779-0f94-4667-a169-1f5a5a34231a",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/category",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T01:05:35.912Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "failed",
+    "extractedTextLength": 0,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "2ac9ef73-453a-410d-9ea1-40d48311ad18",
+    "scanId": "e78b9779-0f94-4667-a169-1f5a5a34231a",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/agency",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T01:05:35.912Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "failed",
+    "extractedTextLength": 0,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "96c468f3-a78b-4f56-848e-c844d3f37ff2",
+    "scanId": "e78b9779-0f94-4667-a169-1f5a5a34231a",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "tenders",
+    "url": "https://publicinvestment.gov.mn/",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "capturedAt": "2026-11-28T01:05:35.912Z",
+    "snippet": "Төслийн гэрээ, тендер, санхүүжилтийн явцын мэдээллийг ил тод харах боломжтой.",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “тендер” илэрсэн."
+    ]
+  },
+  {
+    "id": "07811e66-2384-4a74-b495-58189004dd58",
+    "scanId": "b03fd538-ad23-4820-99b4-8a229ff87dc8",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T01:34:26.544Z",
+    "snippet": "Батлагдсан төсөв, хэрэгжиж буй төслийн мэдээллийг Төсвийн Ерөнхийлөн Захирагч / Аймгаар харах боломжтой.",
+    "httpStatus": 200,
+    "extractionStatus": "failed",
+    "extractedTextLength": 0,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн.",
+      "Хуудасны текстэд “батлагдсан төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "aac58ebe-8a51-41a9-9956-f8305a1a7a13",
+    "scanId": "b03fd538-ad23-4820-99b4-8a229ff87dc8",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/news",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T01:34:26.544Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "failed",
+    "extractedTextLength": 0,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "c5b1d0ed-1875-44bf-b8b3-d8c9d3afc038",
+    "scanId": "b03fd538-ad23-4820-99b4-8a229ff87dc8",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/law",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T01:34:26.544Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "failed",
+    "extractedTextLength": 0,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "060696eb-d252-463e-aa1a-b41629664e33",
+    "scanId": "b03fd538-ad23-4820-99b4-8a229ff87dc8",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/amg",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T01:34:26.544Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "failed",
+    "extractedTextLength": 0,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "38c2c6df-c85f-41cb-ad98-ef4d6170f3c6",
+    "scanId": "b03fd538-ad23-4820-99b4-8a229ff87dc8",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/tez",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T01:34:26.544Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "failed",
+    "extractedTextLength": 0,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "883b048b-4ea0-44a5-85b6-93a267be1b19",
+    "scanId": "b03fd538-ad23-4820-99b4-8a229ff87dc8",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/sum",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T01:34:26.544Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "failed",
+    "extractedTextLength": 0,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "623c54ac-a2be-4833-a972-6735fb61a9ba",
+    "scanId": "b03fd538-ad23-4820-99b4-8a229ff87dc8",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/executor",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T01:34:26.544Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "failed",
+    "extractedTextLength": 0,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "c833aeb3-6e62-42cd-b83e-3fd92f100ffe",
+    "scanId": "b03fd538-ad23-4820-99b4-8a229ff87dc8",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/category",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T01:34:26.544Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "failed",
+    "extractedTextLength": 0,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "36237449-71b0-4cdf-b2f5-1fd0b75609c3",
+    "scanId": "b03fd538-ad23-4820-99b4-8a229ff87dc8",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/agency",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T01:34:26.544Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "failed",
+    "extractedTextLength": 0,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "33e42b74-84f4-44ce-a3cb-3d3abe048546",
+    "scanId": "b03fd538-ad23-4820-99b4-8a229ff87dc8",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "tenders",
+    "url": "https://publicinvestment.gov.mn/",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "capturedAt": "2026-11-28T01:34:26.544Z",
+    "snippet": "Төслийн гэрээ, тендер, санхүүжилтийн явцын мэдээллийг ил тод харах боломжтой.",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “тендер” илэрсэн."
+    ]
+  },
+  {
+    "id": "145ebd3a-f9cc-4553-982b-313820de7a2a",
+    "scanId": "49100fb1-6799-4cbc-945d-6a9f5bdc9102",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T01:39:45.652Z",
+    "snippet": "Батлагдсан төсөв, хэрэгжиж буй төслийн мэдээллийг Төсвийн Ерөнхийлөн Захирагч / Аймгаар харах боломжтой.",
+    "httpStatus": 200,
+    "extractionStatus": "failed",
+    "extractedTextLength": 0,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн.",
+      "Хуудасны текстэд “батлагдсан төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "c85522af-ec58-4418-9013-fa601a8681dc",
+    "scanId": "49100fb1-6799-4cbc-945d-6a9f5bdc9102",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/news",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T01:39:45.652Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "failed",
+    "extractedTextLength": 0,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "eb3037d5-0f88-4881-b1fd-44c92f858757",
+    "scanId": "49100fb1-6799-4cbc-945d-6a9f5bdc9102",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/law",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T01:39:45.652Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "failed",
+    "extractedTextLength": 0,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "4ab0a8cf-472f-41a8-9b0e-ffff136c649a",
+    "scanId": "49100fb1-6799-4cbc-945d-6a9f5bdc9102",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/amg",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T01:39:45.652Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "failed",
+    "extractedTextLength": 0,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "1a95597c-edb8-4073-80cf-00e0ccbef7de",
+    "scanId": "49100fb1-6799-4cbc-945d-6a9f5bdc9102",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/tez",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T01:39:45.652Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "failed",
+    "extractedTextLength": 0,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "223a9dd6-4b83-4f26-bb05-2d84bfc6e807",
+    "scanId": "49100fb1-6799-4cbc-945d-6a9f5bdc9102",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/sum",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T01:39:45.652Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "failed",
+    "extractedTextLength": 0,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "777c256d-8e4e-4f4f-949d-b540e741c51b",
+    "scanId": "49100fb1-6799-4cbc-945d-6a9f5bdc9102",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/executor",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T01:39:45.652Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "failed",
+    "extractedTextLength": 0,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "be39283f-495d-4d8d-b3ff-1d78e8f8902c",
+    "scanId": "49100fb1-6799-4cbc-945d-6a9f5bdc9102",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/category",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T01:39:45.652Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "failed",
+    "extractedTextLength": 0,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "ca053b4d-435f-4faa-9867-73308661739a",
+    "scanId": "49100fb1-6799-4cbc-945d-6a9f5bdc9102",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/agency",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T01:39:45.652Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "failed",
+    "extractedTextLength": 0,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "5fb39944-f8ca-4dbb-bc35-0a2619f8cd6d",
+    "scanId": "49100fb1-6799-4cbc-945d-6a9f5bdc9102",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "tenders",
+    "url": "https://publicinvestment.gov.mn/",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "capturedAt": "2026-11-28T01:39:45.652Z",
+    "snippet": "Төслийн гэрээ, тендер, санхүүжилтийн явцын мэдээллийг ил тод харах боломжтой.",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “тендер” илэрсэн."
+    ]
+  },
+  {
+    "id": "7f5d606d-d9f4-4c97-90c2-3896d9be468b",
+    "scanId": "33e1c4ab-9040-4c9b-85e9-0bb43612f27e",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T02:37:11.893Z",
+    "snippet": "Батлагдсан төсөв, хэрэгжиж буй төслийн мэдээллийг Төсвийн Ерөнхийлөн Захирагч / Аймгаар харах боломжтой.",
+    "httpStatus": 200,
+    "extractionStatus": "failed",
+    "extractedTextLength": 0,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн.",
+      "Хуудасны текстэд “батлагдсан төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "3d135e04-f7b0-47e6-8bae-30774c01d421",
+    "scanId": "33e1c4ab-9040-4c9b-85e9-0bb43612f27e",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/news",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T02:37:11.893Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "failed",
+    "extractedTextLength": 0,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "2d23205a-823f-4238-ab41-fb653650be5e",
+    "scanId": "33e1c4ab-9040-4c9b-85e9-0bb43612f27e",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/law",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T02:37:11.893Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "failed",
+    "extractedTextLength": 0,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "8567a55c-ec21-4b6e-bbfb-4afa35ad4d12",
+    "scanId": "33e1c4ab-9040-4c9b-85e9-0bb43612f27e",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/amg",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T02:37:11.893Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "failed",
+    "extractedTextLength": 0,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "b27f0212-1c30-4058-988d-c5609f046714",
+    "scanId": "33e1c4ab-9040-4c9b-85e9-0bb43612f27e",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/tez",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T02:37:11.893Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "failed",
+    "extractedTextLength": 0,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "b6672b0e-b7e3-46d0-9ef6-c6eff4558172",
+    "scanId": "33e1c4ab-9040-4c9b-85e9-0bb43612f27e",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/sum",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T02:37:11.893Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "failed",
+    "extractedTextLength": 0,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "08e8e312-c63c-4f31-99d9-773537c13c58",
+    "scanId": "33e1c4ab-9040-4c9b-85e9-0bb43612f27e",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/executor",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T02:37:11.893Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "failed",
+    "extractedTextLength": 0,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "8d5369e6-1731-4dd7-b0e6-57acc723bf15",
+    "scanId": "33e1c4ab-9040-4c9b-85e9-0bb43612f27e",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/category",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T02:37:11.893Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "failed",
+    "extractedTextLength": 0,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "f561f251-50d0-4062-b2fc-47c83d30185f",
+    "scanId": "33e1c4ab-9040-4c9b-85e9-0bb43612f27e",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/agency",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T02:37:11.893Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "failed",
+    "extractedTextLength": 0,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "8ba23614-90c8-4c9a-91c0-cfa75d2ed0ac",
+    "scanId": "33e1c4ab-9040-4c9b-85e9-0bb43612f27e",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "tenders",
+    "url": "https://publicinvestment.gov.mn/",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "capturedAt": "2026-11-28T02:37:11.893Z",
+    "snippet": "Төслийн гэрээ, тендер, санхүүжилтийн явцын мэдээллийг ил тод харах боломжтой.",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “тендер” илэрсэн."
+    ]
+  }
+]

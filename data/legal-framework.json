@@ -1,0 +1,80 @@
+{
+  "documents": [
+    {
+      "id": "public-information-transparency-law",
+      "name": "Нийтийн мэдээллийн ил тод байдлын тухай хууль",
+      "documentType": "Монгол Улсын хууль",
+      "sourceUrl": "https://legalinfo.mn/mn/detail?lawId=16390263044601&type=2",
+      "effectiveDate": null,
+      "lastVerifiedAt": "2026-11-28",
+      "verificationStatus": "verified",
+      "verificationNote": "Legalinfo.mn эх сурвалжаас нэр, мэдээлэл хариуцагчийн ангилал, 8.2–8.4 дүгээр зүйлийн эшлэлүүдийг нягталсан. Хүчин төгөлдөр болсон огноог энэ ажлаар баталгаажуулаагүй."
+    },
+    {
+      "id": "government-resolution-41-2026",
+      "name": "Засгийн газрын 2026 оны 02 дугаар сарын 04-ний өдрийн 41 дүгээр тогтоол",
+      "documentType": "Засгийн газрын тогтоол",
+      "number": "41",
+      "adoptedAt": "2026-02-04",
+      "sourceUrl": "https://www.gov.mn/files/tsahim-togtool-41.pdf",
+      "effectiveDate": null,
+      "lastVerifiedAt": null,
+      "verificationStatus": "requires_review",
+      "verificationNote": "Албан gov.mn нүүр хуудсаас холбосон PDF-г текстээр баталгаажуулж чадсангүй. Тогтоолын нэр, хавсралт болон үнэлгээний шалгуурыг хууль зүйн хяналтаар баталгаажуулах шаардлагатай."
+    },
+    {
+      "id": "open-data-transparency-assessment-procedure",
+      "name": "Нээлттэй мэдээллийг ил тод байлгах болон ил тод байдлын шалгуур үзүүлэлт тогтоох, үнэлгээ хийх журам",
+      "documentType": "Журам",
+      "sourceUrl": null,
+      "effectiveDate": null,
+      "lastVerifiedAt": null,
+      "verificationStatus": "requires_review",
+      "verificationNote": "Журмын албан эх сурвалж, батлагдсан огноо, зүйл заалтыг олж нягтлах шаардлагатай."
+    },
+    {
+      "id": "website-publication-common-procedure",
+      "name": "Цахим хуудас хөтлөх, ил тод, нээлттэй мэдээллийг цахим хэлбэрээр байршуулж нийтлэх, шинэчлэх, хяналт тавих нийтлэг журам",
+      "documentType": "Нийтлэг журам",
+      "sourceUrl": null,
+      "effectiveDate": null,
+      "lastVerifiedAt": null,
+      "verificationStatus": "requires_review",
+      "verificationNote": "Журмын албан эх сурвалж, батлагдсан огноо, зүйл заалтыг олж нягтлах шаардлагатай."
+    }
+  ],
+  "dimensions": [
+    {
+      "id": "accessibility",
+      "name": "Хүртээмж",
+      "description": "Шаардлагатай мэдээлэл нийтэд нээлттэй, техникийн хувьд хандах боломжтой эсэх.",
+      "legalDocumentId": "government-resolution-41-2026",
+      "verificationStatus": "requires_review",
+      "verificationNote": "Тогтоолын шалгуурын эх бичвэрийг баталгаажуулах хүртэл автомат хууль зүйн үнэлгээнд ашиглахгүй."
+    },
+    {
+      "id": "timeliness",
+      "name": "Шуурхай байдал",
+      "description": "Мэдээллийг хуульд заасан хугацаанд нийтэлж, шинэчилсэн эсэх.",
+      "legalDocumentId": "government-resolution-41-2026",
+      "verificationStatus": "requires_review",
+      "verificationNote": "Тогтоолын шалгуурын эх бичвэрийг баталгаажуулах хүртэл автомат хууль зүйн үнэлгээнд ашиглахгүй."
+    },
+    {
+      "id": "completeness",
+      "name": "Бүрэн байдал",
+      "description": "Нийтэлсэн мэдээлэл тухайн шаардлагын баталгаажсан агуулгыг бүрэн хамарсан эсэх.",
+      "legalDocumentId": "government-resolution-41-2026",
+      "verificationStatus": "requires_review",
+      "verificationNote": "Тогтоолын шалгуурын эх бичвэрийг баталгаажуулах хүртэл автомат хууль зүйн үнэлгээнд ашиглахгүй."
+    },
+    {
+      "id": "source_clarity",
+      "name": "Эх сурвалжийн тодорхой байдал",
+      "description": "Мэдээлэл авах эх сурвалж, холбогдох холбоо барих мэдээлэл тодорхой эсэх.",
+      "legalDocumentId": "government-resolution-41-2026",
+      "verificationStatus": "requires_review",
+      "verificationNote": "Тогтоолын шалгуурын эх бичвэрийг баталгаажуулах хүртэл автомат хууль зүйн үнэлгээнд ашиглахгүй."
+    }
+  ]
+}

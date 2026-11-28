@@ -1,0 +1,1693 @@
+[
+  {
+    "id": "c3535ca4-8c14-4a4e-a6ae-fa6d0c899d35",
+    "organizationId": "energy-ministry",
+    "startedAt": "2026-11-27T19:18:31.858Z",
+    "completedAt": "2026-11-27T19:18:32.292Z",
+    "status": "failed",
+    "findingsCount": 7,
+    "pagesScanned": 0,
+    "evidenceCount": 0,
+    "scope": "Бүртгэсэн ил тод байдлын URL болон түүнээс эхэлсэн, тухайн домэйн доторх түлхүүр үгтэй холбоотой HTML хуудсууд (дээд тал нь 6 хуудас, гүн 1). Баримтын файлын холбоос илрүүлнэ, баримтын агуулгыг татаж задлахгүй.",
+    "attemptedUrls": [
+      "https://energy.gov.mn/finance-transparency"
+    ],
+    "successfulUrls": [],
+    "warnings": [
+      "robots.txt-г шалгаж чадсангүй; сайт руу хүсэлт явуулаагүй."
+    ],
+    "errors": []
+  },
+  {
+    "id": "559757a6-98fb-4e30-8dca-81dd8099bae7",
+    "organizationId": "energy-ministry",
+    "startedAt": "2026-11-27T19:26:41.069Z",
+    "completedAt": "2026-11-27T19:26:41.623Z",
+    "status": "failed",
+    "findingsCount": 7,
+    "pagesScanned": 0,
+    "evidenceCount": 0,
+    "scope": "Бүртгэсэн ил тод байдлын URL болон түүнээс эхэлсэн, тухайн домэйн доторх түлхүүр үгтэй холбоотой HTML хуудсууд (дээд тал нь 6 хуудас, гүн 1). Баримтын файлын холбоос илрүүлнэ, баримтын агуулгыг татаж задлахгүй.",
+    "attemptedUrls": [
+      "https://energy.gov.mn/finance-transparency"
+    ],
+    "successfulUrls": [],
+    "warnings": [
+      "robots.txt хүсэлт амжилтгүй: fetch failed: unable to verify the first certificate; if the root CA is installed locally, try running Node.js with --use-system-ca; сайт руу хүсэлт явуулаагүй."
+    ],
+    "errors": []
+  },
+  {
+    "id": "7842915c-545d-46a6-ba5f-0b13f4207b21",
+    "organizationId": "energy-ministry",
+    "startedAt": "2026-11-27T21:24:28.688Z",
+    "completedAt": "2026-11-27T21:24:29.324Z",
+    "status": "failed",
+    "findingsCount": 10,
+    "pagesScanned": 0,
+    "evidenceCount": 0,
+    "scope": "Бүртгэсэн эх сурвалж болон тухайн домэйн доторх холбоотой хуудсууд (дээд тал нь 12 хуудас, гүн 2), илэрсэн баримтын холбоос (8 хүртэл; PDF 3 хүртэл, 5 MB хүртэл). Нэг скан 60 секунд, HTML хариу 2 MB, PDF текст задлалт 20 хуудас ба 3.5 секундээр хязгаарлагдана. Энэ нь бүтэн сайтын шалгалт биш.",
+    "attemptedUrls": [
+      "https://energy.gov.mn/finance-transparency"
+    ],
+    "successfulUrls": [],
+    "warnings": [
+      "robots.txt хүсэлт амжилтгүй: fetch failed: unable to verify the first certificate; if the root CA is installed locally, try running Node.js with --use-system-ca; сайт руу хүсэлт явуулаагүй."
+    ],
+    "errors": [],
+    "scopeComplete": false,
+    "coverage": {
+      "pagesDiscovered": 1,
+      "pagesSuccessfullyFetched": 0,
+      "documentsDiscovered": 0,
+      "documentsSuccessfullyParsed": 0,
+      "crawlDepth": 0,
+      "maxCrawlDepth": 2,
+      "failedUrls": [],
+      "limitations": [
+        "robots.txt хүсэлт амжилтгүй: fetch failed: unable to verify the first certificate; if the root CA is installed locally, try running Node.js with --use-system-ca; сайт руу хүсэлт явуулаагүй.",
+        "Мэдээлэл олдоогүй гэж ангилахад нэгээс олон хуудсын амжилттай шалгалт шаардлагатай."
+      ],
+      "sufficientForNotFound": false
+    },
+    "linkChecks": []
+  },
+  {
+    "id": "b16ee465-e947-4d3a-bec5-76c670f1c2e8",
+    "organizationId": "energy-ministry",
+    "startedAt": "2026-11-27T21:24:34.070Z",
+    "completedAt": "2026-11-27T21:24:34.602Z",
+    "status": "failed",
+    "findingsCount": 10,
+    "pagesScanned": 0,
+    "evidenceCount": 0,
+    "scope": "Бүртгэсэн эх сурвалж болон тухайн домэйн доторх холбоотой хуудсууд (дээд тал нь 12 хуудас, гүн 2), илэрсэн баримтын холбоос (8 хүртэл; PDF 3 хүртэл, 5 MB хүртэл). Нэг скан 60 секунд, HTML хариу 2 MB, PDF текст задлалт 20 хуудас ба 3.5 секундээр хязгаарлагдана. Энэ нь бүтэн сайтын шалгалт биш.",
+    "attemptedUrls": [
+      "https://energy.gov.mn/finance-transparency"
+    ],
+    "successfulUrls": [],
+    "warnings": [
+      "robots.txt хүсэлт амжилтгүй: fetch failed: unable to verify the first certificate; if the root CA is installed locally, try running Node.js with --use-system-ca; сайт руу хүсэлт явуулаагүй."
+    ],
+    "errors": [],
+    "scopeComplete": false,
+    "coverage": {
+      "pagesDiscovered": 1,
+      "pagesSuccessfullyFetched": 0,
+      "documentsDiscovered": 0,
+      "documentsSuccessfullyParsed": 0,
+      "crawlDepth": 0,
+      "maxCrawlDepth": 2,
+      "failedUrls": [],
+      "limitations": [
+        "robots.txt хүсэлт амжилтгүй: fetch failed: unable to verify the first certificate; if the root CA is installed locally, try running Node.js with --use-system-ca; сайт руу хүсэлт явуулаагүй.",
+        "Мэдээлэл олдоогүй гэж ангилахад нэгээс олон хуудсын амжилттай шалгалт шаардлагатай."
+      ],
+      "sufficientForNotFound": false
+    },
+    "linkChecks": []
+  },
+  {
+    "id": "fff87a4e-b2a8-4033-ba7c-10ede79a4cd7",
+    "organizationId": "energy-ministry",
+    "startedAt": "2026-11-27T21:24:58.724Z",
+    "completedAt": "2026-11-27T21:24:59.152Z",
+    "status": "failed",
+    "findingsCount": 10,
+    "pagesScanned": 0,
+    "evidenceCount": 0,
+    "scope": "Бүртгэсэн эх сурвалж болон тухайн домэйн доторх холбоотой хуудсууд (дээд тал нь 12 хуудас, гүн 2), илэрсэн баримтын холбоос (8 хүртэл; PDF 3 хүртэл, 5 MB хүртэл). Нэг скан 60 секунд, HTML хариу 2 MB, PDF текст задлалт 20 хуудас ба 3.5 секундээр хязгаарлагдана. Энэ нь бүтэн сайтын шалгалт биш.",
+    "attemptedUrls": [
+      "https://energy.gov.mn/finance-transparency"
+    ],
+    "successfulUrls": [],
+    "warnings": [
+      "robots.txt хүсэлт амжилтгүй: fetch failed: unable to verify the first certificate; if the root CA is installed locally, try running Node.js with --use-system-ca; сайт руу хүсэлт явуулаагүй."
+    ],
+    "errors": [],
+    "scopeComplete": false,
+    "coverage": {
+      "pagesDiscovered": 1,
+      "pagesSuccessfullyFetched": 0,
+      "documentsDiscovered": 0,
+      "documentsSuccessfullyParsed": 0,
+      "crawlDepth": 0,
+      "maxCrawlDepth": 2,
+      "failedUrls": [],
+      "limitations": [
+        "robots.txt хүсэлт амжилтгүй: fetch failed: unable to verify the first certificate; if the root CA is installed locally, try running Node.js with --use-system-ca; сайт руу хүсэлт явуулаагүй.",
+        "Мэдээлэл олдоогүй гэж ангилахад нэгээс олон хуудсын амжилттай шалгалт шаардлагатай."
+      ],
+      "sufficientForNotFound": false
+    },
+    "linkChecks": []
+  },
+  {
+    "id": "509fcecc-f0ed-4c08-a6e8-388ed6b997c4",
+    "organizationId": "ministry-finance-pimis",
+    "startedAt": "2026-11-27T21:25:03.917Z",
+    "completedAt": "2026-11-27T21:25:05.073Z",
+    "status": "completed",
+    "findingsCount": 10,
+    "pagesScanned": 9,
+    "evidenceCount": 10,
+    "scope": "Бүртгэсэн эх сурвалж болон тухайн домэйн доторх холбоотой хуудсууд (дээд тал нь 12 хуудас, гүн 2), илэрсэн баримтын холбоос (8 хүртэл; PDF 3 хүртэл, 5 MB хүртэл). Нэг скан 60 секунд, HTML хариу 2 MB, PDF текст задлалт 20 хуудас ба 3.5 секундээр хязгаарлагдана. Энэ нь бүтэн сайтын шалгалт биш.",
+    "attemptedUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "successfulUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency"
+    ],
+    "warnings": [
+      "https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+    ],
+    "errors": [],
+    "scopeComplete": false,
+    "coverage": {
+      "pagesDiscovered": 9,
+      "pagesSuccessfullyFetched": 9,
+      "documentsDiscovered": 1,
+      "documentsSuccessfullyParsed": 0,
+      "crawlDepth": 2,
+      "maxCrawlDepth": 2,
+      "failedUrls": [],
+      "limitations": [
+        "https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй.",
+        "1 PDF-ийн агуулгыг бүрэн задлаж чадсангүй."
+      ],
+      "sufficientForNotFound": false
+    },
+    "linkChecks": [
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/",
+        "url": "https://publicinvestment.gov.mn/news",
+        "label": "Мэдээ",
+        "isDocument": false,
+        "checkedAt": "2026-11-27T21:25:04.174Z",
+        "finalUrl": "https://publicinvestment.gov.mn/news",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/",
+        "url": "https://publicinvestment.gov.mn/law",
+        "label": "Хууль",
+        "isDocument": false,
+        "checkedAt": "2026-11-27T21:25:04.256Z",
+        "finalUrl": "https://publicinvestment.gov.mn/law",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/",
+        "url": "https://publicinvestment.gov.mn/opendata/amg",
+        "label": "Нээлттэй сан",
+        "isDocument": false,
+        "checkedAt": "2026-11-27T21:25:04.325Z",
+        "finalUrl": "https://publicinvestment.gov.mn/opendata/amg",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/opendata/amg",
+        "url": "https://publicinvestment.gov.mn/opendata/tez",
+        "label": "Төсвийн Ерөнхийлөн Захирагч",
+        "isDocument": false,
+        "checkedAt": "2026-11-27T21:25:04.397Z",
+        "finalUrl": "https://publicinvestment.gov.mn/opendata/tez",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/opendata/amg",
+        "url": "https://publicinvestment.gov.mn/opendata/sum",
+        "label": "Сум / Дүүрэг",
+        "isDocument": false,
+        "checkedAt": "2026-11-27T21:25:04.482Z",
+        "finalUrl": "https://publicinvestment.gov.mn/opendata/sum",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/opendata/amg",
+        "url": "https://publicinvestment.gov.mn/opendata/executor",
+        "label": "Гүйцэтгэгч",
+        "isDocument": false,
+        "checkedAt": "2026-11-27T21:25:04.558Z",
+        "finalUrl": "https://publicinvestment.gov.mn/opendata/executor",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/opendata/amg",
+        "url": "https://publicinvestment.gov.mn/opendata/category",
+        "label": "Төслийн төрөл",
+        "isDocument": false,
+        "checkedAt": "2026-11-27T21:25:04.632Z",
+        "finalUrl": "https://publicinvestment.gov.mn/opendata/category",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/opendata/amg",
+        "url": "https://publicinvestment.gov.mn/opendata/agency",
+        "label": "Агентлаг",
+        "isDocument": false,
+        "checkedAt": "2026-11-27T21:25:04.708Z",
+        "finalUrl": "https://publicinvestment.gov.mn/opendata/agency",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/",
+        "url": "https://publicinvestment.gov.mn/files/2026.pdf",
+        "label": "Төсөв 2026",
+        "isDocument": true,
+        "checkedAt": "2026-11-27T21:25:04.795Z",
+        "finalUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+        "redirects": [],
+        "httpStatus": 200,
+        "contentType": "application/pdf",
+        "documentType": "application/pdf",
+        "pdfAnalysis": {
+          "textLength": 0,
+          "textSnippet": "",
+          "hasExtractableText": false,
+          "hasImages": false,
+          "likelyScanned": false,
+          "pageCount": 0,
+          "scannedPages": 0,
+          "truncated": false,
+          "extractionError": "Setting up fake worker failed: \"Cannot find module 'C:\\Users\\hp\\Documents\\transparency-gap-ai\\.next\\dev\\server\\chunks\\pdf.worker.mjs' imported from C:\\Users\\hp\\Documents\\transparency-gap-ai\\.next\\dev\\server\\chunks\\node_modules_pdfjs-dist_legacy_build_pdf_mjs_1wr0y6bpqq3f_._.js\"."
+        },
+        "pdfError": "Setting up fake worker failed: \"Cannot find module 'C:\\Users\\hp\\Documents\\transparency-gap-ai\\.next\\dev\\server\\chunks\\pdf.worker.mjs' imported from C:\\Users\\hp\\Documents\\transparency-gap-ai\\.next\\dev\\server\\chunks\\node_modules_pdfjs-dist_legacy_build_pdf_mjs_1wr0y6bpqq3f_._.js\".",
+        "extractionStatus": "failed",
+        "extractedTextLength": 0,
+        "extractedTextSnippet": ""
+      }
+    ]
+  },
+  {
+    "id": "9bbca299-2523-452d-8dfc-dd6cfadc3a4d",
+    "organizationId": "ministry-finance-pimis",
+    "startedAt": "2026-11-27T21:25:08.784Z",
+    "completedAt": "2026-11-27T21:25:10.028Z",
+    "status": "completed",
+    "findingsCount": 10,
+    "pagesScanned": 9,
+    "evidenceCount": 10,
+    "scope": "Бүртгэсэн эх сурвалж болон тухайн домэйн доторх холбоотой хуудсууд (дээд тал нь 12 хуудас, гүн 2), илэрсэн баримтын холбоос (8 хүртэл; PDF 3 хүртэл, 5 MB хүртэл). Нэг скан 60 секунд, HTML хариу 2 MB, PDF текст задлалт 20 хуудас ба 3.5 секундээр хязгаарлагдана. Энэ нь бүтэн сайтын шалгалт биш.",
+    "attemptedUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "successfulUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency"
+    ],
+    "warnings": [
+      "https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+    ],
+    "errors": [],
+    "scopeComplete": false,
+    "coverage": {
+      "pagesDiscovered": 9,
+      "pagesSuccessfullyFetched": 9,
+      "documentsDiscovered": 1,
+      "documentsSuccessfullyParsed": 0,
+      "crawlDepth": 2,
+      "maxCrawlDepth": 2,
+      "failedUrls": [],
+      "limitations": [
+        "https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй.",
+        "1 PDF-ийн агуулгыг бүрэн задлаж чадсангүй."
+      ],
+      "sufficientForNotFound": false
+    },
+    "linkChecks": [
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/",
+        "url": "https://publicinvestment.gov.mn/news",
+        "label": "Мэдээ",
+        "isDocument": false,
+        "checkedAt": "2026-11-27T21:25:08.985Z",
+        "finalUrl": "https://publicinvestment.gov.mn/news",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/",
+        "url": "https://publicinvestment.gov.mn/law",
+        "label": "Хууль",
+        "isDocument": false,
+        "checkedAt": "2026-11-27T21:25:09.063Z",
+        "finalUrl": "https://publicinvestment.gov.mn/law",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/",
+        "url": "https://publicinvestment.gov.mn/opendata/amg",
+        "label": "Нээлттэй сан",
+        "isDocument": false,
+        "checkedAt": "2026-11-27T21:25:09.138Z",
+        "finalUrl": "https://publicinvestment.gov.mn/opendata/amg",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/opendata/amg",
+        "url": "https://publicinvestment.gov.mn/opendata/tez",
+        "label": "Төсвийн Ерөнхийлөн Захирагч",
+        "isDocument": false,
+        "checkedAt": "2026-11-27T21:25:09.234Z",
+        "finalUrl": "https://publicinvestment.gov.mn/opendata/tez",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/opendata/amg",
+        "url": "https://publicinvestment.gov.mn/opendata/sum",
+        "label": "Сум / Дүүрэг",
+        "isDocument": false,
+        "checkedAt": "2026-11-27T21:25:09.318Z",
+        "finalUrl": "https://publicinvestment.gov.mn/opendata/sum",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/opendata/amg",
+        "url": "https://publicinvestment.gov.mn/opendata/executor",
+        "label": "Гүйцэтгэгч",
+        "isDocument": false,
+        "checkedAt": "2026-11-27T21:25:09.427Z",
+        "finalUrl": "https://publicinvestment.gov.mn/opendata/executor",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/opendata/amg",
+        "url": "https://publicinvestment.gov.mn/opendata/category",
+        "label": "Төслийн төрөл",
+        "isDocument": false,
+        "checkedAt": "2026-11-27T21:25:09.496Z",
+        "finalUrl": "https://publicinvestment.gov.mn/opendata/category",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/opendata/amg",
+        "url": "https://publicinvestment.gov.mn/opendata/agency",
+        "label": "Агентлаг",
+        "isDocument": false,
+        "checkedAt": "2026-11-27T21:25:09.567Z",
+        "finalUrl": "https://publicinvestment.gov.mn/opendata/agency",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/",
+        "url": "https://publicinvestment.gov.mn/files/2026.pdf",
+        "label": "Төсөв 2026",
+        "isDocument": true,
+        "checkedAt": "2026-11-27T21:25:09.634Z",
+        "finalUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+        "redirects": [],
+        "httpStatus": 200,
+        "contentType": "application/pdf",
+        "documentType": "application/pdf",
+        "pdfAnalysis": {
+          "textLength": 0,
+          "textSnippet": "",
+          "hasExtractableText": false,
+          "hasImages": false,
+          "likelyScanned": false,
+          "pageCount": 0,
+          "scannedPages": 0,
+          "truncated": false,
+          "extractionError": "Setting up fake worker failed: \"Cannot find module 'C:\\Users\\hp\\Documents\\transparency-gap-ai\\.next\\dev\\server\\chunks\\pdf.worker.mjs' imported from C:\\Users\\hp\\Documents\\transparency-gap-ai\\.next\\dev\\server\\chunks\\node_modules_pdfjs-dist_legacy_build_pdf_mjs_1wr0y6bpqq3f_._.js\"."
+        },
+        "pdfError": "Setting up fake worker failed: \"Cannot find module 'C:\\Users\\hp\\Documents\\transparency-gap-ai\\.next\\dev\\server\\chunks\\pdf.worker.mjs' imported from C:\\Users\\hp\\Documents\\transparency-gap-ai\\.next\\dev\\server\\chunks\\node_modules_pdfjs-dist_legacy_build_pdf_mjs_1wr0y6bpqq3f_._.js\".",
+        "extractionStatus": "failed",
+        "extractedTextLength": 0,
+        "extractedTextSnippet": ""
+      }
+    ]
+  },
+  {
+    "id": "03eb15d1-9e8c-4cad-b41c-c1954fb937f9",
+    "organizationId": "ministry-finance-pimis",
+    "startedAt": "2026-11-27T21:35:34.982Z",
+    "completedAt": "2026-11-27T21:35:38.026Z",
+    "status": "completed",
+    "findingsCount": 10,
+    "pagesScanned": 9,
+    "evidenceCount": 10,
+    "scope": "Бүртгэсэн эх сурвалж болон тухайн домэйн доторх холбоотой хуудсууд (дээд тал нь 12 хуудас, гүн 2), илэрсэн баримтын холбоос (8 хүртэл; PDF 3 хүртэл, PDF болон хүснэгт тус бүр 5 MB хүртэл). Нэг скан 60 секунд, HTML хариу 2 MB, PDF текст задлалт 20 хуудас ба 3.5 секундээр, хүснэгтийн задлалт 20 ажлын хуудас, 500 мөр, 10,000 нүд, 2.5 секундээр хязгаарлагдана. Энэ нь бүтэн сайтын шалгалт биш.",
+    "attemptedUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "successfulUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency"
+    ],
+    "warnings": [
+      "https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+    ],
+    "errors": [],
+    "scopeComplete": false,
+    "coverage": {
+      "pagesDiscovered": 9,
+      "pagesSuccessfullyFetched": 9,
+      "documentsDiscovered": 1,
+      "documentsSuccessfullyParsed": 0,
+      "crawlDepth": 2,
+      "maxCrawlDepth": 2,
+      "failedUrls": [],
+      "limitations": [
+        "https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй.",
+        "1 PDF-ийн агуулгыг бүрэн задлаж чадсангүй."
+      ],
+      "sufficientForNotFound": false
+    },
+    "linkChecks": [
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/",
+        "url": "https://publicinvestment.gov.mn/news",
+        "label": "Мэдээ",
+        "isDocument": false,
+        "checkedAt": "2026-11-27T21:35:35.229Z",
+        "finalUrl": "https://publicinvestment.gov.mn/news",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/",
+        "url": "https://publicinvestment.gov.mn/law",
+        "label": "Хууль",
+        "isDocument": false,
+        "checkedAt": "2026-11-27T21:35:35.403Z",
+        "finalUrl": "https://publicinvestment.gov.mn/law",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/",
+        "url": "https://publicinvestment.gov.mn/opendata/amg",
+        "label": "Нээлттэй сан",
+        "isDocument": false,
+        "checkedAt": "2026-11-27T21:35:35.498Z",
+        "finalUrl": "https://publicinvestment.gov.mn/opendata/amg",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/opendata/amg",
+        "url": "https://publicinvestment.gov.mn/opendata/tez",
+        "label": "Төсвийн Ерөнхийлөн Захирагч",
+        "isDocument": false,
+        "checkedAt": "2026-11-27T21:35:35.699Z",
+        "finalUrl": "https://publicinvestment.gov.mn/opendata/tez",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/opendata/amg",
+        "url": "https://publicinvestment.gov.mn/opendata/sum",
+        "label": "Сум / Дүүрэг",
+        "isDocument": false,
+        "checkedAt": "2026-11-27T21:35:35.794Z",
+        "finalUrl": "https://publicinvestment.gov.mn/opendata/sum",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/opendata/amg",
+        "url": "https://publicinvestment.gov.mn/opendata/executor",
+        "label": "Гүйцэтгэгч",
+        "isDocument": false,
+        "checkedAt": "2026-11-27T21:35:36.011Z",
+        "finalUrl": "https://publicinvestment.gov.mn/opendata/executor",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/opendata/amg",
+        "url": "https://publicinvestment.gov.mn/opendata/category",
+        "label": "Төслийн төрөл",
+        "isDocument": false,
+        "checkedAt": "2026-11-27T21:35:36.157Z",
+        "finalUrl": "https://publicinvestment.gov.mn/opendata/category",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/opendata/amg",
+        "url": "https://publicinvestment.gov.mn/opendata/agency",
+        "label": "Агентлаг",
+        "isDocument": false,
+        "checkedAt": "2026-11-27T21:35:36.316Z",
+        "finalUrl": "https://publicinvestment.gov.mn/opendata/agency",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/",
+        "url": "https://publicinvestment.gov.mn/files/2026.pdf",
+        "label": "Төсөв 2026",
+        "isDocument": true,
+        "checkedAt": "2026-11-27T21:35:36.420Z",
+        "finalUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+        "redirects": [],
+        "httpStatus": 200,
+        "contentType": "application/pdf",
+        "documentType": "application/pdf",
+        "pdfAnalysis": {
+          "textLength": 66525,
+          "textSnippet": "сая төгрөг Анхны Сүүлийн 2026 онд МОНГОЛ УЛСЫН ТЭРГҮҮН ШАДАР САЙД БӨГӨӨД ЭДИЙН ЗАСАГ, ХӨГЖЛИЙН САЙД 193,863.3 79,732.5 Эдийн засаг, хөгжлийн яам 21,099.4 21,099.4 IV. ТЭЗҮ 21,099.4 21,099.4 Шинээр хэрэгжүүлэх 21,099.4 21,099.4 УТ2606600085 Төсвийн хөрөнгө оруулалтаар хэрэгжүүлэх төсөл, арга хэмжээний техник, эдийн засгийн үндэслэл, зураг төсөв, зөвлөх үйлчилгээ /Улсын хэмжээнд/ 2026 2026 20,399.4 20,399.4 УТ2606600086 Нийслэлийн түгжрэлийг бууруулах ажлын хүрээнд унадаг дугуй, скүтэрийн гүүрэн тусгай зам барих техник, эдийн засгийн үндэслэл, зураг төсөв /Улаанбаатар/ 2026 2026 700.0 700.0 Шинжлэх ухаан 172,763.9 58,633.1 I. Барилга байгууламж 154,491.7 40,360.9 Үргэлжлүүлэн хэрэгжүүлэх 154,491.7 40,360.9 УТ2001500725 Шинжлэх ухааны хүрээлэнгүүдийн нэгдсэн цогцолбор /Улаанбаатар/ 2020 2026 94,000.0 154,491.7 154,491.7 40,360.9 III. Тоног төхөөрөмж 18,272.2 18,272.2 Шинээр хэрэгжүүлэх 18,272.2 18,272.2 УТ2606600080 Шинжлэх ухааны академийн хүрээлэнгүүдийн лабораторийн багаж, тоног төхөөрөмж /Улаанбаатар, Баянзүрх дүүрэг/ 2026 2026 18,272.2 18,272.2 МОНГОЛ УЛСЫН ШАДАР САЙД 73,654.4 46,082.5 Онцгой байдлын ерөнхий газар 68,080.7 40,508.8 I. Барилга байгууламж 39,071.1 11,499.2 Шинээр хэрэгжүүлэх 39,071.1 11,499.2 УТ2600910006 Гал түймэр унтраах, аврах ангийн барилга /Баянхонгор, Баянхонгор сум/ 2026 2028 8,075.4 2,059.2 УТ2600910077 Гал түймэр унтраах, аврах ангийн барилга /Завхан, Тосонцэнгэл сум/ 2026 2027 6,483.6 2,480.0 УТ2600900049 Гал түймэр унтраах, аврах ангийн барилга /Хөвсгөл, Тариалан сум/ 2026 2028 8,544.7 2,178.9 УТ2600910005 Гал түймэр унтраах, аврах ангийн барилга /Өвөрхангай, Арвайхээр сум/ 2026 2028 8,075.4 2,059.2 УТ2600910155 Гал түймэр унтраах, аврах ангийн барилга /Улаанбаатар, Баянгол дүүрэг/ 2026 2027 6,483.6 2,017.6 УТ2600910156 Онцгой байдлын барилга байгууламж худалдан авах /Баян-Өлгий, Ногооннуур сум/ 2026 2027 1,408.4 704.2 III. Тоног төхөөрөмж 29,009.6 29,009.6 Шинээр хэрэгжүүлэх 29,009.6 29,009.6 УТ2600910148 Онцгой байдлын ерөнхий газрын тоног төхөөрөмж /Улсын хэмжээнд/ 2026 2026 29,009.6 29,009.6 Стандарт, хэмжил зүйн газар 5,573.7 5,573.7 III. Тоног төхөөрөмж 5,162.9 5,162.9 Шинээр хэрэгжүүлэх 5,162.9 5,162.9 УТ2600910071 Стандарт, хэмжил зүйн салбарын улсын эталон болон хүнсний лабораториудын багаж, тоног төхөөрөмж /Улсын хэмжээнд/ 2026 2026 5,162.9 5,162.9 V. Цахим систем 410.8 410.8 Шинээр хэрэгжүүлэх 410.8 410.8 Төсөл Монгол Улсын 2026 оны төсвийн тухай хуулийн 2 дугаар хавсралт МОНГОЛ УЛСЫН ТӨСВИЙН ХӨРӨНГӨӨР 2026 ОНД САНХҮҮЖҮҮЛЭХ ХӨРӨНГӨ ОРУУЛАЛТЫН ТӨСӨЛ, АРГА ХЭМЖЭЭ, БАРИЛГА БАЙГУУЛАМЖИЙН ЖАГСААЛТ Төслийн код Төсөл, арга хэмжээний нэр, хүчин чадал, байршил Эхлэх Дуусах Төсөвт өртөг 2026 онд санхүүжих дүн УТ2600900013 Хүнсний аюулгүй байдлын лавлагаа лабораторийн мэдээллийн удирдлагын тогтолцооны программ хангамжийн нэгдсэн систем /Улаанбаатар, Хан-Уул дүүрэг/ 2026 2026 410.8 410.8 МОНГОЛ УЛСЫН САЙД, ЗАСГИЙН ГАЗРЫН ХЭРЭГ ЭРХЛЭХ ГАЗРЫН ДАРГА 83,393.6 30,551.1 I. Барилга байгууламж 50,187.0 16,734.8 Үргэлжлүүлэн хэрэгжүүлэх 48,696.9 15,244.7 УТ2401000288 Иргэдэд үйлчлэх мэдээллийн төвийн байр /Хөвсгөл, Галт сум/ 2024 2026 3,039.0 3,039.0 3,038.0 2,025.0 УТ2401000256 Иргэдэд үйлчлэх мэдээллийн төвийн барилга /Архангай, Өндөр-Улаан сум/ 2024 2026 2,453.9 2,453.9 2,453.9 1,227.0 УТ2401000286 Иргэдэд үйлчлэх мэдээллийн төвийн барилга /Завхан, Баянтэс сум/ 2024 2026 2,270.2 2,170.8 2,170.8 792.5 УТ2401000285 Иргэдэд үйлчлэх мэдээллийн төвийн барилга /Завхан, Сантмаргаз сум/ 2024 2026 2,199.3 2,187.3 2,187.3 849.7 УТ2401000284 Иргэдэд үйлчлэх мэдээллийн төвийн барилга /Завхан, Тэлмэн сум/ 2024 2026 3,027.3 2,975.8 2,975.8 1,263.6 УТ2401000275 Иргэдэд үйлчлэх мэдээллийн төвийн барилга /Хэнтий, Мөрөн сум/ 2024 2026 3,526.1 3,430.1 3,430.1 1,234.1 УТ2401000027 Иргэдэд үйлчлэх мэдээллийн төвийн барилга /Хөвсгөл, Жаргалант сум/ 2024 2026 2,453.9 2,300.5 2,286.2 376.1 УТ2401000061 Иргэдэд үйлчлэх мэдээллийн төвийн барилга /Хөвсгөл, Цэцэрлэг сум/ 2024 2026 2,440.1 2,440.1 2,395.0 808.8 УТ2001000070 Удирдлагын академийн кампус, өргөтгөлийн барилга /Улаанбаатар, Хан-Уул дүүрэг/ 2021 2027 18,827.2 20,723.1 20,723.1 4,667.9 УТ2401000264 Иргэдэд үйлчлэх мэдээллийн төвийн барилга /Сэлэнгэ, Түшиг сум/ 2024 2027 2,453.9 2,453.9 7,036.7 2,000.0 Шинээр хэрэгжүүлэх 1,490.1 1,490.1 УТ2601000266 Иргэдэд үйлчлэх мэдээллийн төвийн барилгын нэмэлт санхүүжилт /Хэнтий, Баян-Овоо сум/ 2026 2026 434.0 434.0 УТ2601000267 Иргэдэд үйлчлэх мэдээллийн төвийн барилгын нэмэлт санхүүжилт /Хэнтий, Баян-Адарга сум/ 2026 2026 404.3 404.3 УТ2601000268 Иргэдэд үйлчлэх мэдээллийн төвийн барилгын нэмэлт санхүүжилт /Хэнтий, Бэрх тосгон/ 2026 2026 651.8 651.8 III. Тоног төхөөрөмж 14,700.0 9,500.0 Шинээр хэрэгжүүлэх 14,700.0 9,500.0 УТ2601000251 Бүсчилсэн хөгжлийн хүрээнд төрийн үйлчилгээг иргэд түргэн шуурхай авах, орон нутгийн төрийн байгууллагуудын үйлчилгээг сайжруулах техник, тоног төхөөрөмж /Улсын хэмжээнд/ 2026 2027 8,700.0 3,500.0 УТ2601000265 Төрийн байгууллагуудын тоног төхөөрөмж /Төвийн бүс/ 2026 2026 1,500.0 1,500",
+          "hasExtractableText": true,
+          "hasImages": false,
+          "likelyScanned": false,
+          "pageCount": 33,
+          "scannedPages": 20,
+          "truncated": true
+        },
+        "extractionStatus": "manual_review",
+        "extractedTextLength": 66525,
+        "extractedTextSnippet": "сая төгрөг Анхны Сүүлийн 2026 онд МОНГОЛ УЛСЫН ТЭРГҮҮН ШАДАР САЙД БӨГӨӨД ЭДИЙН ЗАСАГ, ХӨГЖЛИЙН САЙД 193,863.3 79,732.5 Эдийн засаг, хөгжлийн яам 21,099.4 21,099.4 IV. ТЭЗҮ 21,099.4 21,099.4 Шинээр хэрэгжүүлэх 21,099.4 21,099.4 УТ2606600085 Төсвийн хөрөнгө оруулалтаар хэрэгжүүлэх төсөл, арга хэмжээний техник, эдийн засгийн үндэслэл, зураг төсөв, зөвлөх үйлчилгээ /Улсын хэмжээнд/ 2026 2026 20,399.4 20,399.4 УТ2606600086 Нийслэлийн түгжрэлийг бууруулах ажлын хүрээнд унадаг дугуй, скүтэрийн гүүрэн тусгай зам барих техник, эдийн засгийн үндэслэл, зураг төсөв /Улаанбаатар/ 2026 2026 700.0 700.0 Шинжлэх ухаан 172,763.9 58,633.1 I. Барилга байгууламж 154,491.7 40,360.9 Үргэлжлүүлэн хэрэгжүүлэх 154,491.7 40,360.9 УТ2001500725 Шинжлэх ухааны хүрээлэнгүүдийн нэгдсэн цогцолбор /Улаанбаатар/ 2020 2026 94,000.0 154,491.7 154,491.7 40,360.9 III. Тоног төхөөрөмж 18,272.2 18,272.2 Шинээр хэрэгжүүлэх 18,272.2 18,272.2 УТ2606600080 Шинжлэх ухааны академийн хүрээлэнгүүдийн лабораторийн багаж, тоног төхөөрөмж /Улаанбаатар, Баянзүрх дүүрэг/ 2026 2026 18,272.2 18,272.2 МОНГОЛ УЛСЫН ШАДАР САЙД 73,654.4 46,082.5 Онцгой байдлын ерөнхий газар 68,080.7 40,508.8 I. Барилга байгууламж 39,071.1 11,499.2 Шинээр хэрэгжүүлэх 39,071.1 11,499.2 УТ2600910006 Гал түймэр унтраах, аврах ангийн барилга /Баянхонгор, Баянхонгор сум/ 2026 2028 8,075.4 2,059.2 УТ2600910077 Гал түймэр унтраах, аврах ангийн барилга /Завхан, Тосонцэнгэл сум/ 2026 2027 6,483.6 2,480.0 УТ2600900049 Гал түймэр унтраах, аврах ангийн барилга /Хөвсгөл, Тариалан сум/ 2026 2028 8,544.7 2,178.9 УТ2600910005 Гал түймэр унтраах, аврах ангийн барилга /Өвөрхангай, Арвайхээр сум/ 2026 2028 8,075.4 2,059.2 УТ2600910155 Гал түймэр унтраах, аврах ангийн барилга /Улаанбаатар, Баянгол дүүрэг/ 2026 2027 6,483.6 2,017.6 УТ2600910156 Онцгой байдлын барилга байгууламж худалдан авах /Баян-Өлгий, Ногооннуур сум/ 2026 2027 1,408.4 704.2 III. Тоног төхөөрөмж 29,009.6 29,009.6 Шинээр хэрэгжүүлэх 29,009.6 29,009.6 УТ2600910148 Онцгой байдлын ерөнхий газрын тоног төхөөрөмж /Улсын хэмжээнд/ 2026 2026 29,009.6 29,009.6 Стандарт, хэмжил зүйн газар 5,573.7 5,573.7 III. Тоног төхөөрөмж 5,162.9 5,162.9 Шинээр хэрэгжүүлэх 5,162.9 5,162.9 УТ2600910071 Стандарт, хэмжил зүйн салбарын улсын эталон болон хүнсний лабораториудын багаж, тоног төхөөрөмж /Улсын хэмжээнд/ 2026 2026 5,162.9 5,162.9 V. Цахим систем 410.8 410.8 Шинээр хэрэгжүүлэх 410.8 410.8 Төсөл Монгол Улсын 2026 оны төсвийн тухай хуулийн 2 дугаар хавсралт МОНГОЛ УЛСЫН ТӨСВИЙН ХӨРӨНГӨӨР 2026 ОНД САНХҮҮЖҮҮЛЭХ ХӨРӨНГӨ ОРУУЛАЛТЫН ТӨСӨЛ, АРГА ХЭМЖЭЭ, БАРИЛГА БАЙГУУЛАМЖИЙН ЖАГСААЛТ Төслийн код Төсөл, арга хэмжээний нэр, хүчин чадал, байршил Эхлэх Дуусах Төсөвт өртөг 2026 онд санхүүжих дүн УТ2600900013 Хүнсний аюулгүй байдлын лавлагаа лабораторийн мэдээллийн удирдлагын тогтолцооны программ хангамжийн нэгдсэн систем /Улаанбаатар, Хан-Уул дүүрэг/ 2026 2026 410.8 410.8 МОНГОЛ УЛСЫН САЙД, ЗАСГИЙН ГАЗРЫН ХЭРЭГ ЭРХЛЭХ ГАЗРЫН ДАРГА 83,393.6 30,551.1 I. Барилга байгууламж 50,187.0 16,734.8 Үргэлжлүүлэн хэрэгжүүлэх 48,696.9 15,244.7 УТ2401000288 Иргэдэд үйлчлэх мэдээллийн төвийн байр /Хөвсгөл, Галт сум/ 2024 2026 3,039.0 3,039.0 3,038.0 2,025.0 УТ2401000256 Иргэдэд үйлчлэх мэдээллийн төвийн барилга /Архангай, Өндөр-Улаан сум/ 2024 2026 2,453.9 2,453.9 2,453.9 1,227.0 УТ2401000286 Иргэдэд үйлчлэх мэдээллийн төвийн барилга /Завхан, Баянтэс сум/ 2024 2026 2,270.2 2,170.8 2,170.8 792.5 УТ2401000285 Иргэдэд үйлчлэх мэдээллийн төвийн барилга /Завхан, Сантмаргаз сум/ 2024 2026 2,199.3 2,187.3 2,187.3 849.7 УТ2401000284 Иргэдэд үйлчлэх мэдээллийн төвийн барилга /Завхан, Тэлмэн сум/ 2024 2026 3,027.3 2,975.8 2,975.8 1,263.6 УТ2401000275 Иргэдэд үйлчлэх мэдээллийн төвийн барилга /Хэнтий, Мөрөн сум/ 2024 2026 3,526.1 3,430.1 3,430.1 1,234.1 УТ2401000027 Иргэдэд үйлчлэх мэдээллийн төвийн барилга /Хөвсгөл, Жаргалант сум/ 2024 2026 2,453.9 2,300.5 2,286.2 376.1 УТ2401000061 Иргэдэд үйлчлэх мэдээллийн төвийн барилга /Хөвсгөл, Цэцэрлэг сум/ 2024 2026 2,440.1 2,440.1 2,395.0 808.8 УТ2001000070 Удирдлагын академийн кампус, өргөтгөлийн барилга /Улаанбаатар, Хан-Уул дүүрэг/ 2021 2027 18,827.2 20,723.1 20,723.1 4,667.9 УТ2401000264 Иргэдэд үйлчлэх мэдээллийн төвийн барилга /Сэлэнгэ, Түшиг сум/ 2024 2027 2,453.9 2,453.9 7,036.7 2,000.0 Шинээр хэрэгжүүлэх 1,490.1 1,490.1 УТ2601000266 Иргэдэд үйлчлэх мэдээллийн төвийн барилгын нэмэлт санхүүжилт /Хэнтий, Баян-Овоо сум/ 2026 2026 434.0 434.0 УТ2601000267 Иргэдэд үйлчлэх мэдээллийн төвийн барилгын нэмэлт санхүүжилт /Хэнтий, Баян-Адарга сум/ 2026 2026 404.3 404.3 УТ2601000268 Иргэдэд үйлчлэх мэдээллийн төвийн барилгын нэмэлт санхүүжилт /Хэнтий, Бэрх тосгон/ 2026 2026 651.8 651.8 III. Тоног төхөөрөмж 14,700.0 9,500.0 Шинээр хэрэгжүүлэх 14,700.0 9,500.0 УТ2601000251 Бүсчилсэн хөгжлийн хүрээнд төрийн үйлчилгээг иргэд түргэн шуурхай авах, орон нутгийн төрийн байгууллагуудын үйлчилгээг сайжруулах техник, тоног төхөөрөмж /Улсын хэмжээнд/ 2026 2027 8,700.0 3,500.0 УТ2601000265 Төрийн байгууллагуудын тоног төхөөрөмж /Төвийн бүс/ 2026 2026 1,500.0 1,500"
+      }
+    ]
+  },
+  {
+    "id": "8b390825-815b-41d1-9428-624365edaeb1",
+    "organizationId": "ministry-education",
+    "startedAt": "2026-11-27T21:35:38.057Z",
+    "completedAt": "2026-11-27T21:35:51.059Z",
+    "status": "completed",
+    "findingsCount": 10,
+    "pagesScanned": 12,
+    "evidenceCount": 96,
+    "scope": "Бүртгэсэн эх сурвалж болон тухайн домэйн доторх холбоотой хуудсууд (дээд тал нь 12 хуудас, гүн 2), илэрсэн баримтын холбоос (8 хүртэл; PDF 3 хүртэл, PDF болон хүснэгт тус бүр 5 MB хүртэл). Нэг скан 60 секунд, HTML хариу 2 MB, PDF текст задлалт 20 хуудас ба 3.5 секундээр, хүснэгтийн задлалт 20 ажлын хуудас, 500 мөр, 10,000 нүд, 2.5 секундээр хязгаарлагдана. Энэ нь бүтэн сайтын шалгалт биш.",
+    "attemptedUrls": [
+      "https://moe.gov.mn/v2",
+      "https://moe.gov.mn/posts?category_id=11411",
+      "https://moe.gov.mn/posts?category_id=15265",
+      "https://moe.gov.mn/posts?category_id=11404",
+      "https://moe.gov.mn/posts?category_id=11423",
+      "https://moe.gov.mn/posts?category_id=12414",
+      "https://moe.gov.mn/il-tod",
+      "https://moe.gov.mn/posts?category_id=11410",
+      "https://moe.gov.mn/posts?category_id=28540",
+      "https://moe.gov.mn/posts?category_id=11392",
+      "https://moe.gov.mn/posts?category_id=12813",
+      "https://moe.gov.mn/posts?category_id=12814"
+    ],
+    "successfulUrls": [
+      "https://moe.gov.mn/v2",
+      "https://moe.gov.mn/posts?category_id=11411",
+      "https://moe.gov.mn/posts?category_id=15265",
+      "https://moe.gov.mn/posts?category_id=11404",
+      "https://moe.gov.mn/posts?category_id=11423",
+      "https://moe.gov.mn/posts?category_id=12414",
+      "https://moe.gov.mn/il-tod",
+      "https://moe.gov.mn/posts?category_id=11410",
+      "https://moe.gov.mn/posts?category_id=28540",
+      "https://moe.gov.mn/posts?category_id=11392",
+      "https://moe.gov.mn/posts?category_id=12813",
+      "https://moe.gov.mn/posts?category_id=12814"
+    ],
+    "warnings": [
+      "Хуудасны тооны хязгаарт багтаагүй дотоод хуудсууд үлдсэн."
+    ],
+    "errors": [],
+    "scopeComplete": false,
+    "coverage": {
+      "pagesDiscovered": 217,
+      "pagesSuccessfullyFetched": 12,
+      "documentsDiscovered": 0,
+      "documentsSuccessfullyParsed": 0,
+      "crawlDepth": 1,
+      "maxCrawlDepth": 2,
+      "failedUrls": [],
+      "limitations": [
+        "Хуудасны тооны хязгаарт багтаагүй дотоод хуудсууд үлдсэн."
+      ],
+      "sufficientForNotFound": false
+    },
+    "linkChecks": [
+      {
+        "sourceUrl": "https://moe.gov.mn/v2",
+        "url": "https://moe.gov.mn/posts?category_id=11411",
+        "label": "Хяналт-шинжилгээ, үнэлгээ, дотоод аудитын тайлан, дүгнэлт",
+        "isDocument": false,
+        "checkedAt": "2026-11-27T21:35:39.724Z",
+        "finalUrl": "https://moe.gov.mn/posts?category_id=11411",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://moe.gov.mn/v2",
+        "url": "https://moe.gov.mn/posts?category_id=15265",
+        "label": "Салбарын төсвийн шинэчлэл",
+        "isDocument": false,
+        "checkedAt": "2026-11-27T21:35:40.612Z",
+        "finalUrl": "https://moe.gov.mn/posts?category_id=15265",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://moe.gov.mn/v2",
+        "url": "https://moe.gov.mn/posts?category_id=11404",
+        "label": "Тайлан мэдээ",
+        "isDocument": false,
+        "checkedAt": "2026-11-27T21:35:41.494Z",
+        "finalUrl": "https://moe.gov.mn/posts?category_id=11404",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://moe.gov.mn/v2",
+        "url": "https://moe.gov.mn/posts?category_id=11423",
+        "label": "Худалдан авах ажиллагааны төлөвлөгөө",
+        "isDocument": false,
+        "checkedAt": "2026-11-27T21:35:42.370Z",
+        "finalUrl": "https://moe.gov.mn/posts?category_id=11423",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://moe.gov.mn/v2",
+        "url": "https://moe.gov.mn/posts?category_id=12414",
+        "label": "Улсын төсвийн хөрөнгө оруулалт",
+        "isDocument": false,
+        "checkedAt": "2026-11-27T21:35:43.260Z",
+        "finalUrl": "https://moe.gov.mn/posts?category_id=12414",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://moe.gov.mn/v2",
+        "url": "https://moe.gov.mn/il-tod",
+        "label": "Ил тод",
+        "isDocument": false,
+        "checkedAt": "2026-11-27T21:35:44.333Z",
+        "finalUrl": "https://moe.gov.mn/il-tod",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://moe.gov.mn/v2",
+        "url": "https://moe.gov.mn/posts?category_id=11410",
+        "label": "Хүний нөөцийн удирдлагын ил тод байдал",
+        "isDocument": false,
+        "checkedAt": "2026-11-27T21:35:45.684Z",
+        "finalUrl": "https://moe.gov.mn/posts?category_id=11410",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://moe.gov.mn/v2",
+        "url": "https://moe.gov.mn/posts?category_id=28540",
+        "label": "Төрийн албан хаагчийн гүйцэтгэлийн тайлан",
+        "isDocument": false,
+        "checkedAt": "2026-11-27T21:35:46.607Z",
+        "finalUrl": "https://moe.gov.mn/posts?category_id=28540",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://moe.gov.mn/v2",
+        "url": "https://moe.gov.mn/posts?category_id=11392",
+        "label": "Худалдан авах ажиллагаа",
+        "isDocument": false,
+        "checkedAt": "2026-11-27T21:35:47.467Z",
+        "finalUrl": "https://moe.gov.mn/posts?category_id=11392",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://moe.gov.mn/v2",
+        "url": "https://moe.gov.mn/posts?category_id=12813",
+        "label": "Тендерийн урилга",
+        "isDocument": false,
+        "checkedAt": "2026-11-27T21:35:48.671Z",
+        "finalUrl": "https://moe.gov.mn/posts?category_id=12813",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://moe.gov.mn/v2",
+        "url": "https://moe.gov.mn/posts?category_id=12814",
+        "label": "Тендерийн үр дүн",
+        "isDocument": false,
+        "checkedAt": "2026-11-27T21:35:49.504Z",
+        "finalUrl": "https://moe.gov.mn/posts?category_id=12814",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      }
+    ]
+  },
+  {
+    "id": "739b67a7-a800-4dc5-8ed9-2fc6d4034224",
+    "organizationId": "ulaanbaatar-city",
+    "startedAt": "2026-11-27T21:35:51.106Z",
+    "completedAt": "2026-11-27T21:35:52.221Z",
+    "status": "completed",
+    "findingsCount": 10,
+    "pagesScanned": 12,
+    "evidenceCount": 13,
+    "scope": "Бүртгэсэн эх сурвалж болон тухайн домэйн доторх холбоотой хуудсууд (дээд тал нь 12 хуудас, гүн 2), илэрсэн баримтын холбоос (8 хүртэл; PDF 3 хүртэл, PDF болон хүснэгт тус бүр 5 MB хүртэл). Нэг скан 60 секунд, HTML хариу 2 MB, PDF текст задлалт 20 хуудас ба 3.5 секундээр, хүснэгтийн задлалт 20 ажлын хуудас, 500 мөр, 10,000 нүд, 2.5 секундээр хязгаарлагдана. Энэ нь бүтэн сайтын шалгалт биш.",
+    "attemptedUrls": [
+      "https://ulaanbaatar.mn/",
+      "https://ulaanbaatar.mn/search",
+      "https://ulaanbaatar.mn/government",
+      "https://ulaanbaatar.mn/http://tsag-agaar.mn",
+      "https://ulaanbaatar.mn/http://agaar.mn/index",
+      "https://ulaanbaatar.mn/https://www.facebook.com/niisleliinmedeee",
+      "https://ulaanbaatar.mn/https://twitter.com/MayorofUB",
+      "https://ulaanbaatar.mn/https://www.youtube.com/user/MongoliaUlaanbaatar/videos",
+      "https://ulaanbaatar.mn/https://252bi.digitalcity.mn/public/628?pkey=e4a2875b-fc0e-501d-a5a5-e655e75ff191",
+      "https://ulaanbaatar.mn/news-type/TIME_HISTORY",
+      "https://ulaanbaatar.mn/news-type/PLACE",
+      "https://ulaanbaatar.mn/news-type/ISSUE_REVIEW"
+    ],
+    "successfulUrls": [
+      "https://ulaanbaatar.mn/home",
+      "https://ulaanbaatar.mn/search",
+      "https://ulaanbaatar.mn/government",
+      "https://ulaanbaatar.mn/http://tsag-agaar.mn",
+      "https://ulaanbaatar.mn/http://agaar.mn/index",
+      "https://ulaanbaatar.mn/https://www.facebook.com/niisleliinmedeee",
+      "https://ulaanbaatar.mn/https://twitter.com/MayorofUB",
+      "https://ulaanbaatar.mn/https://www.youtube.com/user/MongoliaUlaanbaatar/videos",
+      "https://ulaanbaatar.mn/https://252bi.digitalcity.mn/public/628?pkey=e4a2875b-fc0e-501d-a5a5-e655e75ff191",
+      "https://ulaanbaatar.mn/news-type/TIME_HISTORY",
+      "https://ulaanbaatar.mn/news-type/PLACE",
+      "https://ulaanbaatar.mn/news-type/ISSUE_REVIEW"
+    ],
+    "warnings": [
+      "Хуудасны тооны хязгаарт багтаагүй дотоод хуудсууд үлдсэн."
+    ],
+    "errors": [],
+    "scopeComplete": false,
+    "coverage": {
+      "pagesDiscovered": 15,
+      "pagesSuccessfullyFetched": 12,
+      "documentsDiscovered": 0,
+      "documentsSuccessfullyParsed": 0,
+      "crawlDepth": 1,
+      "maxCrawlDepth": 2,
+      "failedUrls": [],
+      "limitations": [
+        "Хуудасны тооны хязгаарт багтаагүй дотоод хуудсууд үлдсэн."
+      ],
+      "sufficientForNotFound": false
+    },
+    "linkChecks": [
+      {
+        "sourceUrl": "https://ulaanbaatar.mn/home",
+        "url": "https://ulaanbaatar.mn/search",
+        "label": "",
+        "isDocument": false,
+        "checkedAt": "2026-11-27T21:35:51.346Z",
+        "finalUrl": "https://ulaanbaatar.mn/search",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://ulaanbaatar.mn/home",
+        "url": "https://ulaanbaatar.mn/government",
+        "label": "Харьяа байгууллагууд",
+        "isDocument": false,
+        "checkedAt": "2026-11-27T21:35:51.437Z",
+        "finalUrl": "https://ulaanbaatar.mn/government",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://ulaanbaatar.mn/home",
+        "url": "https://ulaanbaatar.mn/http://tsag-agaar.mn",
+        "label": "-°",
+        "isDocument": false,
+        "checkedAt": "2026-11-27T21:35:51.531Z",
+        "finalUrl": "https://ulaanbaatar.mn/http://tsag-agaar.mn",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://ulaanbaatar.mn/home",
+        "url": "https://ulaanbaatar.mn/http://agaar.mn/index",
+        "label": "",
+        "isDocument": false,
+        "checkedAt": "2026-11-27T21:35:51.605Z",
+        "finalUrl": "https://ulaanbaatar.mn/http://agaar.mn/index",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://ulaanbaatar.mn/home",
+        "url": "https://ulaanbaatar.mn/https://www.facebook.com/niisleliinmedeee",
+        "label": "",
+        "isDocument": false,
+        "checkedAt": "2026-11-27T21:35:51.673Z",
+        "finalUrl": "https://ulaanbaatar.mn/https://www.facebook.com/niisleliinmedeee",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://ulaanbaatar.mn/home",
+        "url": "https://ulaanbaatar.mn/https://twitter.com/MayorofUB",
+        "label": "",
+        "isDocument": false,
+        "checkedAt": "2026-11-27T21:35:51.741Z",
+        "finalUrl": "https://ulaanbaatar.mn/https://twitter.com/MayorofUB",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://ulaanbaatar.mn/home",
+        "url": "https://ulaanbaatar.mn/https://www.youtube.com/user/MongoliaUlaanbaatar/videos",
+        "label": "",
+        "isDocument": false,
+        "checkedAt": "2026-11-27T21:35:51.835Z",
+        "finalUrl": "https://ulaanbaatar.mn/https://www.youtube.com/user/MongoliaUlaanbaatar/videos",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://ulaanbaatar.mn/home",
+        "url": "https://ulaanbaatar.mn/https://252bi.digitalcity.mn/public/628?pkey=e4a2875b-fc0e-501d-a5a5-e655e75ff191",
+        "label": "",
+        "isDocument": false,
+        "checkedAt": "2026-11-27T21:35:51.912Z",
+        "finalUrl": "https://ulaanbaatar.mn/https://252bi.digitalcity.mn/public/628?pkey=e4a2875b-fc0e-501d-a5a5-e655e75ff191",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://ulaanbaatar.mn/home",
+        "url": "https://ulaanbaatar.mn/news-type/TIME_HISTORY",
+        "label": "Цаг үеийн мэдээ",
+        "isDocument": false,
+        "checkedAt": "2026-11-27T21:35:51.982Z",
+        "finalUrl": "https://ulaanbaatar.mn/news-type/TIME_HISTORY",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://ulaanbaatar.mn/home",
+        "url": "https://ulaanbaatar.mn/news-type/PLACE",
+        "label": "Харьяа газрын мэдээ",
+        "isDocument": false,
+        "checkedAt": "2026-11-27T21:35:52.055Z",
+        "finalUrl": "https://ulaanbaatar.mn/news-type/PLACE",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://ulaanbaatar.mn/home",
+        "url": "https://ulaanbaatar.mn/news-type/ISSUE_REVIEW",
+        "label": "Хэвлэлийн тойм",
+        "isDocument": false,
+        "checkedAt": "2026-11-27T21:35:52.121Z",
+        "finalUrl": "https://ulaanbaatar.mn/news-type/ISSUE_REVIEW",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      }
+    ]
+  },
+  {
+    "id": "e78b9779-0f94-4667-a169-1f5a5a34231a",
+    "organizationId": "ministry-finance-pimis",
+    "startedAt": "2026-11-28T01:05:33.278Z",
+    "completedAt": "2026-11-28T01:05:35.957Z",
+    "status": "completed",
+    "findingsCount": 10,
+    "pagesScanned": 9,
+    "evidenceCount": 10,
+    "scope": "Бүртгэсэн эх сурвалж болон тухайн домэйн доторх холбоотой хуудсууд (дээд тал нь 12 хуудас, гүн 2), илэрсэн баримтын холбоос (8 хүртэл; PDF 3 хүртэл, PDF болон хүснэгт тус бүр 5 MB хүртэл). Нэг скан 60 секунд, HTML хариу 2 MB, PDF текст задлалт 20 хуудас ба 3.5 секундээр, хүснэгтийн задлалт 20 ажлын хуудас, 500 мөр, 10,000 нүд, 8 секундээр хязгаарлагдана. Энэ нь бүтэн сайтын шалгалт биш.",
+    "attemptedUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "successfulUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency"
+    ],
+    "warnings": [
+      "https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+    ],
+    "errors": [],
+    "scopeComplete": false,
+    "coverage": {
+      "pagesDiscovered": 9,
+      "pagesSuccessfullyFetched": 9,
+      "documentsDiscovered": 1,
+      "documentsSuccessfullyParsed": 0,
+      "crawlDepth": 2,
+      "maxCrawlDepth": 2,
+      "failedUrls": [],
+      "limitations": [
+        "https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй.",
+        "1 PDF-ийн агуулгыг бүрэн задлаж чадсангүй."
+      ],
+      "sufficientForNotFound": false
+    },
+    "linkChecks": [
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/",
+        "url": "https://publicinvestment.gov.mn/news",
+        "label": "Мэдээ",
+        "isDocument": false,
+        "checkedAt": "2026-11-28T01:05:33.813Z",
+        "finalUrl": "https://publicinvestment.gov.mn/news",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/",
+        "url": "https://publicinvestment.gov.mn/law",
+        "label": "Хууль",
+        "isDocument": false,
+        "checkedAt": "2026-11-28T01:05:34.035Z",
+        "finalUrl": "https://publicinvestment.gov.mn/law",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/",
+        "url": "https://publicinvestment.gov.mn/opendata/amg",
+        "label": "Нээлттэй сан",
+        "isDocument": false,
+        "checkedAt": "2026-11-28T01:05:34.216Z",
+        "finalUrl": "https://publicinvestment.gov.mn/opendata/amg",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/opendata/amg",
+        "url": "https://publicinvestment.gov.mn/opendata/tez",
+        "label": "Төсвийн Ерөнхийлөн Захирагч",
+        "isDocument": false,
+        "checkedAt": "2026-11-28T01:05:34.388Z",
+        "finalUrl": "https://publicinvestment.gov.mn/opendata/tez",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/opendata/amg",
+        "url": "https://publicinvestment.gov.mn/opendata/sum",
+        "label": "Сум / Дүүрэг",
+        "isDocument": false,
+        "checkedAt": "2026-11-28T01:05:34.575Z",
+        "finalUrl": "https://publicinvestment.gov.mn/opendata/sum",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/opendata/amg",
+        "url": "https://publicinvestment.gov.mn/opendata/executor",
+        "label": "Гүйцэтгэгч",
+        "isDocument": false,
+        "checkedAt": "2026-11-28T01:05:34.675Z",
+        "finalUrl": "https://publicinvestment.gov.mn/opendata/executor",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/opendata/amg",
+        "url": "https://publicinvestment.gov.mn/opendata/category",
+        "label": "Төслийн төрөл",
+        "isDocument": false,
+        "checkedAt": "2026-11-28T01:05:34.827Z",
+        "finalUrl": "https://publicinvestment.gov.mn/opendata/category",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/opendata/amg",
+        "url": "https://publicinvestment.gov.mn/opendata/agency",
+        "label": "Агентлаг",
+        "isDocument": false,
+        "checkedAt": "2026-11-28T01:05:35.035Z",
+        "finalUrl": "https://publicinvestment.gov.mn/opendata/agency",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/",
+        "url": "https://publicinvestment.gov.mn/files/2026.pdf",
+        "label": "Төсөв 2026",
+        "isDocument": true,
+        "checkedAt": "2026-11-28T01:05:35.171Z",
+        "finalUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+        "redirects": [],
+        "httpStatus": 200,
+        "contentType": "application/pdf",
+        "documentType": "application/pdf",
+        "pdfAnalysis": {
+          "textLength": 0,
+          "textSnippet": "",
+          "hasExtractableText": false,
+          "hasImages": false,
+          "likelyScanned": false,
+          "pageCount": 0,
+          "scannedPages": 0,
+          "truncated": false,
+          "extractionError": "Setting up fake worker failed: \"Cannot find module 'C:\\Users\\hp\\Documents\\transparency-gap-ai\\.next\\dev\\server\\chunks\\pdf.worker.mjs' imported from C:\\Users\\hp\\Documents\\transparency-gap-ai\\.next\\dev\\server\\chunks\\node_modules_pdfjs-dist_legacy_build_pdf_mjs_1wr0y6bpqq3f_._.js\"."
+        },
+        "pdfError": "Setting up fake worker failed: \"Cannot find module 'C:\\Users\\hp\\Documents\\transparency-gap-ai\\.next\\dev\\server\\chunks\\pdf.worker.mjs' imported from C:\\Users\\hp\\Documents\\transparency-gap-ai\\.next\\dev\\server\\chunks\\node_modules_pdfjs-dist_legacy_build_pdf_mjs_1wr0y6bpqq3f_._.js\".",
+        "extractionStatus": "failed",
+        "extractedTextLength": 0,
+        "extractedTextSnippet": ""
+      }
+    ]
+  },
+  {
+    "id": "b03fd538-ad23-4820-99b4-8a229ff87dc8",
+    "organizationId": "ministry-finance-pimis",
+    "startedAt": "2026-11-28T01:34:24.005Z",
+    "completedAt": "2026-11-28T01:34:26.628Z",
+    "status": "completed",
+    "findingsCount": 10,
+    "pagesScanned": 9,
+    "evidenceCount": 10,
+    "scope": "Бүртгэсэн эх сурвалж болон тухайн домэйн доторх холбоотой хуудсууд (дээд тал нь 12 хуудас, гүн 2), илэрсэн баримтын холбоос (8 хүртэл; PDF 3 хүртэл, PDF болон хүснэгт тус бүр 5 MB хүртэл). Нэг скан 60 секунд, HTML хариу 2 MB, PDF текст задлалт 20 хуудас ба 3.5 секундээр, хүснэгтийн задлалт 20 ажлын хуудас, 500 мөр, 10,000 нүд, 8 секундээр хязгаарлагдана. Энэ нь бүтэн сайтын шалгалт биш.",
+    "attemptedUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "successfulUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency"
+    ],
+    "warnings": [
+      "https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+    ],
+    "errors": [],
+    "scopeComplete": false,
+    "coverage": {
+      "pagesDiscovered": 9,
+      "pagesSuccessfullyFetched": 9,
+      "documentsDiscovered": 1,
+      "documentsSuccessfullyParsed": 0,
+      "crawlDepth": 2,
+      "maxCrawlDepth": 2,
+      "failedUrls": [],
+      "limitations": [
+        "https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй.",
+        "1 PDF-ийн агуулгыг бүрэн задлаж чадсангүй."
+      ],
+      "sufficientForNotFound": false
+    },
+    "linkChecks": [
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/",
+        "url": "https://publicinvestment.gov.mn/news",
+        "label": "Мэдээ",
+        "isDocument": false,
+        "checkedAt": "2026-11-28T01:34:24.285Z",
+        "finalUrl": "https://publicinvestment.gov.mn/news",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/",
+        "url": "https://publicinvestment.gov.mn/law",
+        "label": "Хууль",
+        "isDocument": false,
+        "checkedAt": "2026-11-28T01:34:24.484Z",
+        "finalUrl": "https://publicinvestment.gov.mn/law",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/",
+        "url": "https://publicinvestment.gov.mn/opendata/amg",
+        "label": "Нээлттэй сан",
+        "isDocument": false,
+        "checkedAt": "2026-11-28T01:34:24.780Z",
+        "finalUrl": "https://publicinvestment.gov.mn/opendata/amg",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/opendata/amg",
+        "url": "https://publicinvestment.gov.mn/opendata/tez",
+        "label": "Төсвийн Ерөнхийлөн Захирагч",
+        "isDocument": false,
+        "checkedAt": "2026-11-28T01:34:24.988Z",
+        "finalUrl": "https://publicinvestment.gov.mn/opendata/tez",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/opendata/amg",
+        "url": "https://publicinvestment.gov.mn/opendata/sum",
+        "label": "Сум / Дүүрэг",
+        "isDocument": false,
+        "checkedAt": "2026-11-28T01:34:25.397Z",
+        "finalUrl": "https://publicinvestment.gov.mn/opendata/sum",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/opendata/amg",
+        "url": "https://publicinvestment.gov.mn/opendata/executor",
+        "label": "Гүйцэтгэгч",
+        "isDocument": false,
+        "checkedAt": "2026-11-28T01:34:25.696Z",
+        "finalUrl": "https://publicinvestment.gov.mn/opendata/executor",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/opendata/amg",
+        "url": "https://publicinvestment.gov.mn/opendata/category",
+        "label": "Төслийн төрөл",
+        "isDocument": false,
+        "checkedAt": "2026-11-28T01:34:25.906Z",
+        "finalUrl": "https://publicinvestment.gov.mn/opendata/category",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/opendata/amg",
+        "url": "https://publicinvestment.gov.mn/opendata/agency",
+        "label": "Агентлаг",
+        "isDocument": false,
+        "checkedAt": "2026-11-28T01:34:25.996Z",
+        "finalUrl": "https://publicinvestment.gov.mn/opendata/agency",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/",
+        "url": "https://publicinvestment.gov.mn/files/2026.pdf",
+        "label": "Төсөв 2026",
+        "isDocument": true,
+        "checkedAt": "2026-11-28T01:34:26.201Z",
+        "finalUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+        "redirects": [],
+        "httpStatus": 200,
+        "contentType": "application/pdf",
+        "documentType": "application/pdf",
+        "pdfAnalysis": {
+          "textLength": 0,
+          "textSnippet": "",
+          "hasExtractableText": false,
+          "hasImages": false,
+          "likelyScanned": false,
+          "pageCount": 0,
+          "scannedPages": 0,
+          "truncated": false,
+          "extractionError": "Setting up fake worker failed: \"Cannot find module 'C:\\Users\\hp\\Documents\\transparency-gap-ai\\.next\\dev\\server\\chunks\\pdf.worker.mjs' imported from C:\\Users\\hp\\Documents\\transparency-gap-ai\\.next\\dev\\server\\chunks\\node_modules_pdfjs-dist_legacy_build_pdf_mjs_1wr0y6bpqq3f_._.js\"."
+        },
+        "pdfError": "Setting up fake worker failed: \"Cannot find module 'C:\\Users\\hp\\Documents\\transparency-gap-ai\\.next\\dev\\server\\chunks\\pdf.worker.mjs' imported from C:\\Users\\hp\\Documents\\transparency-gap-ai\\.next\\dev\\server\\chunks\\node_modules_pdfjs-dist_legacy_build_pdf_mjs_1wr0y6bpqq3f_._.js\".",
+        "extractionStatus": "failed",
+        "extractedTextLength": 0,
+        "extractedTextSnippet": ""
+      }
+    ]
+  },
+  {
+    "id": "49100fb1-6799-4cbc-945d-6a9f5bdc9102",
+    "organizationId": "ministry-finance-pimis",
+    "startedAt": "2026-11-28T01:39:43.733Z",
+    "completedAt": "2026-11-28T01:39:45.710Z",
+    "status": "completed",
+    "findingsCount": 10,
+    "pagesScanned": 9,
+    "evidenceCount": 10,
+    "scope": "Бүртгэсэн эх сурвалж болон тухайн домэйн доторх холбоотой хуудсууд (дээд тал нь 12 хуудас, гүн 2), илэрсэн баримтын холбоос (8 хүртэл; PDF 3 хүртэл, PDF болон хүснэгт тус бүр 5 MB хүртэл). Нэг скан 60 секунд, HTML хариу 2 MB, PDF текст задлалт 20 хуудас ба 3.5 секундээр, хүснэгтийн задлалт 20 ажлын хуудас, 500 мөр, 10,000 нүд, 8 секундээр хязгаарлагдана. Энэ нь бүтэн сайтын шалгалт биш.",
+    "attemptedUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "successfulUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency"
+    ],
+    "warnings": [
+      "https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+    ],
+    "errors": [],
+    "scopeComplete": false,
+    "coverage": {
+      "pagesDiscovered": 9,
+      "pagesSuccessfullyFetched": 9,
+      "documentsDiscovered": 1,
+      "documentsSuccessfullyParsed": 0,
+      "crawlDepth": 2,
+      "maxCrawlDepth": 2,
+      "failedUrls": [],
+      "limitations": [
+        "https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй.",
+        "1 PDF-ийн агуулгыг бүрэн задлаж чадсангүй."
+      ],
+      "sufficientForNotFound": false
+    },
+    "linkChecks": [
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/",
+        "url": "https://publicinvestment.gov.mn/news",
+        "label": "Мэдээ",
+        "isDocument": false,
+        "checkedAt": "2026-11-28T01:39:44.035Z",
+        "finalUrl": "https://publicinvestment.gov.mn/news",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/",
+        "url": "https://publicinvestment.gov.mn/law",
+        "label": "Хууль",
+        "isDocument": false,
+        "checkedAt": "2026-11-28T01:39:44.145Z",
+        "finalUrl": "https://publicinvestment.gov.mn/law",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/",
+        "url": "https://publicinvestment.gov.mn/opendata/amg",
+        "label": "Нээлттэй сан",
+        "isDocument": false,
+        "checkedAt": "2026-11-28T01:39:44.259Z",
+        "finalUrl": "https://publicinvestment.gov.mn/opendata/amg",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/opendata/amg",
+        "url": "https://publicinvestment.gov.mn/opendata/tez",
+        "label": "Төсвийн Ерөнхийлөн Захирагч",
+        "isDocument": false,
+        "checkedAt": "2026-11-28T01:39:44.366Z",
+        "finalUrl": "https://publicinvestment.gov.mn/opendata/tez",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/opendata/amg",
+        "url": "https://publicinvestment.gov.mn/opendata/sum",
+        "label": "Сум / Дүүрэг",
+        "isDocument": false,
+        "checkedAt": "2026-11-28T01:39:44.578Z",
+        "finalUrl": "https://publicinvestment.gov.mn/opendata/sum",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/opendata/amg",
+        "url": "https://publicinvestment.gov.mn/opendata/executor",
+        "label": "Гүйцэтгэгч",
+        "isDocument": false,
+        "checkedAt": "2026-11-28T01:39:44.670Z",
+        "finalUrl": "https://publicinvestment.gov.mn/opendata/executor",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/opendata/amg",
+        "url": "https://publicinvestment.gov.mn/opendata/category",
+        "label": "Төслийн төрөл",
+        "isDocument": false,
+        "checkedAt": "2026-11-28T01:39:44.870Z",
+        "finalUrl": "https://publicinvestment.gov.mn/opendata/category",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/opendata/amg",
+        "url": "https://publicinvestment.gov.mn/opendata/agency",
+        "label": "Агентлаг",
+        "isDocument": false,
+        "checkedAt": "2026-11-28T01:39:45.079Z",
+        "finalUrl": "https://publicinvestment.gov.mn/opendata/agency",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/",
+        "url": "https://publicinvestment.gov.mn/files/2026.pdf",
+        "label": "Төсөв 2026",
+        "isDocument": true,
+        "checkedAt": "2026-11-28T01:39:45.191Z",
+        "finalUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+        "redirects": [],
+        "httpStatus": 200,
+        "contentType": "application/pdf",
+        "documentType": "application/pdf",
+        "pdfAnalysis": {
+          "textLength": 0,
+          "textSnippet": "",
+          "hasExtractableText": false,
+          "hasImages": false,
+          "likelyScanned": false,
+          "pageCount": 0,
+          "scannedPages": 0,
+          "truncated": false,
+          "extractionError": "Setting up fake worker failed: \"Cannot find module 'C:\\Users\\hp\\Documents\\transparency-gap-ai\\.next\\dev\\server\\chunks\\pdf.worker.mjs' imported from C:\\Users\\hp\\Documents\\transparency-gap-ai\\.next\\dev\\server\\chunks\\node_modules_pdfjs-dist_legacy_build_pdf_mjs_1wr0y6bpqq3f_._.js\"."
+        },
+        "pdfError": "Setting up fake worker failed: \"Cannot find module 'C:\\Users\\hp\\Documents\\transparency-gap-ai\\.next\\dev\\server\\chunks\\pdf.worker.mjs' imported from C:\\Users\\hp\\Documents\\transparency-gap-ai\\.next\\dev\\server\\chunks\\node_modules_pdfjs-dist_legacy_build_pdf_mjs_1wr0y6bpqq3f_._.js\".",
+        "extractionStatus": "failed",
+        "extractedTextLength": 0,
+        "extractedTextSnippet": ""
+      }
+    ]
+  },
+  {
+    "id": "33e1c4ab-9040-4c9b-85e9-0bb43612f27e",
+    "organizationId": "ministry-finance-pimis",
+    "startedAt": "2026-11-28T02:37:10.942Z",
+    "completedAt": "2026-11-28T02:37:11.918Z",
+    "status": "completed",
+    "findingsCount": 10,
+    "pagesScanned": 9,
+    "evidenceCount": 10,
+    "scope": "Бүртгэсэн эх сурвалж болон тухайн домэйн доторх холбоотой хуудсууд (дээд тал нь 12 хуудас, гүн 2), илэрсэн баримтын холбоос (8 хүртэл; PDF 3 хүртэл, PDF болон хүснэгт тус бүр 5 MB хүртэл). Нэг скан 60 секунд, HTML хариу 2 MB, PDF текст задлалт 20 хуудас ба 3.5 секундээр, хүснэгтийн задлалт 20 ажлын хуудас, 500 мөр, 10,000 нүд, 8 секундээр хязгаарлагдана. Энэ нь бүтэн сайтын шалгалт биш.",
+    "attemptedUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency",
+      "https://publicinvestment.gov.mn/files/2026.pdf"
+    ],
+    "successfulUrls": [
+      "https://publicinvestment.gov.mn/",
+      "https://publicinvestment.gov.mn/news",
+      "https://publicinvestment.gov.mn/law",
+      "https://publicinvestment.gov.mn/opendata/amg",
+      "https://publicinvestment.gov.mn/opendata/tez",
+      "https://publicinvestment.gov.mn/opendata/sum",
+      "https://publicinvestment.gov.mn/opendata/executor",
+      "https://publicinvestment.gov.mn/opendata/category",
+      "https://publicinvestment.gov.mn/opendata/agency"
+    ],
+    "warnings": [
+      "https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй."
+    ],
+    "errors": [],
+    "scopeComplete": false,
+    "coverage": {
+      "pagesDiscovered": 9,
+      "pagesSuccessfullyFetched": 9,
+      "documentsDiscovered": 1,
+      "documentsSuccessfullyParsed": 0,
+      "crawlDepth": 2,
+      "maxCrawlDepth": 2,
+      "failedUrls": [],
+      "limitations": [
+        "https://publicinvestment.gov.mn/files/2026.pdf: холбоосын агуулгыг бүрэн баталгаажуулж чадсангүй.",
+        "1 PDF-ийн агуулгыг бүрэн задлаж чадсангүй."
+      ],
+      "sufficientForNotFound": false
+    },
+    "linkChecks": [
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/",
+        "url": "https://publicinvestment.gov.mn/news",
+        "label": "Мэдээ",
+        "isDocument": false,
+        "checkedAt": "2026-11-28T02:37:11.179Z",
+        "finalUrl": "https://publicinvestment.gov.mn/news",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/",
+        "url": "https://publicinvestment.gov.mn/law",
+        "label": "Хууль",
+        "isDocument": false,
+        "checkedAt": "2026-11-28T02:37:11.259Z",
+        "finalUrl": "https://publicinvestment.gov.mn/law",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/",
+        "url": "https://publicinvestment.gov.mn/opendata/amg",
+        "label": "Нээлттэй сан",
+        "isDocument": false,
+        "checkedAt": "2026-11-28T02:37:11.315Z",
+        "finalUrl": "https://publicinvestment.gov.mn/opendata/amg",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/opendata/amg",
+        "url": "https://publicinvestment.gov.mn/opendata/tez",
+        "label": "Төсвийн Ерөнхийлөн Захирагч",
+        "isDocument": false,
+        "checkedAt": "2026-11-28T02:37:11.375Z",
+        "finalUrl": "https://publicinvestment.gov.mn/opendata/tez",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/opendata/amg",
+        "url": "https://publicinvestment.gov.mn/opendata/sum",
+        "label": "Сум / Дүүрэг",
+        "isDocument": false,
+        "checkedAt": "2026-11-28T02:37:11.438Z",
+        "finalUrl": "https://publicinvestment.gov.mn/opendata/sum",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/opendata/amg",
+        "url": "https://publicinvestment.gov.mn/opendata/executor",
+        "label": "Гүйцэтгэгч",
+        "isDocument": false,
+        "checkedAt": "2026-11-28T02:37:11.506Z",
+        "finalUrl": "https://publicinvestment.gov.mn/opendata/executor",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/opendata/amg",
+        "url": "https://publicinvestment.gov.mn/opendata/category",
+        "label": "Төслийн төрөл",
+        "isDocument": false,
+        "checkedAt": "2026-11-28T02:37:11.581Z",
+        "finalUrl": "https://publicinvestment.gov.mn/opendata/category",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/opendata/amg",
+        "url": "https://publicinvestment.gov.mn/opendata/agency",
+        "label": "Агентлаг",
+        "isDocument": false,
+        "checkedAt": "2026-11-28T02:37:11.650Z",
+        "finalUrl": "https://publicinvestment.gov.mn/opendata/agency",
+        "redirects": [],
+        "contentType": "text/html",
+        "httpStatus": 200
+      },
+      {
+        "sourceUrl": "https://publicinvestment.gov.mn/",
+        "url": "https://publicinvestment.gov.mn/files/2026.pdf",
+        "label": "Төсөв 2026",
+        "isDocument": true,
+        "checkedAt": "2026-11-28T02:37:11.716Z",
+        "finalUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+        "redirects": [],
+        "httpStatus": 200,
+        "contentType": "application/pdf",
+        "documentType": "application/pdf",
+        "pdfAnalysis": {
+          "textLength": 0,
+          "textSnippet": "",
+          "hasExtractableText": false,
+          "hasImages": false,
+          "likelyScanned": false,
+          "pageCount": 0,
+          "scannedPages": 0,
+          "truncated": false,
+          "extractionError": "Setting up fake worker failed: \"Cannot find module 'C:\\Users\\hp\\Documents\\transparency-gap-ai\\.next\\dev\\server\\chunks\\pdf.worker.mjs' imported from C:\\Users\\hp\\Documents\\transparency-gap-ai\\.next\\dev\\server\\chunks\\node_modules_pdfjs-dist_legacy_build_pdf_mjs_1wr0y6bpqq3f_._.js\"."
+        },
+        "pdfError": "Setting up fake worker failed: \"Cannot find module 'C:\\Users\\hp\\Documents\\transparency-gap-ai\\.next\\dev\\server\\chunks\\pdf.worker.mjs' imported from C:\\Users\\hp\\Documents\\transparency-gap-ai\\.next\\dev\\server\\chunks\\node_modules_pdfjs-dist_legacy_build_pdf_mjs_1wr0y6bpqq3f_._.js\".",
+        "extractionStatus": "failed",
+        "extractedTextLength": 0,
+        "extractedTextSnippet": ""
+      }
+    ]
+  }
+]
