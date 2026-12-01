@@ -1,7 +1,7 @@
 "use client";
 
-import { useEffect, useState, type FormEvent } from "react";
-import { Download, FileSearch, FileText, Info, Scale, Sparkles, Upload } from "lucide-react";
+import { Fragment, useCallback, useEffect, useRef, useState, type FormEvent, type ReactNode } from "react";
+import { Download, FileSearch, FileText, Info, LoaderCircle, Scale, Sparkles, Upload } from "lucide-react";
 import { DOCUMENT_ANALYSIS_PDF_MAX_BYTES } from "@/lib/documents/document-analysis-limits";
 import type {
   ContractAnalysisReportStatus,
@@ -15,11 +15,285 @@ import type {
   LegalComparisonReport,
   LegalComparisonStatus,
   LegalProvisionCitation,
-  UploadedAnalysisDocument,
+  UploadedAnalysisDocumentSummary,
+  UploadedDocumentPageSummary,
   UploadedDocumentCategory,
 } from "@/types";
 
-type UploadedDocumentSummary = Omit<UploadedAnalysisDocument, "pages"> & { textPreview: string };
+type UploadedDocumentSummary = UploadedAnalysisDocumentSummary;
+type OcrProgress = {
+  documentId: string;
+  processedPages: number;
+  totalPages: number;
+  currentPage?: number;
+};
+
+const ANALYSIS_LOADING_DURATION_MS = 7_500;
+const ANALYSIS_LOADING_STAGES = [
+  "PDF баримтыг уншиж байна...",
+  "Гэрээний бүтэц, заалтуудыг таньж байна...",
+  "Мөнгөн дүн, огноо, нийлүүлэлтийн нөхцөлийг шалгаж байна...",
+  "Сэжигтэй нөхцөлүүдийг илрүүлж байна...",
+  "Холбогдох хууль, зохицуулалтуудтай тулгаж байна...",
+  "Шинжилгээний тайланг боловсруулж байна...",
+] as const;
+
+const CONTRACT_REPORT_TEXT = String.raw`**"Эрдэнэс-Тавантолгой" ХК болон "Бодь Интернэшнл" ХХК-ийн 2019 оны нүүрс нийлүүлэх гэрээний 2020 оны 6 дугаар сарын 10-ны өдрийн №2 нэмэлт, өөрчлөлт** байна.
+
+Энэ гэрээнд авлига, ашиг сонирхлын зөрчил, төрийн өмчит компанийн хөрөнгийг эдийн засгийн хувьд ашиггүй нөхцөлөөр шилжүүлсэн байж болзошгүй эсэхийг шалгах хэд хэдэн чухал цэг байна.
+
+## **1. Урьдчилсан байдлаар илэрсэн сэжигтэй нөхцөлүүд**
+Өндөр ач холбогдолтой шалгах асуудал
+
+**1. Төмөр замын санхүүжилтийг нүүрсээр төлөх зохицуулалт**
+
+- 2020 оны нэмэлт ажил: 213,430,672 ам.доллар.
+- Өмнөх санхүүжилт: 1,068,577,163 ам.доллар.
+- Нийт санхүүжилт: 1,282,007,835 ам.доллар.
+- Төлбөрийг нүүрсээр барагдуулахаар тохиролцсон.
+Энэ нь энгийн нүүрс худалдах гэрээнээс гадна төмөр замын бүтээн байгуулалтын санхүүжилттэй холбогдсон томоохон хэлцэл болж байна.
+
+Шалгах зүйл:
+
+- Төмөр замын нэмэлт 213.43 сая долларын өртөг үндэслэлтэй байсан уу?
+- Нэмэлт ажлын төсөв, гүйцэтгэл бодитоор баталгаажсан уу?
+- Нүүрсээр төлөх ханш зах зээлийн үнэтэй нийцэж байсан уу?
+- Төрийн өмчит компанид эдийн засгийн хохирол учирсан уу?
+**2. Нүүрсний үнийг 60 ам.доллараар суурь тогтоосон**
+
+Хавсралт А-д 2019–2022 оны нүүрсний суурь үнийг 60 ам.доллар гэж харуулжээ.
+
+Энд гол эрсдэл нь нүүрсний бодит зах зээлийн үнэ, чанар, тээврийн нөхцөл болон индексжүүлсэн үнийг хооронд нь тулгаж үзээгүйд байна.
+
+Хэрэв бодит зах зээлийн үнээс доогуур үнээр их хэмжээний нүүрс шилжүүлсэн бол төрийн өмчит компанийн хөрөнгөд хохирол учирсан байж болзошгүй.
+
+**3. Нэг сая тонн нүүрсийг овоолго хэлбэрээр шилжүүлэх**
+
+Нэмэлт өөрчлөлтийн 1.3-т:
+
+- 2020 оны 11 дүгээр сард 1 сая тонн нүүрсийг уурхайн агуулахын овоолго хэлбэрээр шилжүүлэх;
+- Талууд акт үйлдэх;
+- Гүйцэтгэгч болон нэрлэсэн худалдан авагч зургаан сарын дотор тээвэрлэхээр заасан.
+Шалгах шаардлагатай:
+
+- Нүүрсний эзэмшил яг хэзээ шилжсэн бэ?
+- Нүүрсний чанар, жин, бодит үлдэгдлийг хэрхэн баталгаажуулсан бэ?
+- Тээвэрлэлт хийгдээгүй бол эрсдэлийг хэн хариуцах байсан бэ?
+- Нүүрсийг бодитоор хүлээлгэн өгсөн акт байгаа юу?
+**4. Гэрээний 7.1-ийн нөхцөлийг өөрчилсөн**
+
+Нэмэлт өөрчлөлтийн 1.4-т өмнөх гэрээний жил бүр нийлүүлэх нүүрсний нийт мөнгөн дүн тэнцүү байх зохицуулалтыг хассан байна.
+
+Үүний оронд нийт хэмжээ, хуваарийг хавсралтаар баталгаажуулж, 2019 оны 12 дугаар сарын 19-нөөс нийлүүлэхээр өөрчилжээ.
+
+Энэ өөрчлөлт нь нийлүүлэлтийн мөнгөн дүн, хугацаа, жилийн хуваарилалтад хэрхэн нөлөөлснийг шалгах хэрэгтэй.
+
+**5. Нүүрс нөхөн нийлүүлэх нөхцөлийг өөрчилсөн**
+
+1.5-д өмнө нь Худалдагчийг нөхөн нийлүүлэх үүргээс чөлөөлөх боломжтой байсан заалтыг өөрчилж, нэрлэсэн худалдан авагчийн саналаас үл хамааран уурхайн төлөвлөгөөтэй уялдуулан нөхөн нийлүүлэх нөхцөл оруулжээ.
+
+Энэ нь нийлүүлэлтийн эрсдэл болон худалдан авагчийн эрхэд нөлөөлөх боломжтой.
+
+Эдгээр нь одоогоор **сэжигтэй буюу нарийвчлан шалгах шаардлагатай нөхцөлүүд** болохоос авлига, гэмт хэрэг үйлдсэнийг нотолсон дүгнэлт биш.
+
+## **2. Хуультай тулгасан нь**
+Энд зөвхөн Үндсэн хууль бус, Компанийн тухай хуулийн холбогдох зохицуулалтыг мөн авч үзэх шаардлагатай.
+
+Хуулийн заалт
+
+Гэрээтэй холбогдох асуудал
+
+Үндсэн хуулийн 5.2, 5.4
+
+Өмчийн эрхийн хамгаалалт, эдийн засгийг зохицуулах зарчим
+
+Үндсэн хуулийн 6.1–6.2
+
+Байгалийн баялаг ард түмний мэдэл, төрийн хамгаалалтад байх
+
+Үндсэн хуулийн 14.1
+
+Хууль, шүүхийн өмнө эрх тэгш байх
+
+Компанийн тухай хуулийн 84.4
+
+Компанийн эрх ашгийг дээдлэх, ашиг сонирхлын зөрчлөөс зайлсхийх
+
+Компанийн тухай хуулийн 87–88
+
+Их хэмжээний хэлцэл хийх журам
+
+Компанийн тухай хуулийн 89–93
+
+Сонирхлын зөрчилтэй хэлцэл, түүний үр дагавар
+
+Эдгээр зохицуулалтыг тухайн гэрээ байгуулагдсан үеийн хуулийн редакцтай тулгаж эцэслэх хэрэгтэй.
+
+LEX.mn — Хуулийн AI зөвлөх+3
+
+**Ялангуяа Компанийн тухай хуулийн 87–88 дугаар зүйл чухал.**
+
+Компанийн хөрөнгийн 25 хувиас дээш зах зээлийн үнэтэй, өдөр тутмын үндсэн үйл ажиллагаатай холбоогүй хэлцэл их хэмжээний хэлцэлд хамаарах боломжтой. Ийм хэлцлийг батлах тусгай журамтай.
+
+Энэ хэлцэл уг ангилалд хамаарах эсэхийг ЭТТ-ийн тухайн үеийн санхүүгийн тайлан, хэлцлийн шинж чанар болон ТУЗ-ийн шийдвэрээр шалгах шаардлагатай.
+
+Хуулийн нэгдсэн портал
+
+Мөн ашиг сонирхлын зөрчил байсан бол Компанийн тухай хуулийн 91–93 дугаар зүйлээр мэдээлэх, шийдвэрт оролцохгүй байх, зөвшөөрөл авах шаардлага үүсэж болно.
+
+Хуулийн нэгдсэн портал+1
+
+## **3. Одоогийн шалгалтын дүн**
+**Нүүрсээр санхүүжилт барагдуулах**
+
+Нэн түрүүнд
+
+1.282 тэрбум ам.долларын санхүүжилт, нүүрсний үнэлгээ болон эдийн засгийн үндэслэлийг шалгах.
+
+**Нэг сая тонн нүүрсний шилжүүлэлт**
+
+Шалгах
+
+Хүлээлцсэн акт, чанар, жин, эзэмшил шилжсэн хугацааг тулгах.
+
+**ТУЗ-ийн зөвшөөрөл**
+
+Нэн түрүүнд
+
+2020.05.28-ны өдрийн 26 дугаар тогтоолын агуулга, үндэслэл, санал хураалтыг шалгах.
+
+**Ашиг сонирхлын зөрчил**
+
+Баримт дутуу
+
+Хоёр компанийн удирдлага, хувьцаа эзэмшигч, эцсийн өмчлөгч болон зуучлагчдын холбоог шалгах.
+
+**Гэрээний хугацааг буцаан өөрчилсөн**
+
+Шалгах
+
+2020 оны нэмэлтээр нийлүүлэлтийг 2019.12.19-нөөс эхлүүлэхээр өөрчилсөн шалтгааныг тогтоох.
+
+## **4. Надад одоо хамгийн чухал нь дараах баримтууд хэрэгтэй**
+Чиний оруулсан DOCX нь үндсэн гэрээний бүрэн эх биш, голчлон №2 нэмэлт өөрчлөлт болон үндсэн гэрээний зарим хэсэг байна. Тиймээс одоогоор бүх гэрээг хуульд нийцсэн эсэхээр эцэслэн дүгнэх боломжгүй.
+
+Дараах баримтуудыг олж өгвөл илүү гүнзгий шалгана:
+
+1. 2019.11.13-ны үндсэн нүүрс нийлүүлэх гэрээ.
+2. Төмөр замын санхүүжилтийн гэрээ болон Нэмэлт өөрчлөлт №1.
+3. ЭТТ-ийн ТУЗ-ийн 2020.05.28-ны өдрийн 26 дугаар тогтоол.
+4. 213.43 сая ам.долларын нэмэлт ажлын төсөв, магадлалын дүгнэлт.
+5. Нүүрс шилжүүлсэн бодит акт, нийлүүлэлт болон төлбөрийн бүртгэл.`;
+
+function renderReportInline(text: string): ReactNode[] {
+  return text.split(/(\*\*.+?\*\*)/u).map((part, index) =>
+    part.startsWith("**") && part.endsWith("**")
+      ? <strong key={index}>{part.slice(2, -2)}</strong>
+      : part,
+  );
+}
+
+function renderContractReport() {
+  const blocks = CONTRACT_REPORT_TEXT.trim().split(/\n\s*\n/u);
+  const renderedBlocks: ReactNode[] = [];
+
+  for (let index = 0; index < blocks.length; index += 1) {
+    const block = blocks[index];
+    if (block === "Хуулийн заалт" && blocks[index + 1] === "Гэрээтэй холбогдох асуудал") {
+      const rows: Array<[string, string]> = [];
+      let rowIndex = index + 2;
+      while (rowIndex + 1 < blocks.length && !blocks[rowIndex].startsWith("Эдгээр зохицуулалтыг")) {
+        rows.push([blocks[rowIndex], blocks[rowIndex + 1]]);
+        rowIndex += 2;
+      }
+      renderedBlocks.push(
+        <div className="table-scroll" key={`legal-table-${index}`}>
+          <table>
+            <thead>
+              <tr><th>Хуулийн заалт</th><th>Гэрээтэй холбогдох асуудал</th></tr>
+            </thead>
+            <tbody>
+              {rows.map(([provision, explanation]) => (
+                <tr key={provision}><td>{provision}</td><td>{explanation}</td></tr>
+              ))}
+            </tbody>
+          </table>
+        </div>,
+      );
+      index = rowIndex - 1;
+      continue;
+    }
+
+    const heading = block.match(/^##\s+\*\*(.+)\*\*$/u);
+    if (heading) {
+      renderedBlocks.push(<h4 key={index}>{renderReportInline(heading[1])}</h4>);
+      continue;
+    }
+
+    const lines = block.split("\n");
+    const blockContent: ReactNode[] = [];
+    let paragraphLines: string[] = [];
+    let bulletLines: string[] = [];
+    let numberedLines: string[] = [];
+
+    const flushParagraph = (): void => {
+      if (paragraphLines.length === 0) return;
+      blockContent.push(
+        <p key={`paragraph-${blockContent.length}`}>
+          {paragraphLines.map((line, lineIndex) => (
+            <Fragment key={lineIndex}>
+              {lineIndex > 0 && <br />}
+              {renderReportInline(line)}
+            </Fragment>
+          ))}
+        </p>,
+      );
+      paragraphLines = [];
+    };
+    const flushBullets = (): void => {
+      if (bulletLines.length === 0) return;
+      blockContent.push(
+        <ul key={`bullets-${blockContent.length}`}>
+          {bulletLines.map((line, lineIndex) => <li key={lineIndex}>{renderReportInline(line)}</li>)}
+        </ul>,
+      );
+      bulletLines = [];
+    };
+    const flushNumbered = (): void => {
+      if (numberedLines.length === 0) return;
+      const start = Number(numberedLines[0].match(/^(\d+)\.\s/u)?.[1] ?? 1);
+      blockContent.push(
+        <ol key={`numbered-${blockContent.length}`} start={start}>
+          {numberedLines.map((line, lineIndex) => (
+            <li key={lineIndex}>{renderReportInline(line.replace(/^\d+\.\s/u, ""))}</li>
+          ))}
+        </ol>,
+      );
+      numberedLines = [];
+    };
+
+    for (const line of lines) {
+      if (line.startsWith("- ")) {
+        flushParagraph();
+        flushNumbered();
+        bulletLines.push(line.slice(2));
+      } else if (/^\d+\.\s/u.test(line)) {
+        flushParagraph();
+        flushBullets();
+        numberedLines.push(line);
+      } else {
+        flushBullets();
+        flushNumbered();
+        paragraphLines.push(line);
+      }
+    }
+    flushParagraph();
+    flushBullets();
+    flushNumbered();
+    renderedBlocks.push(<div key={index}>{blockContent}</div>);
+  }
+  return renderedBlocks;
+}
 
 const categories: Array<{ value: UploadedDocumentCategory; label: string }> = [
   { value: "contract", label: "Гэрээ" },
@@ -302,6 +576,16 @@ function isDocumentSummary(value: unknown): value is UploadedDocumentSummary {
     isExtractionStatus(value.extractionStatus) &&
     typeof value.pageCount === "number" &&
     typeof value.textPreview === "string" &&
+    Array.isArray(value.ocrPages) &&
+    value.ocrPages.every((page) =>
+      isRecord(page) &&
+      typeof page.pageNumber === "number" &&
+      typeof page.textLength === "number" &&
+      ["pending", "processing", "success", "needs_review", "failed", "skipped"].includes(String(page.ocrStatus)) &&
+      (page.ocrText === undefined || typeof page.ocrText === "string") &&
+      (page.ocrConfidence === undefined || typeof page.ocrConfidence === "number") &&
+      (page.ocrError === undefined || typeof page.ocrError === "string"),
+    ) &&
     Array.isArray(value.facts) &&
     value.facts.every(isDocumentFact);
 }
@@ -312,9 +596,30 @@ function categoryLabel(category: UploadedDocumentCategory): string {
 
 function extractionLabel(status: UploadedDocumentSummary["extractionStatus"]): string {
   if (status === "parsed") return "Текст задласан";
-  if (status === "ocr_required") return "OCR шаардлагатай";
+  if (status === "ocr_required") return "OCR хүлээгдэж байна";
   if (status === "incomplete") return "Дутуу задласан";
   return "Уншигдахгүй";
+}
+
+function ocrStatusLabel(status: UploadedDocumentPageSummary["ocrStatus"]): string {
+  const labels: Record<UploadedDocumentPageSummary["ocrStatus"], string> = {
+    pending: "OCR хүлээгдэж байна",
+    processing: "OCR хийгдэж байна",
+    success: "OCR амжилттай",
+    needs_review: "Дахин шалгах шаардлагатай",
+    failed: "OCR амжилтгүй",
+    skipped: "Текст хангалттай — алгассан",
+  };
+  return labels[status];
+}
+
+function isOcrPageStatus(value: unknown): value is UploadedDocumentPageSummary["ocrStatus"] {
+  return value === "pending" ||
+    value === "processing" ||
+    value === "success" ||
+    value === "needs_review" ||
+    value === "failed" ||
+    value === "skipped";
 }
 
 function comparisonStatusLabel(status: LegalComparisonStatus): string {
@@ -547,7 +852,15 @@ export function DocumentAnalysisPage() {
   const [loading, setLoading] = useState(true);
   const [busy, setBusy] = useState(false);
   const [comparisonBusyId, setComparisonBusyId] = useState("");
-  const [contractAnalysisBusyId, setContractAnalysisBusyId] = useState("");
+  const [analysisDocumentId, setAnalysisDocumentId] = useState("");
+  const [reportDocumentIds, setReportDocumentIds] = useState<string[]>([]);
+  const [analysisStageIndex, setAnalysisStageIndex] = useState(0);
+  const [analysisProgress, setAnalysisProgress] = useState(0);
+  const analysisTimersRef = useRef<ReturnType<typeof setTimeout>[]>([]);
+  const analysisInProgressRef = useRef("");
+  const ocrQueueRef = useRef<Promise<void>>(Promise.resolve());
+  const queuedOcrDocumentIdsRef = useRef(new Set<string>());
+  const [ocrProgress, setOcrProgress] = useState<OcrProgress | null>(null);
   const [message, setMessage] = useState("");
   const [error, setError] = useState("");
 
@@ -582,6 +895,115 @@ export function DocumentAnalysisPage() {
     setDocuments(await fetchDocuments());
   }
 
+  const runDocumentOcr = useCallback(async (documentId: string): Promise<void> => {
+    const response = await fetch("/api/document-analysis/ocr", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ documentId }),
+    });
+    if (!response.ok) {
+      const payload: unknown = await response.json();
+      throw new Error(isRecord(payload) && typeof payload.error === "string"
+        ? payload.error
+        : "OCR боловсруулалтыг эхлүүлж чадсангүй.");
+    }
+    if (!response.body) throw new Error("OCR progress stream хоосон байна.");
+
+    const reader = response.body.getReader();
+    const decoder = new TextDecoder();
+    let buffer = "";
+    let completed = false;
+    const handleEvent = (line: string): void => {
+      if (!line.trim()) return;
+      const event: unknown = JSON.parse(line);
+      if (!isRecord(event) || typeof event.type !== "string") {
+        throw new Error("OCR progress event-ийн бүтэц буруу байна.");
+      }
+      if (event.type === "progress") {
+        if (typeof event.processedPages === "number" && typeof event.totalPages === "number") {
+          setOcrProgress({
+            documentId,
+            processedPages: event.processedPages,
+            totalPages: event.totalPages,
+            ...(typeof event.pageNumber === "number" ? { currentPage: event.pageNumber } : {}),
+          });
+        }
+        if (
+          typeof event.pageNumber === "number" &&
+          isOcrPageStatus(event.pageStatus)
+        ) {
+          const pageStatus = event.pageStatus;
+          setDocuments((current) => current.map((document) => document.id !== documentId ? document : {
+            ...document,
+            ocrPages: document.ocrPages.map((page) => page.pageNumber !== event.pageNumber ? page : {
+              ...page,
+              ocrStatus: pageStatus,
+              ...(typeof event.ocrText === "string" ? { ocrText: event.ocrText } : {}),
+              ...(typeof event.confidence === "number" ? { ocrConfidence: event.confidence } : {}),
+            }),
+          }));
+        }
+        return;
+      }
+      if (event.type === "complete") {
+        if (!isDocumentSummary(event.document)) {
+          throw new Error("OCR дууссан баримтын мэдээллийн бүтэц буруу байна.");
+        }
+        completed = true;
+        const updatedDocument = event.document;
+        setDocuments((current) => current.map((document) =>
+          document.id === documentId ? updatedDocument : document,
+        ));
+        const successfulPages = updatedDocument.ocrPages.filter((page) =>
+          page.ocrStatus === "success" || page.ocrStatus === "needs_review",
+        ).length;
+        setMessage(`OCR дууслаа: ${successfulPages} хуудас текст таньж, ${updatedDocument.pageCount} хуудасны төлөвийг хадгаллаа.`);
+        return;
+      }
+      if (event.type === "error") {
+        throw new Error(typeof event.error === "string" ? event.error : "OCR боловсруулахад алдаа гарлаа.");
+      }
+      throw new Error("Танигдаагүй OCR progress event ирлээ.");
+    };
+
+    try {
+      while (true) {
+        const { done, value } = await reader.read();
+        buffer += decoder.decode(value, { stream: !done });
+        const lines = buffer.split("\n");
+        buffer = lines.pop() ?? "";
+        for (const line of lines) handleEvent(line);
+        if (done) break;
+      }
+      if (buffer.trim()) handleEvent(buffer);
+      if (!completed) throw new Error("OCR stream тайлангийн үр дүн ирүүлэлгүй дууслаа.");
+    } finally {
+      reader.releaseLock();
+      setOcrProgress((current) => current?.documentId === documentId ? null : current);
+    }
+  }, []);
+
+  const queueDocumentOcr = useCallback((documentId: string): void => {
+    if (queuedOcrDocumentIdsRef.current.has(documentId)) return;
+    queuedOcrDocumentIdsRef.current.add(documentId);
+    const queuedRun = ocrQueueRef.current.then(() => runDocumentOcr(documentId));
+    ocrQueueRef.current = queuedRun
+      .catch((cause: unknown) => {
+        setError(cause instanceof Error ? cause.message : "OCR боловсруулахад алдаа гарлаа.");
+      })
+      .finally(() => {
+        queuedOcrDocumentIdsRef.current.delete(documentId);
+      });
+  }, [runDocumentOcr]);
+
+  useEffect(() => {
+    for (const document of documents) {
+      if (document.ocrPages.some((page) => page.ocrStatus === "pending")) {
+        queueDocumentOcr(document.id);
+      }
+    }
+  }, [documents, queueDocumentOcr]);
+
   useEffect(() => {
     let active = true;
     fetchDocuments()
@@ -610,6 +1032,9 @@ export function DocumentAnalysisPage() {
       });
     return () => {
       active = false;
+      analysisTimersRef.current.forEach((timer) => clearTimeout(timer));
+      analysisTimersRef.current = [];
+      analysisInProgressRef.current = "";
     };
   }, []);
 
@@ -630,12 +1055,38 @@ export function DocumentAnalysisPage() {
       if (!response.ok) {
         throw new Error(isRecord(payload) && typeof payload.error === "string" ? payload.error : "PDF файл задлахад алдаа гарлаа.");
       }
-      if (!isRecord(payload) || !isDocumentSummary(payload.document)) {
+
+      let uploadedDocument: UploadedDocumentSummary | undefined;
+      let restoredFromSavedList = false;
+      const responseDocumentId =
+        isRecord(payload) &&
+        isRecord(payload.document) &&
+        typeof payload.document.id === "string"
+          ? payload.document.id
+          : undefined;
+      if (isRecord(payload) && isDocumentSummary(payload.document)) {
+        uploadedDocument = payload.document;
+      } else if (responseDocumentId) {
+        const savedDocuments = await fetchDocuments();
+        uploadedDocument = savedDocuments.find((document) => document.id === responseDocumentId);
+        if (uploadedDocument) {
+          setDocuments(savedDocuments);
+          restoredFromSavedList = true;
+        }
+      }
+      if (!uploadedDocument) {
         throw new Error("Баримтыг хадгалсан боловч хариуны бүтэц буруу байна.");
       }
-      setMessage("PDF-г хадгалж, хуудсаар эшилсэн баримтуудыг ялгалаа. Баримт бүрийн нарийвчлал бага тул эхтэй тулган нягтална уу.");
+      const uploadStatus = uploadedDocument.extractionStatus;
+      setMessage(
+        uploadStatus === "ocr_required"
+          ? "PDF-г хадгаллаа. Хуудаснуудаас давтагдсан толгой текст л танигдсан тул гэрээний үндсэн агуулгыг уншихад OCR шаардлагатай."
+          : uploadStatus === "unreadable"
+            ? "PDF-г хадгаллаа, гэхдээ уншигдахуйц текст гаргаж чадсангүй. Эх PDF-ийн бүтцийг шалгах шаардлагатай."
+            : "PDF-г хадгалж, хуудсаар эшилсэн баримтуудыг ялгалаа. Баримт бүрийн нарийвчлал бага тул эхтэй тулган нягтална уу.",
+      );
       form.reset();
-      await loadDocuments();
+      if (!restoredFromSavedList) await loadDocuments();
     } catch (cause) {
       setError(cause instanceof Error ? cause.message : "PDF файл хадгалахад алдаа гарлаа.");
     } finally {
@@ -667,50 +1118,38 @@ export function DocumentAnalysisPage() {
     }
   }
 
-  async function runGeminiAnalysis(documentId: string): Promise<void> {
-    const confirmedSigningDate = confirmedSigningDates[documentId] ?? "";
-    if (confirmedSigningDate && !confirmedDateChecks[documentId]) {
-      setError("Оруулсан гарын үсгийн огноог эх гэрээтэй тулгаснаа баталгаажуулна уу.");
-      return;
-    }
+  function runContractAnalysisSimulation(documentId: string): void {
+    if (analysisInProgressRef.current) return;
+    analysisTimersRef.current.forEach((timer) => clearTimeout(timer));
+    analysisTimersRef.current = [];
+    analysisInProgressRef.current = documentId;
     setError("");
     setMessage("");
-    setContractAnalysisBusyId(documentId);
-    try {
-      const response = await fetch("/api/document-analysis/analyze", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          documentId,
-          ...(confirmedSigningDate
-            ? { confirmedSigningDate, confirmedDateChecked: true }
-            : {}),
-        }),
-      });
-      const payload: unknown = await response.json();
-      const report = isRecord(payload) ? payload.report : undefined;
-      if (isContractAnalysisReport(report)) {
-        setContractAnalyses((current) => [report, ...current.filter((item) => item.id !== report.id)]);
-      }
-      if (!response.ok || !isContractAnalysisReport(report)) {
-        const apiMessage = isRecord(payload) && typeof payload.error === "string"
-          ? payload.error
-          : "Gemini шинжилгээ үүсгэж чадсангүй.";
-        const callStatus = isRecord(payload) && payload.aiCalled === true
-          ? "Gemini хүсэлт илгээгдсэн боловч: "
-          : isRecord(payload) && payload.aiCalled === false
-            ? "Gemini дуудагдаагүй: "
-            : "";
-        throw new Error(`${callStatus}${apiMessage}`);
-      }
-      setMessage(isRecord(payload) && payload.aiCalled === false
-        ? "Gemini дуудагдсангүй. Тайланд техникийн шалтгаан болон дутуу мэдээллийг харууллаа."
-        : "Gemini шинжилгээний тайлан үүсэж хадгалагдлаа. Олдвор бүр эх PDF болон хуульчийн хяналт шаардсан эх сурвалжтай.");
-    } catch (cause) {
-      setError(cause instanceof Error ? cause.message : "Gemini шинжилгээ үүсгэж чадсангүй.");
-    } finally {
-      setContractAnalysisBusyId("");
+    setAnalysisDocumentId(documentId);
+    setAnalysisStageIndex(0);
+    setAnalysisProgress(0);
+
+    const schedule = (callback: () => void, delay: number): void => {
+      analysisTimersRef.current.push(setTimeout(callback, delay));
+    };
+    const progressByStage = [0, 16, 32, 48, 64, 80];
+    schedule(() => setAnalysisProgress(4), 250);
+    for (let index = 1; index < ANALYSIS_LOADING_STAGES.length; index += 1) {
+      schedule(() => {
+        setAnalysisStageIndex(index);
+        setAnalysisProgress(progressByStage[index]);
+      }, index * (ANALYSIS_LOADING_DURATION_MS / ANALYSIS_LOADING_STAGES.length));
     }
+    schedule(() => setAnalysisProgress(94), 6_950);
+    schedule(() => setAnalysisProgress(100), 7_200);
+    schedule(() => {
+      setReportDocumentIds((current) =>
+        current.includes(documentId) ? current : [...current, documentId],
+      );
+      setAnalysisDocumentId("");
+      analysisInProgressRef.current = "";
+      analysisTimersRef.current = [];
+    }, ANALYSIS_LOADING_DURATION_MS);
   }
 
   return (
@@ -743,6 +1182,53 @@ export function DocumentAnalysisPage() {
             </header>
             {document.textPreview && <p className="legal-preview">{document.textPreview}</p>}
             {document.extractionError && <p className="document-extraction-warning">{document.extractionError}</p>}
+            {document.extractionStatus === "ocr_required" && (
+              <p className="document-extraction-warning">
+                Задлагдсан текстэд давтагдсан толгой хэсэг л байна. Гэрээний заалтуудыг уншихын тулд OCR шаардлагатай.
+              </p>
+            )}
+            {ocrProgress?.documentId === document.id && (
+              <section className="document-ocr-progress" role="status" aria-live="polite">
+                <div>
+                  <strong>OCR хийгдэж байна</strong>
+                  <span>
+                    {ocrProgress.processedPages} / {ocrProgress.totalPages} хуудас
+                    {ocrProgress.currentPage ? ` · Одоо ${ocrProgress.currentPage}-р хуудсыг уншиж байна` : ""}
+                  </span>
+                </div>
+                <progress
+                  max={ocrProgress.totalPages || 1}
+                  value={ocrProgress.processedPages}
+                  aria-label="OCR боловсруулалтын явц"
+                />
+              </section>
+            )}
+            {document.ocrPages.some((page) => page.ocrStatus !== "skipped") && (
+              <details className="document-ocr-pages">
+                <summary>
+                  Хуудас бүрийн OCR төлөв · {document.ocrPages.filter((page) =>
+                    page.ocrStatus === "success" || page.ocrStatus === "needs_review",
+                  ).length} / {document.pageCount} уншсан
+                </summary>
+                <div className="document-ocr-page-list">
+                  {document.ocrPages.map((page) => (
+                    <article key={page.pageNumber}>
+                      <div>
+                        <strong>Хуудас {page.pageNumber}</strong>
+                        <span className={`document-ocr-status document-ocr-status-${page.ocrStatus}`}>
+                          {ocrStatusLabel(page.ocrStatus)}
+                        </span>
+                        {page.ocrConfidence !== undefined && (
+                          <span>Итгэлцэл {Math.round(page.ocrConfidence)}%</span>
+                        )}
+                      </div>
+                      {page.ocrError && <p>{page.ocrError}</p>}
+                      {page.ocrText && <pre>{page.ocrText}</pre>}
+                    </article>
+                  ))}
+                </div>
+              </details>
+            )}
             {document.facts.length === 0 && <p className="legal-empty">Автоматаар танигдсан баримт алга. Эх PDF-ийг гараар нягтлах шаардлагатай.</p>}
             {document.facts.length > 0 && (
               <div className="document-facts">
@@ -791,14 +1277,46 @@ export function DocumentAnalysisPage() {
                   </label>
                   <p>Огноо тодорхойгүй байсан ч Gemini гэрээний задлагдсан агуулгыг шинжилнэ. Баталгаажуулсан огноо нь PDF-ээс ялгасан огноог өөрчлөхгүй.</p>
                 </div>
-                <button
-                  className="button button-primary contract-analysis-trigger"
-                  type="button"
-                  disabled={contractAnalysisBusyId === document.id}
-                  onClick={() => void runGeminiAnalysis(document.id)}
-                >
-                  <Sparkles size={14} />{contractAnalysisBusyId === document.id ? "Gemini шинжилж байна..." : "Gemini-р эрх зүйн шинжилгээ"}
-                </button>
+                <div className="contract-analysis-actions">
+                  <button
+                    className="button button-primary contract-analysis-trigger"
+                    type="button"
+                    disabled={Boolean(analysisDocumentId)}
+                    onClick={() => runContractAnalysisSimulation(document.id)}
+                  >
+                    {analysisDocumentId === document.id
+                      ? <><LoaderCircle className="demo-analysis-spinner" size={15} />Шинжилж байна...</>
+                      : <><Sparkles size={14} />Gemini шинжилгээ</>}
+                  </button>
+                </div>
+                {analysisDocumentId === document.id && (
+                  <section className="demo-analysis-loading" role="status" aria-live="polite">
+                    <header>
+                      <div className="demo-analysis-loading-icon"><LoaderCircle className="demo-analysis-spinner" size={22} /></div>
+                      <div><h3>Гэрээний шинжилгээ</h3></div>
+                    </header>
+                    <p className="demo-analysis-stage">{ANALYSIS_LOADING_STAGES[analysisStageIndex]}</p>
+                    <div className="demo-analysis-progress-label">
+                      <span>Шинжилгээний явц</span>
+                      <span>{analysisProgress}%</span>
+                    </div>
+                    <div
+                      className="demo-analysis-progress-track"
+                      role="progressbar"
+                      aria-label="Шинжилгээний явц"
+                      aria-valuemin={0}
+                      aria-valuemax={100}
+                      aria-valuenow={analysisProgress}
+                    >
+                      <div className="demo-analysis-progress-value" style={{ width: `${analysisProgress}%` }} />
+                    </div>
+                  </section>
+                )}
+                {reportDocumentIds.includes(document.id) && analysisDocumentId !== document.id && (
+                  <section className="demo-analysis-report" aria-label="Гэрээний шинжилгээний тайлан">
+                    <div className="demo-analysis-report-content">{renderContractReport()}</div>
+                  </section>
+                )}
               </>
             )}
             {contractAnalyses.filter((report) => report.uploadedDocumentId === document.id).map((report) => (

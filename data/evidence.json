@@ -3154,5 +3154,1608 @@
     "matchReasons": [
       "Хуудасны текстэд “шилэн данс” илэрсэн."
     ]
+  },
+  {
+    "id": "78a58674-04d4-4ce6-8bdf-d880e153c619",
+    "scanId": "52951201-117d-4cc7-9e39-cd371c17b46a",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T07:03:47.185Z",
+    "snippet": "Батлагдсан төсөв, хэрэгжиж буй төслийн мэдээллийг Төсвийн Ерөнхийлөн Захирагч / Аймгаар харах боломжтой.",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн.",
+      "Хуудасны текстэд “батлагдсан төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "c8a49a42-d4bc-4b40-9fd2-2c2c5a26e64b",
+    "scanId": "52951201-117d-4cc7-9e39-cd371c17b46a",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/news",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T07:03:47.185Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "eb0aeb4b-28b5-4131-901b-be28f549c712",
+    "scanId": "52951201-117d-4cc7-9e39-cd371c17b46a",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/law",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T07:03:47.185Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "f3e5b7fe-c6c6-4c10-935a-13b146f7b7de",
+    "scanId": "52951201-117d-4cc7-9e39-cd371c17b46a",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/amg",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T07:03:47.185Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "c9295654-46de-4f18-821c-8d18289a5ec5",
+    "scanId": "52951201-117d-4cc7-9e39-cd371c17b46a",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/tez",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T07:03:47.185Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "4f6990f5-e644-4b22-9aa3-f08a2de549ad",
+    "scanId": "52951201-117d-4cc7-9e39-cd371c17b46a",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/sum",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T07:03:47.185Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "e6ee8d9b-6627-4778-91cb-26479d9ed70e",
+    "scanId": "52951201-117d-4cc7-9e39-cd371c17b46a",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/executor",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T07:03:47.185Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "43826094-94e7-4819-a6a7-2ceb2aa963a4",
+    "scanId": "52951201-117d-4cc7-9e39-cd371c17b46a",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/category",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T07:03:47.185Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "bbf767b5-e279-4429-a573-e21813d57ad6",
+    "scanId": "52951201-117d-4cc7-9e39-cd371c17b46a",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/agency",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T07:03:47.185Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "641c2c41-5546-45d8-b07f-8aadb4196ecc",
+    "scanId": "52951201-117d-4cc7-9e39-cd371c17b46a",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "tenders",
+    "url": "https://publicinvestment.gov.mn/",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "capturedAt": "2026-11-28T07:03:47.185Z",
+    "snippet": "Төслийн гэрээ, тендер, санхүүжилтийн явцын мэдээллийг ил тод харах боломжтой.",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “тендер” илэрсэн."
+    ]
+  },
+  {
+    "id": "bde468b5-1115-4cf3-8ef4-64a1c85dd299",
+    "scanId": "15610290-eec7-4049-8b73-31ee0c58525c",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T07:05:50.176Z",
+    "snippet": "Батлагдсан төсөв, хэрэгжиж буй төслийн мэдээллийг Төсвийн Ерөнхийлөн Захирагч / Аймгаар харах боломжтой.",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн.",
+      "Хуудасны текстэд “батлагдсан төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "5ffe3512-4fdc-49ca-8a9d-8906cd36a6c5",
+    "scanId": "15610290-eec7-4049-8b73-31ee0c58525c",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/news",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T07:05:50.176Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "ee030250-54d6-4638-a2bd-21049433316d",
+    "scanId": "15610290-eec7-4049-8b73-31ee0c58525c",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/law",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T07:05:50.176Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "1c8bae29-8dcb-4905-8fd8-6df173ded31e",
+    "scanId": "15610290-eec7-4049-8b73-31ee0c58525c",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/amg",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T07:05:50.176Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "b691c1f5-61d1-453d-a4e8-4a3fcd3a7ec9",
+    "scanId": "15610290-eec7-4049-8b73-31ee0c58525c",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/tez",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T07:05:50.176Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "4f1710d3-ae42-4f92-95dc-70df21c2a004",
+    "scanId": "15610290-eec7-4049-8b73-31ee0c58525c",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/sum",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T07:05:50.176Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "3960fbdc-77fe-4bfb-a01f-ffbc1c50a8b7",
+    "scanId": "15610290-eec7-4049-8b73-31ee0c58525c",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/executor",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T07:05:50.176Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "c1ea2a53-95e4-497b-990b-de39740687f7",
+    "scanId": "15610290-eec7-4049-8b73-31ee0c58525c",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/category",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T07:05:50.176Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "f2cfb730-f907-419e-8b99-e8ae59cd1f29",
+    "scanId": "15610290-eec7-4049-8b73-31ee0c58525c",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/agency",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T07:05:50.176Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "2ba5b64f-3504-4273-a773-f65208f4b872",
+    "scanId": "15610290-eec7-4049-8b73-31ee0c58525c",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "tenders",
+    "url": "https://publicinvestment.gov.mn/",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "capturedAt": "2026-11-28T07:05:50.176Z",
+    "snippet": "Төслийн гэрээ, тендер, санхүүжилтийн явцын мэдээллийг ил тод харах боломжтой.",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “тендер” илэрсэн."
+    ]
+  },
+  {
+    "id": "d498a16a-9e55-468b-af4c-d349e9d02244",
+    "scanId": "b011a9f2-c0df-4083-9f3b-a27a21e586a2",
+    "organizationId": "ulaanbaatar-city",
+    "requirementId": "tenders",
+    "url": "https://ulaanbaatar.mn/home",
+    "pageTitle": "Улаанбаатар хот",
+    "capturedAt": "2026-11-28T08:11:52.518Z",
+    "snippet": "…Хамгийн их авсан үйлчилгээҮйлчилгээнүүдУлаанбаатар хотын СтатистикНийслэлийн шуурхайТогтоол захирамжТендерДэлгэрэнгүй Цахим системүүдНийслэлийн нутгийн захиргааны байгууллагуудаас үзүүлж байгаа төрийн үйлчилгээнд мэдээллийн технологийн ухаалаг шийдлүүдийг…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Дэд гарчигт “тендер” илэрсэн."
+    ]
+  },
+  {
+    "id": "07b1862a-8a5c-49cd-9a63-9bd7fa2c5102",
+    "scanId": "b011a9f2-c0df-4083-9f3b-a27a21e586a2",
+    "organizationId": "ulaanbaatar-city",
+    "requirementId": "glass-account",
+    "url": "https://ulaanbaatar.mn/home",
+    "pageTitle": "Улаанбаатар хот",
+    "capturedAt": "2026-11-28T08:11:52.518Z",
+    "snippet": "…, мэдээлэл ···24 Мега төсөл ···Захирамж шийдвэр ···Харьяа байгууллагууд···Aвлигын эсрэг шинэтгэл ···Шилэн данс ···Нийслэлийн бонд···Санал асуулга···-°Шинэ мэдээLiveФото сурвалжилгаПостерПодкастЦаг үеийн мэдээХарьяа газрын мэдээХэвлэлийн тоймФото сурвалжилгаХам…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “шилэн данс” илэрсэн."
+    ]
+  },
+  {
+    "id": "282bb0b7-7711-45b2-991d-46d7bd93b0f8",
+    "scanId": "b011a9f2-c0df-4083-9f3b-a27a21e586a2",
+    "organizationId": "ulaanbaatar-city",
+    "requirementId": "glass-account",
+    "url": "https://ulaanbaatar.mn/search",
+    "pageTitle": "Улаанбаатар хот",
+    "capturedAt": "2026-11-28T08:11:52.518Z",
+    "snippet": "…, мэдээлэл ···24 Мега төсөл ···Захирамж шийдвэр ···Харьяа байгууллагууд···Aвлигын эсрэг шинэтгэл ···Шилэн данс ···Нийслэлийн бонд···Санал асуулга···-°Түлхүүр үгМэдээний төрөлХайх Цэвэрлэх010 / pageХаягМонгол Улс, Улаанбаатар хот, Хан-Уул дүүрэг, Наадамчдын зам…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “шилэн данс” илэрсэн."
+    ]
+  },
+  {
+    "id": "4f4a95f2-77c6-49ea-a2cf-bcb379c6d7e3",
+    "scanId": "b011a9f2-c0df-4083-9f3b-a27a21e586a2",
+    "organizationId": "ulaanbaatar-city",
+    "requirementId": "glass-account",
+    "url": "https://ulaanbaatar.mn/government",
+    "pageTitle": "Улаанбаатар хот",
+    "capturedAt": "2026-11-28T08:11:52.518Z",
+    "snippet": "…, мэдээлэл ···24 Мега төсөл ···Захирамж шийдвэр ···Харьяа байгууллагууд···Aвлигын эсрэг шинэтгэл ···Шилэн данс ···Нийслэлийн бонд···Санал асуулга···-°No Data0ХаягМонгол Улс, Улаанбаатар хот, Хан-Уул дүүрэг, Наадамчдын зам 1200, Арцатын ам, 23-р хороо, 17100Бид…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “шилэн данс” илэрсэн."
+    ]
+  },
+  {
+    "id": "5b908f64-189f-4f5e-b1ec-66234ee340db",
+    "scanId": "b011a9f2-c0df-4083-9f3b-a27a21e586a2",
+    "organizationId": "ulaanbaatar-city",
+    "requirementId": "glass-account",
+    "url": "https://ulaanbaatar.mn/http://tsag-agaar.mn",
+    "pageTitle": "Улаанбаатар хот",
+    "capturedAt": "2026-11-28T08:11:52.518Z",
+    "snippet": "…, мэдээлэл ···24 Мега төсөл ···Захирамж шийдвэр ···Харьяа байгууллагууд···Aвлигын эсрэг шинэтгэл ···Шилэн данс ···Нийслэлийн бонд···Санал асуулга···-°404Уучлаарай, хуудас олдсонгүйНүүр хуудасруу буцахХаягМонгол Улс, Улаанбаатар хот, Хан-Уул дүүрэг, Наадамчдын…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “шилэн данс” илэрсэн."
+    ]
+  },
+  {
+    "id": "51ec8d89-a37f-4dc3-90b5-31ead54f7cfc",
+    "scanId": "b011a9f2-c0df-4083-9f3b-a27a21e586a2",
+    "organizationId": "ulaanbaatar-city",
+    "requirementId": "glass-account",
+    "url": "https://ulaanbaatar.mn/http://agaar.mn/index",
+    "pageTitle": "Улаанбаатар хот",
+    "capturedAt": "2026-11-28T08:11:52.518Z",
+    "snippet": "…, мэдээлэл ···24 Мега төсөл ···Захирамж шийдвэр ···Харьяа байгууллагууд···Aвлигын эсрэг шинэтгэл ···Шилэн данс ···Нийслэлийн бонд···Санал асуулга···-°404Уучлаарай, хуудас олдсонгүйНүүр хуудасруу буцахХаягМонгол Улс, Улаанбаатар хот, Хан-Уул дүүрэг, Наадамчдын…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “шилэн данс” илэрсэн."
+    ]
+  },
+  {
+    "id": "a8abb6ca-444e-4e4a-b451-4c3580f5e610",
+    "scanId": "b011a9f2-c0df-4083-9f3b-a27a21e586a2",
+    "organizationId": "ulaanbaatar-city",
+    "requirementId": "glass-account",
+    "url": "https://ulaanbaatar.mn/https://www.facebook.com/niisleliinmedeee",
+    "pageTitle": "Улаанбаатар хот",
+    "capturedAt": "2026-11-28T08:11:52.518Z",
+    "snippet": "…, мэдээлэл ···24 Мега төсөл ···Захирамж шийдвэр ···Харьяа байгууллагууд···Aвлигын эсрэг шинэтгэл ···Шилэн данс ···Нийслэлийн бонд···Санал асуулга···-°404Уучлаарай, хуудас олдсонгүйНүүр хуудасруу буцахХаягМонгол Улс, Улаанбаатар хот, Хан-Уул дүүрэг, Наадамчдын…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “шилэн данс” илэрсэн."
+    ]
+  },
+  {
+    "id": "8b5a90ee-dbd1-4797-91c4-85d1dec7dbab",
+    "scanId": "b011a9f2-c0df-4083-9f3b-a27a21e586a2",
+    "organizationId": "ulaanbaatar-city",
+    "requirementId": "glass-account",
+    "url": "https://ulaanbaatar.mn/https://twitter.com/MayorofUB",
+    "pageTitle": "Улаанбаатар хот",
+    "capturedAt": "2026-11-28T08:11:52.518Z",
+    "snippet": "…, мэдээлэл ···24 Мега төсөл ···Захирамж шийдвэр ···Харьяа байгууллагууд···Aвлигын эсрэг шинэтгэл ···Шилэн данс ···Нийслэлийн бонд···Санал асуулга···-°404Уучлаарай, хуудас олдсонгүйНүүр хуудасруу буцахХаягМонгол Улс, Улаанбаатар хот, Хан-Уул дүүрэг, Наадамчдын…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “шилэн данс” илэрсэн."
+    ]
+  },
+  {
+    "id": "bec9e494-e90a-40a2-9406-454ce720842e",
+    "scanId": "b011a9f2-c0df-4083-9f3b-a27a21e586a2",
+    "organizationId": "ulaanbaatar-city",
+    "requirementId": "glass-account",
+    "url": "https://ulaanbaatar.mn/https://www.youtube.com/user/MongoliaUlaanbaatar/videos",
+    "pageTitle": "Улаанбаатар хот",
+    "capturedAt": "2026-11-28T08:11:52.518Z",
+    "snippet": "…, мэдээлэл ···24 Мега төсөл ···Захирамж шийдвэр ···Харьяа байгууллагууд···Aвлигын эсрэг шинэтгэл ···Шилэн данс ···Нийслэлийн бонд···Санал асуулга···-°404Уучлаарай, хуудас олдсонгүйНүүр хуудасруу буцахХаягМонгол Улс, Улаанбаатар хот, Хан-Уул дүүрэг, Наадамчдын…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “шилэн данс” илэрсэн."
+    ]
+  },
+  {
+    "id": "32c6f465-a390-4ec7-a67c-6cf33692d66b",
+    "scanId": "b011a9f2-c0df-4083-9f3b-a27a21e586a2",
+    "organizationId": "ulaanbaatar-city",
+    "requirementId": "glass-account",
+    "url": "https://ulaanbaatar.mn/https://252bi.digitalcity.mn/public/628?pkey=e4a2875b-fc0e-501d-a5a5-e655e75ff191",
+    "pageTitle": "Улаанбаатар хот",
+    "capturedAt": "2026-11-28T08:11:52.518Z",
+    "snippet": "…, мэдээлэл ···24 Мега төсөл ···Захирамж шийдвэр ···Харьяа байгууллагууд···Aвлигын эсрэг шинэтгэл ···Шилэн данс ···Нийслэлийн бонд···Санал асуулга···-°404Уучлаарай, хуудас олдсонгүйНүүр хуудасруу буцахХаягМонгол Улс, Улаанбаатар хот, Хан-Уул дүүрэг, Наадамчдын…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “шилэн данс” илэрсэн."
+    ]
+  },
+  {
+    "id": "edde14d2-93e1-4c73-9a83-17c640287755",
+    "scanId": "b011a9f2-c0df-4083-9f3b-a27a21e586a2",
+    "organizationId": "ulaanbaatar-city",
+    "requirementId": "glass-account",
+    "url": "https://ulaanbaatar.mn/news-type/TIME_HISTORY",
+    "pageTitle": "Улаанбаатар хот",
+    "capturedAt": "2026-11-28T08:11:52.518Z",
+    "snippet": "…, мэдээлэл ···24 Мега төсөл ···Захирамж шийдвэр ···Харьяа байгууллагууд···Aвлигын эсрэг шинэтгэл ···Шилэн данс ···Нийслэлийн бонд···Санал асуулга···-°TIME_HISTORYХаягМонгол Улс, Улаанбаатар хот, Хан-Уул дүүрэг, Наадамчдын зам 1200, Арцатын ам, 23-р хороо, 1710…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “шилэн данс” илэрсэн."
+    ]
+  },
+  {
+    "id": "7e26cf13-f77d-4217-9c7d-354b5a5be3c9",
+    "scanId": "b011a9f2-c0df-4083-9f3b-a27a21e586a2",
+    "organizationId": "ulaanbaatar-city",
+    "requirementId": "glass-account",
+    "url": "https://ulaanbaatar.mn/news-type/PLACE",
+    "pageTitle": "Улаанбаатар хот",
+    "capturedAt": "2026-11-28T08:11:52.518Z",
+    "snippet": "…, мэдээлэл ···24 Мега төсөл ···Захирамж шийдвэр ···Харьяа байгууллагууд···Aвлигын эсрэг шинэтгэл ···Шилэн данс ···Нийслэлийн бонд···Санал асуулга···-°TIME_HISTORYХаягМонгол Улс, Улаанбаатар хот, Хан-Уул дүүрэг, Наадамчдын зам 1200, Арцатын ам, 23-р хороо, 1710…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “шилэн данс” илэрсэн."
+    ]
+  },
+  {
+    "id": "528ae3f5-7ecb-42fd-9d4b-2fd2da8b420a",
+    "scanId": "b011a9f2-c0df-4083-9f3b-a27a21e586a2",
+    "organizationId": "ulaanbaatar-city",
+    "requirementId": "glass-account",
+    "url": "https://ulaanbaatar.mn/news-type/ISSUE_REVIEW",
+    "pageTitle": "Улаанбаатар хот",
+    "capturedAt": "2026-11-28T08:11:52.518Z",
+    "snippet": "…, мэдээлэл ···24 Мега төсөл ···Захирамж шийдвэр ···Харьяа байгууллагууд···Aвлигын эсрэг шинэтгэл ···Шилэн данс ···Нийслэлийн бонд···Санал асуулга···-°TIME_HISTORYХаягМонгол Улс, Улаанбаатар хот, Хан-Уул дүүрэг, Наадамчдын зам 1200, Арцатын ам, 23-р хороо, 1710…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “шилэн данс” илэрсэн."
+    ]
+  },
+  {
+    "id": "9a7152bf-645e-4767-bab5-e63e8d285863",
+    "scanId": "46045a93-eee7-418d-8178-bfc7a9ebbeaf",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T08:12:13.949Z",
+    "snippet": "Батлагдсан төсөв, хэрэгжиж буй төслийн мэдээллийг Төсвийн Ерөнхийлөн Захирагч / Аймгаар харах боломжтой.",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн.",
+      "Хуудасны текстэд “батлагдсан төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "cc4c6b13-e15d-4af2-ad98-fff99eba9440",
+    "scanId": "46045a93-eee7-418d-8178-bfc7a9ebbeaf",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/news",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T08:12:13.949Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "cb57f5df-278d-4ce9-8749-fad0c098edc8",
+    "scanId": "46045a93-eee7-418d-8178-bfc7a9ebbeaf",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/law",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T08:12:13.949Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "541fe321-db4a-4b71-88a5-9edf7a9c2984",
+    "scanId": "46045a93-eee7-418d-8178-bfc7a9ebbeaf",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/amg",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T08:12:13.949Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "3e7ae1e0-5910-42c0-850d-e373ef1961cd",
+    "scanId": "46045a93-eee7-418d-8178-bfc7a9ebbeaf",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/tez",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T08:12:13.949Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "08b591ab-240f-4c56-a0bb-33f27767d976",
+    "scanId": "46045a93-eee7-418d-8178-bfc7a9ebbeaf",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/sum",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T08:12:13.949Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "9340b8e3-ee1f-4615-b45f-3129cc1f6f32",
+    "scanId": "46045a93-eee7-418d-8178-bfc7a9ebbeaf",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/executor",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T08:12:13.949Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "352338df-d79f-44a1-89c9-db27c1d8bc72",
+    "scanId": "46045a93-eee7-418d-8178-bfc7a9ebbeaf",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/category",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T08:12:13.949Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "0e4ab6eb-f3a8-4017-9c0a-afeedd0e9663",
+    "scanId": "46045a93-eee7-418d-8178-bfc7a9ebbeaf",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/agency",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T08:12:13.949Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "1981ad58-1d5e-4c0e-9791-1804f78c00fb",
+    "scanId": "46045a93-eee7-418d-8178-bfc7a9ebbeaf",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "tenders",
+    "url": "https://publicinvestment.gov.mn/",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "capturedAt": "2026-11-28T08:12:13.949Z",
+    "snippet": "Төслийн гэрээ, тендер, санхүүжилтийн явцын мэдээллийг ил тод харах боломжтой.",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “тендер” илэрсэн."
+    ]
+  },
+  {
+    "id": "0c9a4634-b9b8-44f1-98e9-3d4e2fbbd70f",
+    "scanId": "e0623ee3-866b-4120-a7f4-47e6016ca08c",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T08:12:30.493Z",
+    "snippet": "Батлагдсан төсөв, хэрэгжиж буй төслийн мэдээллийг Төсвийн Ерөнхийлөн Захирагч / Аймгаар харах боломжтой.",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн.",
+      "Хуудасны текстэд “батлагдсан төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "6d574ca8-4298-45d1-a0cb-0b11364dedfa",
+    "scanId": "e0623ee3-866b-4120-a7f4-47e6016ca08c",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/news",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T08:12:30.493Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "62c9f4cf-7799-4891-ae5c-ec472e8e98f0",
+    "scanId": "e0623ee3-866b-4120-a7f4-47e6016ca08c",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/law",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T08:12:30.493Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "f6b2fd00-f411-48ed-9991-dac3391e602f",
+    "scanId": "e0623ee3-866b-4120-a7f4-47e6016ca08c",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/amg",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T08:12:30.493Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "a3b27bbe-33ae-4e79-b330-22e276fd9216",
+    "scanId": "e0623ee3-866b-4120-a7f4-47e6016ca08c",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/tez",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T08:12:30.493Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "c22e4d23-5279-49a7-a657-da4ecc4e2467",
+    "scanId": "e0623ee3-866b-4120-a7f4-47e6016ca08c",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/sum",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T08:12:30.493Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "292e77d6-a592-49a6-9013-e77df34ea792",
+    "scanId": "e0623ee3-866b-4120-a7f4-47e6016ca08c",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/executor",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T08:12:30.493Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "74569300-7b94-4bbd-91f6-26fc2f531829",
+    "scanId": "e0623ee3-866b-4120-a7f4-47e6016ca08c",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/category",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T08:12:30.493Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "713bf689-373f-4b62-b938-45423b1d4260",
+    "scanId": "e0623ee3-866b-4120-a7f4-47e6016ca08c",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/agency",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T08:12:30.493Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "f83d0c18-86aa-4fd7-9a75-152f8486f598",
+    "scanId": "e0623ee3-866b-4120-a7f4-47e6016ca08c",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "tenders",
+    "url": "https://publicinvestment.gov.mn/",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "capturedAt": "2026-11-28T08:12:30.493Z",
+    "snippet": "Төслийн гэрээ, тендер, санхүүжилтийн явцын мэдээллийг ил тод харах боломжтой.",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “тендер” илэрсэн."
+    ]
+  },
+  {
+    "id": "d7337f70-84f3-449e-ad0c-4316edce39df",
+    "scanId": "9dbeb9e5-265d-486a-bee8-0efd89ea6419",
+    "organizationId": "ulaanbaatar-city",
+    "requirementId": "tenders",
+    "url": "https://ulaanbaatar.mn/home",
+    "pageTitle": "Улаанбаатар хот",
+    "capturedAt": "2026-11-28T08:55:20.014Z",
+    "snippet": "…Хамгийн их авсан үйлчилгээҮйлчилгээнүүдУлаанбаатар хотын СтатистикНийслэлийн шуурхайТогтоол захирамжТендерДэлгэрэнгүй Цахим системүүдНийслэлийн нутгийн захиргааны байгууллагуудаас үзүүлж байгаа төрийн үйлчилгээнд мэдээллийн технологийн ухаалаг шийдлүүдийг…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Дэд гарчигт “тендер” илэрсэн."
+    ]
+  },
+  {
+    "id": "d123839b-d4a0-4cf8-9fe1-4d95a322378d",
+    "scanId": "9dbeb9e5-265d-486a-bee8-0efd89ea6419",
+    "organizationId": "ulaanbaatar-city",
+    "requirementId": "glass-account",
+    "url": "https://ulaanbaatar.mn/home",
+    "pageTitle": "Улаанбаатар хот",
+    "capturedAt": "2026-11-28T08:55:20.014Z",
+    "snippet": "…, мэдээлэл ···24 Мега төсөл ···Захирамж шийдвэр ···Харьяа байгууллагууд···Aвлигын эсрэг шинэтгэл ···Шилэн данс ···Нийслэлийн бонд···Санал асуулга···-°Шинэ мэдээLiveФото сурвалжилгаПостерПодкастЦаг үеийн мэдээХарьяа газрын мэдээХэвлэлийн тоймФото сурвалжилгаХам…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “шилэн данс” илэрсэн."
+    ]
+  },
+  {
+    "id": "4ef901b5-5079-4755-ac27-2eab42fe11f8",
+    "scanId": "9dbeb9e5-265d-486a-bee8-0efd89ea6419",
+    "organizationId": "ulaanbaatar-city",
+    "requirementId": "glass-account",
+    "url": "https://ulaanbaatar.mn/search",
+    "pageTitle": "Улаанбаатар хот",
+    "capturedAt": "2026-11-28T08:55:20.014Z",
+    "snippet": "…, мэдээлэл ···24 Мега төсөл ···Захирамж шийдвэр ···Харьяа байгууллагууд···Aвлигын эсрэг шинэтгэл ···Шилэн данс ···Нийслэлийн бонд···Санал асуулга···-°Түлхүүр үгМэдээний төрөлХайх Цэвэрлэх010 / pageХаягМонгол Улс, Улаанбаатар хот, Хан-Уул дүүрэг, Наадамчдын зам…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “шилэн данс” илэрсэн."
+    ]
+  },
+  {
+    "id": "1f89b6ec-7a5e-4a48-8f81-ae1702e91030",
+    "scanId": "9dbeb9e5-265d-486a-bee8-0efd89ea6419",
+    "organizationId": "ulaanbaatar-city",
+    "requirementId": "glass-account",
+    "url": "https://ulaanbaatar.mn/government",
+    "pageTitle": "Улаанбаатар хот",
+    "capturedAt": "2026-11-28T08:55:20.014Z",
+    "snippet": "…, мэдээлэл ···24 Мега төсөл ···Захирамж шийдвэр ···Харьяа байгууллагууд···Aвлигын эсрэг шинэтгэл ···Шилэн данс ···Нийслэлийн бонд···Санал асуулга···-°No Data0ХаягМонгол Улс, Улаанбаатар хот, Хан-Уул дүүрэг, Наадамчдын зам 1200, Арцатын ам, 23-р хороо, 17100Бид…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “шилэн данс” илэрсэн."
+    ]
+  },
+  {
+    "id": "155ea63a-bd8a-4a92-89c0-f32b673ef843",
+    "scanId": "9dbeb9e5-265d-486a-bee8-0efd89ea6419",
+    "organizationId": "ulaanbaatar-city",
+    "requirementId": "glass-account",
+    "url": "https://ulaanbaatar.mn/http://tsag-agaar.mn",
+    "pageTitle": "Улаанбаатар хот",
+    "capturedAt": "2026-11-28T08:55:20.014Z",
+    "snippet": "…, мэдээлэл ···24 Мега төсөл ···Захирамж шийдвэр ···Харьяа байгууллагууд···Aвлигын эсрэг шинэтгэл ···Шилэн данс ···Нийслэлийн бонд···Санал асуулга···-°404Уучлаарай, хуудас олдсонгүйНүүр хуудасруу буцахХаягМонгол Улс, Улаанбаатар хот, Хан-Уул дүүрэг, Наадамчдын…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “шилэн данс” илэрсэн."
+    ]
+  },
+  {
+    "id": "f882ee9c-3a74-4e04-8574-9f25db2cce43",
+    "scanId": "9dbeb9e5-265d-486a-bee8-0efd89ea6419",
+    "organizationId": "ulaanbaatar-city",
+    "requirementId": "glass-account",
+    "url": "https://ulaanbaatar.mn/http://agaar.mn/index",
+    "pageTitle": "Улаанбаатар хот",
+    "capturedAt": "2026-11-28T08:55:20.014Z",
+    "snippet": "…, мэдээлэл ···24 Мега төсөл ···Захирамж шийдвэр ···Харьяа байгууллагууд···Aвлигын эсрэг шинэтгэл ···Шилэн данс ···Нийслэлийн бонд···Санал асуулга···-°404Уучлаарай, хуудас олдсонгүйНүүр хуудасруу буцахХаягМонгол Улс, Улаанбаатар хот, Хан-Уул дүүрэг, Наадамчдын…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “шилэн данс” илэрсэн."
+    ]
+  },
+  {
+    "id": "f53c6fe8-6e46-433d-aaab-3110f1b89742",
+    "scanId": "9dbeb9e5-265d-486a-bee8-0efd89ea6419",
+    "organizationId": "ulaanbaatar-city",
+    "requirementId": "glass-account",
+    "url": "https://ulaanbaatar.mn/https://www.facebook.com/niisleliinmedeee",
+    "pageTitle": "Улаанбаатар хот",
+    "capturedAt": "2026-11-28T08:55:20.014Z",
+    "snippet": "…, мэдээлэл ···24 Мега төсөл ···Захирамж шийдвэр ···Харьяа байгууллагууд···Aвлигын эсрэг шинэтгэл ···Шилэн данс ···Нийслэлийн бонд···Санал асуулга···-°404Уучлаарай, хуудас олдсонгүйНүүр хуудасруу буцахХаягМонгол Улс, Улаанбаатар хот, Хан-Уул дүүрэг, Наадамчдын…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “шилэн данс” илэрсэн."
+    ]
+  },
+  {
+    "id": "88ae4e22-1ef8-4318-a466-244c7a870956",
+    "scanId": "9dbeb9e5-265d-486a-bee8-0efd89ea6419",
+    "organizationId": "ulaanbaatar-city",
+    "requirementId": "glass-account",
+    "url": "https://ulaanbaatar.mn/https://twitter.com/MayorofUB",
+    "pageTitle": "Улаанбаатар хот",
+    "capturedAt": "2026-11-28T08:55:20.014Z",
+    "snippet": "…, мэдээлэл ···24 Мега төсөл ···Захирамж шийдвэр ···Харьяа байгууллагууд···Aвлигын эсрэг шинэтгэл ···Шилэн данс ···Нийслэлийн бонд···Санал асуулга···-°404Уучлаарай, хуудас олдсонгүйНүүр хуудасруу буцахХаягМонгол Улс, Улаанбаатар хот, Хан-Уул дүүрэг, Наадамчдын…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “шилэн данс” илэрсэн."
+    ]
+  },
+  {
+    "id": "9e4cf795-f47f-4975-82b1-2a43b7b85ae3",
+    "scanId": "9dbeb9e5-265d-486a-bee8-0efd89ea6419",
+    "organizationId": "ulaanbaatar-city",
+    "requirementId": "glass-account",
+    "url": "https://ulaanbaatar.mn/https://www.youtube.com/user/MongoliaUlaanbaatar/videos",
+    "pageTitle": "Улаанбаатар хот",
+    "capturedAt": "2026-11-28T08:55:20.014Z",
+    "snippet": "…, мэдээлэл ···24 Мега төсөл ···Захирамж шийдвэр ···Харьяа байгууллагууд···Aвлигын эсрэг шинэтгэл ···Шилэн данс ···Нийслэлийн бонд···Санал асуулга···-°404Уучлаарай, хуудас олдсонгүйНүүр хуудасруу буцахХаягМонгол Улс, Улаанбаатар хот, Хан-Уул дүүрэг, Наадамчдын…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “шилэн данс” илэрсэн."
+    ]
+  },
+  {
+    "id": "b86f1e7c-397f-4243-b76f-49238787bb3b",
+    "scanId": "9dbeb9e5-265d-486a-bee8-0efd89ea6419",
+    "organizationId": "ulaanbaatar-city",
+    "requirementId": "glass-account",
+    "url": "https://ulaanbaatar.mn/https://252bi.digitalcity.mn/public/628?pkey=e4a2875b-fc0e-501d-a5a5-e655e75ff191",
+    "pageTitle": "Улаанбаатар хот",
+    "capturedAt": "2026-11-28T08:55:20.014Z",
+    "snippet": "…, мэдээлэл ···24 Мега төсөл ···Захирамж шийдвэр ···Харьяа байгууллагууд···Aвлигын эсрэг шинэтгэл ···Шилэн данс ···Нийслэлийн бонд···Санал асуулга···-°404Уучлаарай, хуудас олдсонгүйНүүр хуудасруу буцахХаягМонгол Улс, Улаанбаатар хот, Хан-Уул дүүрэг, Наадамчдын…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “шилэн данс” илэрсэн."
+    ]
+  },
+  {
+    "id": "b53daaa8-345c-4ef1-99f8-810505f09b75",
+    "scanId": "9dbeb9e5-265d-486a-bee8-0efd89ea6419",
+    "organizationId": "ulaanbaatar-city",
+    "requirementId": "glass-account",
+    "url": "https://ulaanbaatar.mn/news-type/TIME_HISTORY",
+    "pageTitle": "Улаанбаатар хот",
+    "capturedAt": "2026-11-28T08:55:20.014Z",
+    "snippet": "…, мэдээлэл ···24 Мега төсөл ···Захирамж шийдвэр ···Харьяа байгууллагууд···Aвлигын эсрэг шинэтгэл ···Шилэн данс ···Нийслэлийн бонд···Санал асуулга···-°TIME_HISTORYХаягМонгол Улс, Улаанбаатар хот, Хан-Уул дүүрэг, Наадамчдын зам 1200, Арцатын ам, 23-р хороо, 1710…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “шилэн данс” илэрсэн."
+    ]
+  },
+  {
+    "id": "76f9585b-9d3d-4d54-a915-f2f6c7cf45f3",
+    "scanId": "9dbeb9e5-265d-486a-bee8-0efd89ea6419",
+    "organizationId": "ulaanbaatar-city",
+    "requirementId": "glass-account",
+    "url": "https://ulaanbaatar.mn/news-type/PLACE",
+    "pageTitle": "Улаанбаатар хот",
+    "capturedAt": "2026-11-28T08:55:20.014Z",
+    "snippet": "…, мэдээлэл ···24 Мега төсөл ···Захирамж шийдвэр ···Харьяа байгууллагууд···Aвлигын эсрэг шинэтгэл ···Шилэн данс ···Нийслэлийн бонд···Санал асуулга···-°TIME_HISTORYХаягМонгол Улс, Улаанбаатар хот, Хан-Уул дүүрэг, Наадамчдын зам 1200, Арцатын ам, 23-р хороо, 1710…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “шилэн данс” илэрсэн."
+    ]
+  },
+  {
+    "id": "8daf1094-8830-43d5-ad13-779f2233a4f4",
+    "scanId": "9dbeb9e5-265d-486a-bee8-0efd89ea6419",
+    "organizationId": "ulaanbaatar-city",
+    "requirementId": "glass-account",
+    "url": "https://ulaanbaatar.mn/news-type/ISSUE_REVIEW",
+    "pageTitle": "Улаанбаатар хот",
+    "capturedAt": "2026-11-28T08:55:20.014Z",
+    "snippet": "…, мэдээлэл ···24 Мега төсөл ···Захирамж шийдвэр ···Харьяа байгууллагууд···Aвлигын эсрэг шинэтгэл ···Шилэн данс ···Нийслэлийн бонд···Санал асуулга···-°TIME_HISTORYХаягМонгол Улс, Улаанбаатар хот, Хан-Уул дүүрэг, Наадамчдын зам 1200, Арцатын ам, 23-р хороо, 1710…",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “шилэн данс” илэрсэн."
+    ]
+  },
+  {
+    "id": "a793d8d5-c687-486b-a81a-893c9a9b0bc4",
+    "scanId": "eba50719-3eea-474e-8487-0d01a0687ce3",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T08:58:14.298Z",
+    "snippet": "Батлагдсан төсөв, хэрэгжиж буй төслийн мэдээллийг Төсвийн Ерөнхийлөн Захирагч / Аймгаар харах боломжтой.",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн.",
+      "Хуудасны текстэд “батлагдсан төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "ba348d78-6f0d-4b9d-af4f-905bdcbdc73f",
+    "scanId": "eba50719-3eea-474e-8487-0d01a0687ce3",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/news",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T08:58:14.298Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "d7a74a64-aeae-437e-81f5-79c9ce391956",
+    "scanId": "eba50719-3eea-474e-8487-0d01a0687ce3",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/law",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T08:58:14.298Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "857cfda9-3d89-4a34-b8de-d3a706d55a5d",
+    "scanId": "eba50719-3eea-474e-8487-0d01a0687ce3",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/amg",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T08:58:14.298Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "613b21bd-463a-47ca-bc8d-91e996c4b966",
+    "scanId": "eba50719-3eea-474e-8487-0d01a0687ce3",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/tez",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T08:58:14.298Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "fabcb6ca-f7b8-428e-ae32-f9f8465d12df",
+    "scanId": "eba50719-3eea-474e-8487-0d01a0687ce3",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/sum",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T08:58:14.298Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "0f470357-9c3b-4905-8cd4-7cdaee55a425",
+    "scanId": "eba50719-3eea-474e-8487-0d01a0687ce3",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/executor",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T08:58:14.298Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "714f7d27-8cac-44e0-8131-74814a6cb91d",
+    "scanId": "eba50719-3eea-474e-8487-0d01a0687ce3",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/category",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T08:58:14.298Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "91a2c43b-42c0-417a-bf52-e61240731dd3",
+    "scanId": "eba50719-3eea-474e-8487-0d01a0687ce3",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/agency",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T08:58:14.298Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "d0cb0134-8e2f-42a7-900b-66b1e750d131",
+    "scanId": "eba50719-3eea-474e-8487-0d01a0687ce3",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "tenders",
+    "url": "https://publicinvestment.gov.mn/",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "capturedAt": "2026-11-28T08:58:14.298Z",
+    "snippet": "Төслийн гэрээ, тендер, санхүүжилтийн явцын мэдээллийг ил тод харах боломжтой.",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “тендер” илэрсэн."
+    ]
+  },
+  {
+    "id": "64db8020-0e8b-44ba-b7ec-115d330e7ad3",
+    "scanId": "23a9a3fe-c930-429f-ba61-ec9ba89a87d0",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T09:12:12.210Z",
+    "snippet": "Батлагдсан төсөв, хэрэгжиж буй төслийн мэдээллийг Төсвийн Ерөнхийлөн Захирагч / Аймгаар харах боломжтой.",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн.",
+      "Хуудасны текстэд “батлагдсан төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "10d0a18f-1e17-47e3-95b9-3bdaae2697c6",
+    "scanId": "23a9a3fe-c930-429f-ba61-ec9ba89a87d0",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/news",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T09:12:12.210Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "de96881d-5125-481c-8d34-b51201fa6555",
+    "scanId": "23a9a3fe-c930-429f-ba61-ec9ba89a87d0",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/law",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T09:12:12.210Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "f5cbe9d2-9afb-4400-970e-d160ce43cb40",
+    "scanId": "23a9a3fe-c930-429f-ba61-ec9ba89a87d0",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/amg",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T09:12:12.210Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "4d3b3b77-8336-4c7e-9775-06051128254b",
+    "scanId": "23a9a3fe-c930-429f-ba61-ec9ba89a87d0",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/tez",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T09:12:12.210Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "d3f58e56-3fb0-4a78-8144-9be60d40ebdf",
+    "scanId": "23a9a3fe-c930-429f-ba61-ec9ba89a87d0",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/sum",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T09:12:12.210Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "09e91524-9b7e-44d5-bf22-9bdaca48eea9",
+    "scanId": "23a9a3fe-c930-429f-ba61-ec9ba89a87d0",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/executor",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T09:12:12.210Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "387a66c5-9f3e-48d0-8560-c797250273f5",
+    "scanId": "23a9a3fe-c930-429f-ba61-ec9ba89a87d0",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/category",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T09:12:12.210Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "d4d5e97e-7694-49a2-8458-4d09fe4a0a48",
+    "scanId": "23a9a3fe-c930-429f-ba61-ec9ba89a87d0",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/agency",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-11-28T09:12:12.210Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "0d36a3c2-084a-4d01-8bd6-b33e74fe06c9",
+    "scanId": "23a9a3fe-c930-429f-ba61-ec9ba89a87d0",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "tenders",
+    "url": "https://publicinvestment.gov.mn/",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "capturedAt": "2026-11-28T09:12:12.210Z",
+    "snippet": "Төслийн гэрээ, тендер, санхүүжилтийн явцын мэдээллийг ил тод харах боломжтой.",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “тендер” илэрсэн."
+    ]
+  },
+  {
+    "id": "347e206f-6fab-4adf-9264-d64d7ef42a8a",
+    "scanId": "9f473e9f-ea83-4c0a-b7ea-9383dbcef78b",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-12-01T09:21:57.613Z",
+    "snippet": "Батлагдсан төсөв, хэрэгжиж буй төслийн мэдээллийг Төсвийн Ерөнхийлөн Захирагч / Аймгаар харах боломжтой.",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн.",
+      "Хуудасны текстэд “батлагдсан төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "f6beaadd-25e5-4d1d-97c6-7f627813b117",
+    "scanId": "9f473e9f-ea83-4c0a-b7ea-9383dbcef78b",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/news",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-12-01T09:21:57.613Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "8311171e-efd9-4252-b356-daa03ea2aa84",
+    "scanId": "9f473e9f-ea83-4c0a-b7ea-9383dbcef78b",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/law",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-12-01T09:21:57.613Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "5030ec45-9bbb-4758-b41d-d00c2dc1e681",
+    "scanId": "9f473e9f-ea83-4c0a-b7ea-9383dbcef78b",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/amg",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-12-01T09:21:57.613Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "d85cdb02-a23c-4075-8f01-dbd237aa72d8",
+    "scanId": "9f473e9f-ea83-4c0a-b7ea-9383dbcef78b",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/tez",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-12-01T09:21:57.613Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "5710a01c-edf0-4f49-bebd-0c4328900fac",
+    "scanId": "9f473e9f-ea83-4c0a-b7ea-9383dbcef78b",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/sum",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-12-01T09:21:57.613Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "ce46e708-584c-415b-96c2-83a192e49e24",
+    "scanId": "9f473e9f-ea83-4c0a-b7ea-9383dbcef78b",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/executor",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-12-01T09:21:57.613Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "9f582c86-9bbc-4520-8f8a-e232f0fd4bd0",
+    "scanId": "9f473e9f-ea83-4c0a-b7ea-9383dbcef78b",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/category",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-12-01T09:21:57.613Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "ed861784-44b8-419a-8107-6507fe13f1e5",
+    "scanId": "9f473e9f-ea83-4c0a-b7ea-9383dbcef78b",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "budget",
+    "url": "https://publicinvestment.gov.mn/opendata/agency",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "documentUrl": "https://publicinvestment.gov.mn/files/2026.pdf",
+    "capturedAt": "2026-12-01T09:21:57.613Z",
+    "snippet": "Төсөв 2026",
+    "httpStatus": 200,
+    "extractionStatus": "manual_review",
+    "extractedTextLength": 66525,
+    "matchReasons": [
+      "Хуудасны текстэд “төсөв” илэрсэн.",
+      "Холбоосын нэр эсвэл файлын нэрд “төсөв” илэрсэн."
+    ]
+  },
+  {
+    "id": "3fa5944c-6bf7-4abe-b808-6a33eff0aac0",
+    "scanId": "9f473e9f-ea83-4c0a-b7ea-9383dbcef78b",
+    "organizationId": "ministry-finance-pimis",
+    "requirementId": "tenders",
+    "url": "https://publicinvestment.gov.mn/",
+    "pageTitle": "Монгол Улсын Сангийн Яам",
+    "capturedAt": "2026-12-01T09:21:57.613Z",
+    "snippet": "Төслийн гэрээ, тендер, санхүүжилтийн явцын мэдээллийг ил тод харах боломжтой.",
+    "httpStatus": 200,
+    "matchReasons": [
+      "Хуудасны текстэд “тендер” илэрсэн."
+    ]
   }
 ]

@@ -13,6 +13,7 @@ import {
   buildContractAnalysisReport,
   type ContractAnalysisPreparation,
 } from "@/lib/documents/contract-analysis";
+import { getPageTextForAnalysis } from "@/lib/documents/pdf-page-text";
 import {
   AiProviderError,
   type ContractLegalAnalysisProvider,
@@ -365,7 +366,7 @@ function allRequiredEvidenceExists(
   return input.contract_evidence.every((evidence) =>
     document.pages.some((page) =>
       page.pageNumber === evidence.page_number &&
-      page.text.includes(evidence.exact_text),
+      getPageTextForAnalysis(page).includes(evidence.exact_text),
     ),
   ) && input.legal_provisions.every((provision) =>
     document.id === input.contract.id &&

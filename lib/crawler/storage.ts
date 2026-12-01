@@ -209,6 +209,21 @@ export async function persistUploadedAnalysisDocument(document: UploadedAnalysis
   });
 }
 
+export async function updateUploadedAnalysisDocument(
+  documentId: string,
+  update: (document: UploadedAnalysisDocument) => UploadedAnalysisDocument,
+): Promise<UploadedAnalysisDocument | null> {
+  return runInWriteQueue(async () => {
+    const documents = await readUploadedAnalysisDocuments();
+    const index = documents.findIndex((document) => document.id === documentId);
+    if (index < 0) return null;
+    const updated = update(documents[index]);
+    documents[index] = updated;
+    await writeJsonAtomic("uploaded-documents.json", documents);
+    return updated;
+  });
+}
+
 export async function readLegalComparisonReports(): Promise<LegalComparisonReport[]> {
   return readOptionalJson<LegalComparisonReport[]>("document-comparisons.json", []);
 }

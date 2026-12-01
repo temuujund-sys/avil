@@ -4,6 +4,7 @@ import path from "node:path";
 import PDFDocument from "pdfkit";
 import { test } from "node:test";
 import { extractPdfPages } from "@/lib/crawler/document-analyzer";
+import { getDocumentExtractionStatus } from "@/lib/documents/pdf-status";
 import { indexLegalProvisions } from "@/lib/documents/legal-provision-indexer";
 
 const projectRequire = createRequire(path.join(process.cwd(), "package.json"));
@@ -58,4 +59,18 @@ test("marks page-limit extraction as incomplete instead of claiming full coverag
   assert.equal(extraction.extractedPageCount, 1);
   assert.equal(extraction.truncated, true);
   assert.equal(extraction.pages.length, 1);
+});
+
+test("requires OCR when the only extracted content is a repeated short header", async () => {
+  const repeatedHeader = "ЭТТ - ШИЛЭН КОМПАНИ";
+  const pdf = await createPdf(Array.from({ length: 5 }, () => repeatedHeader));
+  const extraction = await extractPdfPages(pdf, { maxPages: 5, maxTextLength: 20_000, timeoutMs: 10_000 });
+
+  assert.equal(extraction.extractionError, undefined);
+  assert.equal(extraction.pageCount, 5);
+  assert.ok(extraction.textLength > 0);
+  assert.equal(new Set(extraction.pages.map((page) => page.text.replace(/\s+/gu, " ").trim())).size, 1);
+  assert.equal(extraction.hasExtractableText, false);
+  assert.equal(extraction.likelyScanned, true);
+  assert.equal(getDocumentExtractionStatus(extraction), "ocr_required");
 });

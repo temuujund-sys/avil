@@ -1,11 +1,16 @@
 import { randomUUID } from "node:crypto";
 import { mkdir, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
-import type { UploadedAnalysisDocument, UploadedDocumentCategory } from "@/types";
+import type {
+  UploadedAnalysisDocument,
+  UploadedAnalysisDocumentSummary,
+  UploadedDocumentCategory,
+} from "@/types";
 import { extractPdfPages } from "@/lib/crawler/document-analyzer";
 import { readUploadedAnalysisDocuments, persistUploadedAnalysisDocument } from "@/lib/crawler/storage";
 import { extractDocumentFacts } from "@/lib/documents/fact-extractor";
 import { getDocumentExtractionStatus } from "@/lib/documents/pdf-status";
+import { getPageTextForAnalysis, shouldOcrPdfPage } from "@/lib/documents/pdf-page-text";
 import { DOCUMENT_ANALYSIS_PDF_MAX_BYTES } from "@/lib/documents/document-analysis-limits";
 import { sanitizeOriginalFileName } from "@/lib/documents/legal-library";
 
@@ -40,12 +45,30 @@ export function validateAnalysisPdfSize(size: number): void {
   }
 }
 
-export async function listUploadedDocuments() {
+export function summarizeUploadedDocument(
+  document: UploadedAnalysisDocument,
+): UploadedAnalysisDocumentSummary {
+  const { pages, ...summary } = document;
+  return {
+    ...summary,
+    textPreview: pages
+      .map((page) => getPageTextForAnalysis(page) || page.text.trim())
+      .join("\n")
+      .slice(0, 320),
+    ocrPages: pages.map((page) => ({
+      pageNumber: page.pageNumber,
+      textLength: Math.max(page.text.length, page.ocrText?.length ?? 0),
+      ocrStatus: page.ocrStatus ?? (shouldOcrPdfPage(page, pages) ? "pending" : "skipped"),
+      ...(page.ocrText ? { ocrText: page.ocrText } : {}),
+      ...(page.ocrConfidence === undefined ? {} : { ocrConfidence: page.ocrConfidence }),
+      ...(page.ocrError ? { ocrError: page.ocrError } : {}),
+    })),
+  };
+}
+
+export async function listUploadedDocuments(): Promise<UploadedAnalysisDocumentSummary[]> {
   const documents = await readUploadedAnalysisDocuments();
-  return documents.map(({ pages, ...document }) => ({
-    ...document,
-    textPreview: pages.map((page) => page.text).join("\n").slice(0, 320),
-  }));
+  return documents.map(summarizeUploadedDocument);
 }
 
 export async function uploadAnalysisPdf(

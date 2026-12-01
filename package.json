@@ -12,6 +12,9 @@
   "dependencies": {
     "@e965/xlsx": "^0.20.3",
     "@expo-google-fonts/noto-sans": "^0.4.2",
+    "@napi-rs/canvas": "^1.2.1",
+    "@tesseract.js-data/eng": "^1.0.0",
+    "@tesseract.js-data/mon": "^1.0.0",
     "cheerio": "^1.2.0",
     "lucide-react": "^1.82.0",
     "next": "16.4.6",
@@ -20,6 +23,7 @@
     "react": "19.3.0",
     "react-dom": "19.3.0",
     "recharts": "^3.11.2",
+    "tesseract.js": "^7.0.0",
     "undici": "^7.30.2"
   },
   "devDependencies": {

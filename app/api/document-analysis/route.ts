@@ -1,9 +1,15 @@
-import { UploadedDocumentInputError, isUploadedDocumentCategory, listUploadedDocuments, uploadAnalysisPdf, validateAnalysisPdfSize } from "@/lib/documents/document-analysis";
+import {
+  UploadedDocumentInputError,
+  isUploadedDocumentCategory,
+  listUploadedDocuments,
+  summarizeUploadedDocument,
+  uploadAnalysisPdf,
+  validateAnalysisPdfSize,
+} from "@/lib/documents/document-analysis";
 import {
   DOCUMENT_ANALYSIS_MULTIPART_MAX_BYTES,
   DOCUMENT_ANALYSIS_PDF_MAX_BYTES,
 } from "@/lib/documents/document-analysis-limits";
-import type { UploadedAnalysisDocument } from "@/types";
 
 const MAX_MULTIPART_BYTES = DOCUMENT_ANALYSIS_MULTIPART_MAX_BYTES;
 const NO_STORE = { "Cache-Control": "no-store" };
@@ -41,14 +47,6 @@ async function parseBoundedMultipart(request: Request): Promise<FormData> {
     }
     throw error;
   }
-}
-
-function documentSummary(document: UploadedAnalysisDocument) {
-  const { pages, ...summary } = document;
-  return {
-    ...summary,
-    textPreview: pages.map((page) => page.text).join("\n").slice(0, 320),
-  };
 }
 
 export async function GET(): Promise<Response> {
@@ -117,7 +115,7 @@ export async function POST(request: Request): Promise<Response> {
 
   try {
     const document = await uploadAnalysisPdf(file.name, category, new Uint8Array(await file.arrayBuffer()));
-    return Response.json({ document: documentSummary(document) }, { status: 201, headers: NO_STORE });
+    return Response.json({ document: summarizeUploadedDocument(document) }, { status: 201, headers: NO_STORE });
   } catch (error) {
     if (error instanceof UploadedDocumentInputError) {
       if (error.status === 413) {

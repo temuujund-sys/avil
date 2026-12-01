@@ -308,16 +308,70 @@ test("runs content analysis without a date and stores user-confirmed dates separ
   assert.deepEqual(saved?.event_dates, preparation.eventDates);
 });
 
-test("an image-only PDF sends no fabricated evidence and records an unverified result after Gemini runs", async () => {
+test("passes page-numbered OCR text to analysis and hydrates its quote from the OCR source", async () => {
+  const ocrText = "7.1 Нүүрсний суурь үнийг тонн тутамд 60 ам.доллар байхаар тогтооно. Төлбөрийн нөхцөлийг талууд гэрээний дагуу биелүүлнэ.";
+  const pages = [{
+    pageNumber: 12,
+    text: "ЭТТ - ШИЛЭН КОМПАНИ",
+    ocrText,
+    ocrStatus: "success" as const,
+    ocrConfidence: 91,
+  }];
+  const document: UploadedAnalysisDocument = {
+    ...makeDocument(),
+    pageCount: 37,
+    extractedPageCount: 37,
+    pages,
+    facts: extractDocumentFacts([{ pageNumber: 12, text: ocrText }]),
+  };
+  const preparation = prepareContractLegalAnalysis(document, [], []);
+  assert.equal(preparation.status, "ready");
+  const pageEvidence = preparation.input?.contract_evidence.find((item) => item.fact_type === "page_text");
+  assert.ok(pageEvidence);
+  assert.equal(pageEvidence?.page_number, 12);
+  assert.equal(pageEvidence?.exact_text, ocrText);
+
+  let saved: ContractLegalAnalysisReport | undefined;
+  const result = await executeAndPersistContractAnalysis(
+    document,
+    preparation,
+    {
+      name: "test-gemini",
+      async analyzeContract(input) {
+        assert.ok(input.contract_evidence.some((item) =>
+          item.page_number === 12 && item.exact_text === ocrText,
+        ));
+        return {
+          content_observations: [{
+            title: "Нүүрсний үнийн нөхцөл",
+            observation: "OCR-оор таньсан гэрээний үнийн нөхцөлийг эхтэй тулгана.",
+            contract_evidence_id: pageEvidence.id,
+            confidence: "low",
+          }],
+          findings: [],
+          missing_evidence: [],
+          limitations: [],
+          verification_steps: [],
+        };
+      },
+    },
+    async (report) => { saved = report; },
+  );
+  assert.equal(result.status, "completed");
+  assert.equal(saved?.content_observations?.[0].contract_quote, ocrText);
+  assert.equal(saved?.content_observations?.[0].contract_page, 12);
+});
+
+test("an image-only PDF is blocked before Gemini until OCR is available", async () => {
   const imageOnly = {
     ...makeDocument(""),
     extractionStatus: "ocr_required" as const,
     facts: [],
   };
   const preparation = prepareContractLegalAnalysis(imageOnly, [], []);
-  assert.equal(preparation.status, "ready");
-  assert.deepEqual(preparation.input?.contract_evidence, []);
-  assert.deepEqual(preparation.input?.legal_provisions, []);
+  assert.equal(preparation.status, "not_called");
+  assert.match(preparation.notCalledReason ?? "", /OCR шаардлагатай/u);
+  assert.equal(preparation.input, undefined);
   let saved: ContractLegalAnalysisReport | undefined;
   let providerCalled = false;
   const result = await executeAndPersistContractAnalysis(
@@ -339,12 +393,9 @@ test("an image-only PDF sends no fabricated evidence and records an unverified r
     },
     async (report) => { saved = report; },
   );
-  assert.equal(result.status, "completed");
-  assert.equal(providerCalled, true);
-  assert.equal(saved?.status, "unverified");
-  assert.equal(saved?.ai_called, true);
-  assert.deepEqual(saved?.content_observations, []);
-  assert.ok(saved?.missing_evidence.some((item) => item.includes("Гарын үсэг зурсан огноог")));
+  assert.equal(result.status, "not_called");
+  assert.equal(providerCalled, false);
+  assert.equal(saved, undefined);
 });
 
 test("rejects invented provision IDs and findings without page-backed contract evidence", () => {

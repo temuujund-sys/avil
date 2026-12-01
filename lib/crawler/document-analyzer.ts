@@ -4,6 +4,7 @@ import { pathToFileURL } from "node:url";
 import { Worker } from "node:worker_threads";
 import { getDocument, GlobalWorkerOptions, OPS } from "pdfjs-dist/legacy/build/pdf.mjs";
 import { parseExplicitDate, parseExplicitPublishedDate } from "@/lib/crawler/publication-date";
+import { containsOnlyRepeatedShortPageText } from "@/lib/documents/pdf-page-text";
 import type { ExtractedPdfPage, PdfAccessibilityResult } from "@/types";
 
 const projectRequire = createRequire(path.join(process.cwd(), "package.json"));
@@ -240,8 +241,9 @@ export async function extractPdfPages(
         pages.push({ pageNumber, text });
       }
 
+      const repeatedBoilerplateOnly = containsOnlyRepeatedShortPageText(pages);
       let hasImages = false;
-      if (textLength === 0 && pageCount <= maxPages) {
+      if ((textLength === 0 || repeatedBoilerplateOnly) && pageCount <= maxPages) {
         for (let pageNumber = 1; pageNumber <= extractedPageCount; pageNumber += 1) {
           const page = await document.getPage(pageNumber);
           const operatorList = await page.getOperatorList();
@@ -262,9 +264,9 @@ export async function extractPdfPages(
         pageCount,
         extractedPageCount,
         textLength,
-        hasExtractableText: textLength > 0,
+        hasExtractableText: textLength > 0 && !repeatedBoilerplateOnly,
         hasImages,
-        likelyScanned: textLength === 0 && hasImages,
+        likelyScanned: repeatedBoilerplateOnly || (textLength === 0 && hasImages),
         truncated,
         title,
         publishedAt,

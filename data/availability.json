@@ -15,19 +15,19 @@
     "error": "robots.txt хүсэлт амжилтгүй: fetch failed: unable to verify the first certificate; if the root CA is installed locally, try running Node.js with --use-system-ca; сайт руу хүсэлт явуулаагүй."
   },
   {
-    "organizationId": "ministry-finance-pimis",
-    "status": "available",
-    "requestedUrl": "https://publicinvestment.gov.mn/",
-    "checkedAt": "2026-11-28T02:37:10.539Z",
-    "httpStatus": 200,
-    "finalUrl": "https://publicinvestment.gov.mn/"
-  },
-  {
     "organizationId": "ulaanbaatar-city",
     "status": "available",
     "requestedUrl": "https://ulaanbaatar.mn/",
-    "checkedAt": "2026-11-28T06:50:13.228Z",
+    "checkedAt": "2026-11-28T08:55:18.176Z",
     "httpStatus": 200,
     "finalUrl": "https://ulaanbaatar.mn/home"
+  },
+  {
+    "organizationId": "ministry-finance-pimis",
+    "status": "available",
+    "requestedUrl": "https://publicinvestment.gov.mn/",
+    "checkedAt": "2026-12-01T09:21:53.828Z",
+    "httpStatus": 200,
+    "finalUrl": "https://publicinvestment.gov.mn/"
   }
 ]

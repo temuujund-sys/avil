@@ -200,6 +200,10 @@ export interface PdfAccessibilityResult {
 export interface ExtractedPdfPage {
   pageNumber: number;
   text: string;
+  ocrText?: string;
+  ocrStatus?: "pending" | "processing" | "success" | "needs_review" | "failed" | "skipped";
+  ocrConfidence?: number;
+  ocrError?: string;
 }
 
 export type LegalDocumentExtractionStatus = "parsed" | "provided_text" | "ocr_required" | "unreadable" | "incomplete";
@@ -303,6 +307,20 @@ export interface UploadedAnalysisDocument {
   pages: ExtractedPdfPage[];
   facts: DocumentFact[];
 }
+
+export interface UploadedDocumentPageSummary {
+  pageNumber: number;
+  textLength: number;
+  ocrText?: string;
+  ocrStatus: NonNullable<ExtractedPdfPage["ocrStatus"]>;
+  ocrConfidence?: number;
+  ocrError?: string;
+}
+
+export type UploadedAnalysisDocumentSummary = Omit<UploadedAnalysisDocument, "pages"> & {
+  textPreview: string;
+  ocrPages: UploadedDocumentPageSummary[];
+};
 
 export type LegalComparisonStatus =
   | "potential_violation"

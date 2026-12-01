@@ -13,6 +13,7 @@ import type {
   UploadedAnalysisDocument,
 } from "@/types";
 import { parseExplicitDate } from "@/lib/crawler/publication-date";
+import { getPageTextForAnalysis } from "@/lib/documents/pdf-page-text";
 import {
   findPotentialLegalEvidenceMatches,
   findApplicableLegalEvidenceMatches,
@@ -57,7 +58,7 @@ function hasExactPageEvidence(document: UploadedAnalysisDocument, fact: Document
     fact.exactText.trim().length > 0 &&
     document.pages.some((page) =>
       page.pageNumber === fact.pageNumber &&
-      page.text.includes(fact.exactText),
+      getPageTextForAnalysis(page).includes(fact.exactText),
     );
 }
 
@@ -108,7 +109,7 @@ function toContractEvidence(fact: DocumentFact): ContractAnalysisEvidence {
 }
 
 function toPageEvidence(page: UploadedAnalysisDocument["pages"][number]): ContractAnalysisEvidence | undefined {
-  const exactText = page.text.trim().slice(0, 1_200);
+  const exactText = getPageTextForAnalysis(page).slice(0, 1_200);
   if (!exactText) return undefined;
   return {
     id: `page-text-${page.pageNumber}`,
@@ -155,8 +156,12 @@ export function prepareContractLegalAnalysis(
   const limitations = [
     "Хуулийн сан бүрэн байх баталгаа байхгүй; үр дүн нь зөвхөн өгөгдсөн, албан эх сурвалжтай зүйлүүдийн хүрээнд.",
     "AI-ийн шинжилгээ нь хуульчийн хяналт, байгууллагын хэрэгжилтийн баримтыг орлохгүй.",
-    "PDF-ийн текст задлалт нь OCR биш; сонгосон эх мөрүүдээр бүх гэрээг бүрэн шинжилсэн гэж үзэхгүй.",
+    "PDF-ийн задласан болон OCR текстийг бүхэлд нь эх баримттай тулгаж нягтлах шаардлагатай.",
   ];
+  const reviewOcrPages = document.pages.filter((page) => page.ocrStatus === "needs_review").length;
+  if (reviewOcrPages > 0) {
+    limitations.push(`${reviewOcrPages} хуудасны OCR итгэлцэл бага тул эх PDF-тэй тулган хянах шаардлагатай.`);
+  }
   const confirmedDate = options.confirmedSigningDate
     ? parseExplicitDate(options.confirmedSigningDate)
     : undefined;
@@ -166,6 +171,33 @@ export function prepareContractLegalAnalysis(
   const confirmedSigningDate: ContractDateConfirmation | null = confirmedDate
     ? { date: confirmedDate, origin: "user_confirmed" }
     : null;
+  const hasUsableContractText = document.pages.some((page) =>
+    getPageTextForAnalysis(page).length >= 40,
+  );
+  if (
+    document.extractionStatus === "ocr_required" ||
+    document.extractionStatus === "unreadable" ||
+    !hasUsableContractText
+  ) {
+    const needsOcr = document.extractionStatus === "ocr_required" ||
+      document.pages.some((page) => page.ocrStatus === "failed");
+    const notCalledReason = needsOcr
+      ? "PDF-ийн хуудсанд давтагдсан толгой текстээс өөр уншигдахуйц гэрээний агуулга алга. OCR шаардлагатай тул Gemini шинжилгээг эхлүүлээгүй."
+      : "PDF-ээс уншигдахуйц гэрээний агуулга задлагдаагүй тул Gemini шинжилгээг эхлүүлээгүй.";
+    return {
+      status: "not_called",
+      eventDates: [],
+      confirmedSigningDate,
+      legalApplicabilityVerified: false,
+      notCalledReason,
+      missingEvidence: [
+        needsOcr
+          ? "Гэрээний үндсэн заалтуудыг OCR-оор уншуулж, эх PDF-ийн хуудастай тулгах шаардлагатай."
+          : "Уншигдахуйц PDF эх агуулга шаардлагатай.",
+      ],
+      limitations: [...limitations, "PDF-ийн үндсэн агуулга уншигдаагүй тул Gemini-д шинжилгээний хүсэлт илгээгээгүй."],
+    };
+  }
   if (document.extractionError && document.extractedPageCount === 0) {
     return {
       status: "not_called",
@@ -281,7 +313,7 @@ export function prepareContractLegalAnalysis(
       if (evidence.size >= MAX_EVIDENCE_PAIRS) break;
       if (!evidence.has(fact.id)) evidence.set(fact.id, toContractEvidence(fact));
     }
-    for (const page of document.pages.slice(0, 10)) {
+    for (const page of document.pages) {
       if (evidence.size >= MAX_EVIDENCE_PAIRS) break;
       const pageEvidence = toPageEvidence(page);
       if (pageEvidence && !evidence.has(pageEvidence.id)) evidence.set(pageEvidence.id, pageEvidence);
