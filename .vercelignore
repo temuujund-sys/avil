@@ -1,0 +1,4 @@
+.env*
+.vercel/
+.migration-backups/
+data/uploads/

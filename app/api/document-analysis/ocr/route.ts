@@ -4,7 +4,7 @@ import { runLocalPdfOcr, type LocalOcrProgress } from "@/lib/documents/local-pdf
 import type { UploadedAnalysisDocumentSummary } from "@/types";
 
 // export const runtime = "nodejs";
-export const maxDuration = 900;
+export const maxDuration = 300;
 
 const NO_STORE = { "Cache-Control": "no-store, no-transform" };
 const activeOcrDocuments = new Set<string>();
