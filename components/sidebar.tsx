@@ -17,6 +17,7 @@ import {
 const navigation = [
   { label: "Ерөнхий самбар", href: "/", icon: LayoutDashboard },
   { label: "Байгууллагууд", href: "/organizations", icon: Building2 },
+  { label: "Шаардлагын аудит", href: "/transparency-audit", icon: ShieldCheck },
   { label: "Ил тод байдлын шалгалт", href: "/scans", icon: ScanSearch },
   { label: "Илэрсэн зөрүү", href: "/findings", icon: Activity },
   { label: "Байгууллагын харьцуулалт", href: "/comparison", icon: GitCompareArrows },

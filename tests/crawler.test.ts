@@ -127,6 +127,20 @@ test("keyword matches return source reasons, while unrelated pages do not match"
   assert.equal(matchRequirements(unrelated.pages, [requirement]).length, 0);
 });
 
+test("an unreadable document's filename or link label is not publication evidence", async () => {
+  const scan = await scanOrganization(organization, [requirement], dependencies(async (input) => {
+    const url = new URL(String(input));
+    if (url.pathname === "/robots.txt") return response("", 404, "text/plain");
+    if (url.pathname === "/transparency") {
+      return response('<a href="/files/audit-report.pdf">Аудитын тайлан</a>');
+    }
+    return response("", 500, "application/pdf");
+  }));
+  assert.equal(scan.evidence.length, 0);
+  assert.equal(scan.findings[0].status, "unverified");
+  assert.equal(scan.websiteScan.coverage.sufficientForNotFound, false);
+});
+
 test("internal links are deduplicated and transparency pages are crawled first", async () => {
   const requestedPages: string[] = [];
   const scan = await scanWebsite("https://example.com/", dependencies(async (input) => {

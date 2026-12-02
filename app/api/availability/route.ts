@@ -1,4 +1,4 @@
-import { organizations } from "@/lib/data";
+import { readOrganizations } from "@/lib/crawler/storage";
 import { checkWebsiteAvailability } from "@/lib/crawler/website-scanner";
 import { persistAvailability, readAvailabilityData } from "@/lib/crawler/storage";
 import type { Organization } from "@/types";
@@ -43,6 +43,7 @@ export async function POST(request: Request): Promise<Response> {
     return Response.json({ error: "organizationId талбарыг зөв оруулна уу." }, { status: 400 });
   }
 
+  const organizations = await readOrganizations();
   const organization: Organization | undefined = organizations.find((item) => item.id === payload.organizationId);
   if (!organization) {
     return Response.json({ error: "Бүртгэлтэй байгууллага олдсонгүй." }, { status: 404 });

@@ -1,19 +1,31 @@
-import { legalRequirements, legalFrameworkDocuments, pilotOrganizations, transparencyDimensions } from "@/lib/data";
-import { readAvailabilityData, readScanData } from "@/lib/crawler/storage";
+import {
+  readAvailabilityData,
+  readLegalFrameworkData,
+  readLegalRequirements,
+  readOrganizations,
+  readScanData,
+} from "@/lib/crawler/storage";
 import { buildComparisonData } from "@/lib/pilot/comparison-service";
 import type { ComparisonReport } from "@/types";
 
 export async function GET(): Promise<Response> {
   try {
-    const [scanData, availability] = await Promise.all([readScanData(), readAvailabilityData()]);
+    const [scanData, availability, organizations, requirements, framework] = await Promise.all([
+      readScanData(),
+      readAvailabilityData(),
+      readOrganizations(),
+      readLegalRequirements(),
+      readLegalFrameworkData(),
+    ]);
+    const pilotOrganizations = organizations.filter((organization) => organization.isPilot);
     const comparison = buildComparisonData({
       organizations: pilotOrganizations,
-      requirements: legalRequirements,
+      requirements,
       scans: scanData.scans,
       findings: scanData.findings,
       evidence: scanData.evidence,
       availability,
-      dimensions: transparencyDimensions,
+      dimensions: framework.dimensions,
     });
     const limitations = [
       "Энэ харьцуулалт нь зөвхөн хадгалсан скан болон эх сурвалжийн хүрээнд хийгдсэн; бүтэн сайт хамрагдсан гэж үзэхгүй.",
@@ -25,8 +37,8 @@ export async function GET(): Promise<Response> {
     ];
     const report: ComparisonReport = {
       generatedAt: comparison.generatedAt,
-      legalFramework: legalFrameworkDocuments,
-      dimensions: transparencyDimensions,
+      legalFramework: framework.documents,
+      dimensions: framework.dimensions,
       institutions: comparison.institutions,
       limitations: Array.from(new Set(limitations)),
     };

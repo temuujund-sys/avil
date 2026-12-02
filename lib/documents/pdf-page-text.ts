@@ -2,6 +2,28 @@ import type { ExtractedPdfPage } from "@/types";
 
 export const MIN_NATIVE_PAGE_TEXT_CHARACTERS = 80;
 
+export type PdfPageTextSource = "extracted" | "ocr";
+
+export function getAvailablePageTexts(
+  page: ExtractedPdfPage,
+): Array<{ source: PdfPageTextSource; text: string }> {
+  const sources: Array<{ source: PdfPageTextSource; text: string }> = [
+    { source: "extracted", text: page.text },
+  ];
+  if (page.ocrText !== undefined) sources.push({ source: "ocr", text: page.ocrText });
+  return sources.filter((item) => item.text.trim().length > 0);
+}
+
+export function hasExactPageText(
+  page: ExtractedPdfPage,
+  exactText: string,
+  source?: PdfPageTextSource,
+): boolean {
+  return getAvailablePageTexts(page).some((item) =>
+    (!source || item.source === source) && item.text.includes(exactText),
+  );
+}
+
 export function containsOnlyRepeatedShortPageText(pages: ExtractedPdfPage[]): boolean {
   const pageTexts = pages
     .map((page) => page.text.replace(/\s+/gu, " ").trim().toLocaleLowerCase())

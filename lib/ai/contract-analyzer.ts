@@ -13,7 +13,8 @@ import {
   buildContractAnalysisReport,
   type ContractAnalysisPreparation,
 } from "@/lib/documents/contract-analysis";
-import { getPageTextForAnalysis } from "@/lib/documents/pdf-page-text";
+import { hasExactPageText } from "@/lib/documents/pdf-page-text";
+import { parseExplicitDate } from "@/lib/crawler/publication-date";
 import {
   AiProviderError,
   type ContractLegalAnalysisProvider,
@@ -66,6 +67,9 @@ const CONTENT_RISK_CATEGORIES = new Set<ContractContentRiskCategory>([
   "amendment_inconsistency",
   "supporting_documents_missing",
   "conflicting_clauses",
+  "conflict_of_interest_indicators",
+  "unusual_financial_arrangement",
+  "integrity_risk_indicators",
   "other",
 ]);
 
@@ -366,17 +370,31 @@ function allRequiredEvidenceExists(
   return input.contract_evidence.every((evidence) =>
     document.pages.some((page) =>
       page.pageNumber === evidence.page_number &&
-      getPageTextForAnalysis(page).includes(evidence.exact_text),
+      hasExactPageText(page, evidence.exact_text, evidence.source),
     ),
   ) && input.legal_provisions.every((provision) =>
-    document.id === input.contract.id &&
-    Boolean(provision.exact_legal_text.trim()) &&
-    (provision.legal_pdf_page === null
-      ? provision.record_origin === "provided_text"
-      : Number.isInteger(provision.legal_pdf_page) && provision.legal_pdf_page > 0) &&
-    /^https:\/\/(?:[^/]+\.)?legalinfo\.mn(?:\/|$)/iu.test(provision.legal_source_url) &&
-    (provision.verification_status !== "verified" ||
-      Boolean(provision.legal_effective_date && provision.applicable_event_date)),
+    (() => {
+      const effectiveFrom = parseExplicitDate(provision.effective_from ?? "");
+      const legalEffectiveDate = parseExplicitDate(provision.legal_effective_date ?? "");
+      const hasEffectiveTo = provision.effective_to !== null;
+      const effectiveTo = hasEffectiveTo
+        ? parseExplicitDate(provision.effective_to ?? "")
+        : undefined;
+      const applicableDate = parseExplicitDate(provision.applicable_event_date ?? "");
+      return document.id === input.contract.id &&
+        Boolean(provision.exact_legal_text.trim()) &&
+        (provision.legal_pdf_page === null
+          ? provision.record_origin === "provided_text"
+          : Number.isInteger(provision.legal_pdf_page) && provision.legal_pdf_page > 0) &&
+        /^https:\/\/(?:[^/]+\.)?legalinfo\.mn(?:\/|$)/iu.test(provision.legal_source_url) &&
+        provision.verification_status === "verified" &&
+        Boolean(effectiveFrom && legalEffectiveDate && applicableDate) &&
+        legalEffectiveDate === effectiveFrom &&
+        (!hasEffectiveTo || Boolean(effectiveTo)) &&
+        Boolean(effectiveFrom && applicableDate &&
+          Date.parse(effectiveFrom) <= Date.parse(applicableDate) &&
+          (!effectiveTo || Date.parse(applicableDate) < Date.parse(effectiveTo)));
+    })(),
   );
 }
 

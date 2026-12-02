@@ -1,0 +1,43 @@
+[
+  {
+    "id": "energy-ministry",
+    "name": "Эрчим хүчний яам",
+    "website": "https://energy.gov.mn/",
+    "transparencyUrl": "https://energy.gov.mn/finance-transparency",
+    "category": "Яам",
+    "createdAt": "2026-11-28"
+  },
+  {
+    "id": "ministry-finance-pimis",
+    "name": "Сангийн яам",
+    "website": "https://publicinvestment.gov.mn/",
+    "transparencyUrl": "https://publicinvestment.gov.mn/",
+    "category": "Яам",
+    "institutionType": "ministry",
+    "isPilot": true,
+    "websitePurpose": "Сангийн яамны нийтийн хөрөнгө оруулалтын мэдээллийн портал; яамны үндсэн цахим хуудас биш.",
+    "createdAt": "2026-11-28"
+  },
+  {
+    "id": "ministry-education",
+    "name": "Боловсролын яам",
+    "website": "https://moe.gov.mn/v2",
+    "transparencyUrl": "https://moe.gov.mn/v2",
+    "category": "Яам",
+    "institutionType": "ministry",
+    "isPilot": true,
+    "websitePurpose": "Боловсролын яамны албан ёсны сайтаар өгөгдсөн эхлэл URL.",
+    "createdAt": "2026-11-28"
+  },
+  {
+    "id": "ulaanbaatar-city",
+    "name": "Нийслэлийн Засаг даргын Тамгын газар",
+    "website": "https://ulaanbaatar.mn/",
+    "transparencyUrl": "https://ulaanbaatar.mn/",
+    "category": "Орон нутгийн захиргаа",
+    "institutionType": "local_government",
+    "isPilot": true,
+    "websitePurpose": "Улаанбаатар хотын албан ёсны цахим хуудас; тухайн эх сурвалжийн байгууллагын эзэмшил, хамрах хүрээг тусад нь нягтална.",
+    "createdAt": "2026-11-28"
+  }
+]

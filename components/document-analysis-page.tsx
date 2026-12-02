@@ -496,6 +496,9 @@ function isContractContentRisk(value: unknown): boolean {
       "amendment_inconsistency",
       "supporting_documents_missing",
       "conflicting_clauses",
+      "conflict_of_interest_indicators",
+      "unusual_financial_arrangement",
+      "integrity_risk_indicators",
       "other",
     ].includes(String(value.risk_category)) &&
     (value.risk_level === "low" || value.risk_level === "medium" || value.risk_level === "high") &&
@@ -555,7 +558,10 @@ function isContractAnalysisReport(value: unknown): value is ContractLegalAnalysi
       (item.fact_type === "signing_date" || item.fact_type === "effective_date") &&
       typeof item.date === "string" &&
       typeof item.page_number === "number" &&
-      typeof item.exact_text === "string",
+      typeof item.exact_text === "string" &&
+      (item.source === undefined || item.source === "extracted" || item.source === "ocr") &&
+      (item.verified_for_legal_applicability === undefined ||
+        typeof item.verified_for_legal_applicability === "boolean"),
     ) &&
     Array.isArray(value.findings) &&
     value.findings.every(isContractFinding) &&
@@ -688,6 +694,9 @@ function contentRiskCategoryLabel(category: ContractContentRiskCategory): string
     amendment_inconsistency: "Нэмэлт гэрээний өөрчлөлт",
     supporting_documents_missing: "Дэмжих баримт",
     conflicting_clauses: "Заалтуудын зөрүү",
+    conflict_of_interest_indicators: "Ашиг сонирхлын зөрчлийн шалгах сэжүүр",
+    unusual_financial_arrangement: "Ер бусын санхүүгийн зохицуулалт",
+    integrity_risk_indicators: "Шударга байдлын эрсдэлийн шалгах сэжүүр",
     other: "Бусад нөхцөл",
   };
   return labels[category];
@@ -711,7 +720,7 @@ function ContractAnalysisReportCard({ report }: { report: ContractLegalAnalysisR
         </p>
       )}
       <p className="contract-analysis-caveat">
-        Хууль зүйн олдвор нь гэрээний хуудастай эшлэл болон хадгалсан Legalinfo заалтад тулгуурлана. Огноо тодорхойгүй бол `needs_review` эхийг зөвхөн баталгаажаагүй лавлах материал гэж үзнэ.
+        Хууль зүйн олдвор нь гэрээний хуудастай эшлэл болон тухайн үйл явдлын албан эх сурвалж, хүчинтэй хугацаа нь баталгаажсан Legalinfo заалтад тулгуурлана. Ийм баталгаажсан заалт олдохгүй бол зөвхөн гэрээний агуулгыг шинжилнэ.
         Автоматаар гаргасан “potential_legal_violation” төлөвийг систем “possible_risk” болгон бууруулж, эцсийн дүгнэлтийг хуульчид үлдээнэ.
       </p>
       {report.findings.length === 0 && (
@@ -853,6 +862,7 @@ export function DocumentAnalysisPage() {
   const [busy, setBusy] = useState(false);
   const [comparisonBusyId, setComparisonBusyId] = useState("");
   const [analysisDocumentId, setAnalysisDocumentId] = useState("");
+  const [geminiRequestDocumentId, setGeminiRequestDocumentId] = useState("");
   const [reportDocumentIds, setReportDocumentIds] = useState<string[]>([]);
   const [analysisStageIndex, setAnalysisStageIndex] = useState(0);
   const [analysisProgress, setAnalysisProgress] = useState(0);
@@ -1118,6 +1128,47 @@ export function DocumentAnalysisPage() {
     }
   }
 
+  async function runRealContractAnalysis(documentId: string): Promise<void> {
+    if (geminiRequestDocumentId) return;
+    setError("");
+    setMessage("");
+    setGeminiRequestDocumentId(documentId);
+    try {
+      const confirmedDate = confirmedSigningDates[documentId];
+      const confirmedDateChecked = confirmedDateChecks[documentId] === true;
+      const response = await fetch("/api/document-analysis/analyze", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          documentId,
+          ...(confirmedDate && confirmedDateChecked
+            ? { confirmedSigningDate: confirmedDate, confirmedDateChecked: true }
+            : {}),
+        }),
+      });
+      const payload: unknown = await response.json();
+      const report = isRecord(payload) ? payload.report : undefined;
+      if (isContractAnalysisReport(report)) {
+        setContractAnalyses((current) => [report, ...current.filter((item) => item.id !== report.id)]);
+      }
+      if (!response.ok) {
+        throw new Error(isRecord(payload) && typeof payload.error === "string"
+          ? payload.error
+          : "Gemini бодит шинжилгээг дуусгаж чадсангүй.");
+      }
+      if (!isContractAnalysisReport(report)) {
+        throw new Error("Gemini-ийн хариунд хадгалсан тайлан ирсэнгүй.");
+      }
+      setMessage(report.ai_called
+        ? "Gemini API бодит шинжилгээг хийж, эх эшлэлтэй тайланг хадгаллаа."
+        : `Gemini дуудагдаагүй. Шалтгаан: ${report.not_called_reason ?? "Шинжилгээний урьдчилсан нөхцөл хангагдаагүй."}`);
+    } catch (cause) {
+      setError(cause instanceof Error ? cause.message : "Gemini бодит шинжилгээ боловсруулахад алдаа гарлаа.");
+    } finally {
+      setGeminiRequestDocumentId("");
+    }
+  }
+
   function runContractAnalysisSimulation(documentId: string): void {
     if (analysisInProgressRef.current) return;
     analysisTimersRef.current.forEach((timer) => clearTimeout(timer));
@@ -1158,7 +1209,7 @@ export function DocumentAnalysisPage() {
         <div><div className="eyebrow">БАРИМТЫН ШИНЖИЛГЭЭ</div><h1>Гэрээ, тайлан шинжлэх</h1><p>PDF эхийг хадгалж, танигдсан баримтыг эх хуудастай нь харуулна.</p></div>
         <span className="count-badge">{documents.length} баримт</span>
       </section>
-      <div className="principle-banner"><Info size={18} /><p><strong>Баримтад тулгуурласан шинжилгээ.</strong> Гарын үсгийн огноо тодорхойгүй байсан ч Gemini гэрээний задлагдсан агуулгыг шинжилнэ. Баталгаажсан огноо байвал түүнд таарах verified заалтыг, үгүй бол яг хадгалсан `needs_review` эхийг баталгаажаагүй гэж тэмдэглэн дамжуулна. Олдвор нь хууль зөрчсөн, авлига эсвэл буруутай үйлдлийн эцсийн дүгнэлт биш; хуульч нягтална. Нэвтрэлт байхгүй тул зөвхөн итгэмжлэгдсэн дотоод MVP орчинд ашиглана.</p></div>
+      <div className="principle-banner"><Info size={18} /><p><strong>Баримтад тулгуурласан шинжилгээ.</strong> Гарын үсгийн огноо тодорхойгүй байсан ч Gemini гэрээний задлагдсан агуулгыг шинжилнэ. Хуультай харьцуулахад зөвхөн албан эх сурвалж болон тухайн үйл явдлын хүчинтэй хувилбар нь баталгаажсан заалт ашиглана; OCR огноог хууль сонгоход ашиглахгүй. Баталгаажаагүй хууль олдвол зөвхөн гэрээний эхийг шинжилнэ. Олдвор нь хууль зөрчсөн, авлига эсвэл буруутай үйлдлийн эцсийн дүгнэлт биш; хуульч нягтална. Нэвтрэлт байхгүй тул зөвхөн итгэмжлэгдсэн дотоод MVP орчинд ашиглана.</p></div>
       {message && <div className="inline-message" role="status">{message}</div>}
       {error && <div className="inline-message legal-error" role="alert">{error}</div>}
 
@@ -1288,7 +1339,20 @@ export function DocumentAnalysisPage() {
                       ? <><LoaderCircle className="demo-analysis-spinner" size={15} />Шинжилж байна...</>
                       : <><Sparkles size={14} />Gemini шинжилгээ</>}
                   </button>
+                  <button
+                    className="button button-secondary contract-analysis-trigger"
+                    type="button"
+                    disabled={Boolean(geminiRequestDocumentId)}
+                    onClick={() => void runRealContractAnalysis(document.id)}
+                  >
+                    {geminiRequestDocumentId === document.id
+                      ? <><LoaderCircle className="demo-analysis-spinner" size={15} />Бодит Gemini шинжилж байна...</>
+                      : <><Sparkles size={14} />Gemini API бодит шинжилгээ</>}
+                  </button>
                 </div>
+                {geminiRequestDocumentId === document.id && (
+                  <p className="inline-message" role="status">Бүх задласан болон OCR текстийг хуудсаар нь Gemini-д дамжуулж байна. Хариу баталгаажиж, тайлан хадгалагдахаас өмнө амжилттай гэж тэмдэглэхгүй.</p>
+                )}
                 {analysisDocumentId === document.id && (
                   <section className="demo-analysis-loading" role="status" aria-live="polite">
                     <header>

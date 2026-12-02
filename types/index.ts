@@ -91,6 +91,48 @@ export interface Evidence {
 
 export type FindingStatus = "published" | "outdated" | "not_found" | "unverified";
 
+export type TransparencyAuditStatus = "FOUND" | "NOT_FOUND" | "UNABLE_TO_VERIFY";
+
+export interface TransparencyAuditSnapshot {
+  status: TransparencyAuditStatus;
+  requirementName: string;
+  lawTitle: string;
+  articleReference: string;
+  legalSourceUrl: string;
+  legalSourceText?: string;
+  legalSourceVerified: boolean;
+  legalSourceVerificationNote?: string;
+  reason?: string;
+}
+
+export interface TransparencyAuditRequirement {
+  id: string;
+  name: string;
+  lawTitle: string;
+  articleReference: string;
+  legalSourceUrl: string;
+  legalSourceText?: string;
+  legalSourceVerified: boolean;
+  legalSourceVerificationNote?: string;
+}
+
+export interface TransparencyAuditItem extends TransparencyAuditSnapshot {
+  requirementId: string;
+  evidence: Evidence[];
+}
+
+export interface TransparencyAuditCounts {
+  FOUND: number;
+  NOT_FOUND: number;
+  UNABLE_TO_VERIFY: number;
+}
+
+export interface TransparencyAuditReport {
+  scan: ScanResult;
+  counts: TransparencyAuditCounts;
+  items: TransparencyAuditItem[];
+}
+
 export type PilotFindingStatus =
   | "FOUND"
   | "POSSIBLE_GAP"
@@ -146,6 +188,7 @@ export interface Finding {
   organizationId: string;
   legalRequirementId: string;
   status: FindingStatus;
+  transparencyAudit?: TransparencyAuditSnapshot;
   evidence?: Evidence;
   sourceUrls: string[];
   scanDate: string;
@@ -406,6 +449,7 @@ export interface ContractAnalysisEvidence {
   fact_type: DocumentFactType | "page_text";
   page_number: number;
   exact_text: string;
+  source?: "extracted" | "ocr";
 }
 
 export interface ContractAnalysisLegalProvision {
@@ -442,6 +486,8 @@ export interface ContractLegalAnalysisInput {
     date: string;
     page_number: number;
     exact_text: string;
+    source: "extracted" | "ocr";
+    verified_for_legal_applicability: boolean;
   }>;
   contract_evidence: ContractAnalysisEvidence[];
   legal_provisions: ContractAnalysisLegalProvision[];
@@ -494,6 +540,9 @@ export type ContractContentRiskCategory =
   | "amendment_inconsistency"
   | "supporting_documents_missing"
   | "conflicting_clauses"
+  | "conflict_of_interest_indicators"
+  | "unusual_financial_arrangement"
+  | "integrity_risk_indicators"
   | "other";
 
 export interface ContractContentRiskDraft {

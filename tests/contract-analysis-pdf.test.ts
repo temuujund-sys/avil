@@ -22,6 +22,8 @@ const report: ContractLegalAnalysisReport = {
     date: "2025-03-15T00:00:00.000Z",
     page_number: 1,
     exact_text: "Гэрээ байгуулсан огноо: 2025-03-15",
+    source: "extracted",
+    verified_for_legal_applicability: true,
   }],
   findings: [{
     finding_title: "Төлбөрийн нөхцөлийг нягтлах",

@@ -1,64 +1,39 @@
 "use client";
 
-import { useMemo, useState, useSyncExternalStore, type FormEvent } from "react";
+import { useEffect, useMemo, useState, type FormEvent } from "react";
 import Link from "next/link";
 import { Building2, ExternalLink, Plus, Search, X } from "lucide-react";
-import seedOrganizations from "@/data/organizations.json";
-import type { Organization } from "@/types";
+import type { InstitutionType, Organization } from "@/types";
 
-const storageKey = "transparency-gap-ai.organizations";
-const storageReadError = "__ORGANIZATION_STORAGE_READ_ERROR__";
-const seedSnapshot = JSON.stringify(seedOrganizations);
-
-function isOrganizationList(value: unknown): value is Organization[] {
-  return Array.isArray(value) && value.every((item) =>
-    typeof item === "object" && item !== null &&
-    typeof item.id === "string" && typeof item.name === "string" &&
-    typeof item.website === "string" && typeof item.transparencyUrl === "string" &&
-    typeof item.createdAt === "string",
-  );
-}
+const institutionTypes: Array<{ value: InstitutionType; label: string }> = [
+  { value: "ministry", label: "Яам" },
+  { value: "local_government", label: "Орон нутгийн байгууллага" },
+  { value: "agency", label: "Агентлаг" },
+];
 
 export function OrganizationsPage() {
-  const savedOrganizations = useSyncExternalStore(
-    (notify) => {
-      window.addEventListener("storage", notify);
-      window.addEventListener("transparency-organizations-updated", notify);
-      return () => {
-        window.removeEventListener("storage", notify);
-        window.removeEventListener("transparency-organizations-updated", notify);
-      };
-    },
-    () => {
-      try {
-        return window.localStorage.getItem(storageKey) ?? seedSnapshot;
-      } catch (error) {
-        console.error("Байгууллагын хадгалсан өгөгдлийг уншиж чадсангүй.", error);
-        return storageReadError;
-      }
-    },
-    () => seedSnapshot,
-  );
-  const parsedOrganizations = useMemo(() => {
-    try {
-      const parsed: unknown = JSON.parse(savedOrganizations);
-      return isOrganizationList(parsed) ? parsed : seedOrganizations;
-    } catch {
-      return seedOrganizations;
-    }
-  }, [savedOrganizations]);
-  const isStoredDataValid = useMemo(() => {
-    try {
-      return isOrganizationList(JSON.parse(savedOrganizations));
-    } catch {
-      return false;
-    }
-  }, [savedOrganizations]);
-  const organizations = savedOrganizations === storageReadError ? seedOrganizations : parsedOrganizations;
+  const [organizations, setOrganizations] = useState<Organization[]>([]);
+  const [loadError, setLoadError] = useState("");
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState("Бүгд");
   const [isFormOpen, setIsFormOpen] = useState(false);
   const [message, setMessage] = useState("");
+
+  useEffect(() => {
+    let active = true;
+    void fetch("/api/organizations", { cache: "no-store" })
+      .then(async (response) => {
+        const payload = await response.json() as { organizations?: Organization[]; error?: string };
+        if (!response.ok || !Array.isArray(payload.organizations)) {
+          throw new Error(payload.error ?? "Байгууллагын мэдээллийг уншиж чадсангүй.");
+        }
+        if (active) setOrganizations(payload.organizations);
+      })
+      .catch((error: unknown) => {
+        if (active) setLoadError(error instanceof Error ? error.message : "Байгууллагын мэдээллийг уншиж чадсангүй.");
+      });
+    return () => { active = false; };
+  }, []);
 
   const categories = useMemo(() => ["Бүгд", ...new Set(organizations.map((org) => org.category).filter((value): value is string => Boolean(value)))], [organizations]);
   const filtered = organizations.filter((organization) => {
@@ -66,14 +41,16 @@ export function OrganizationsPage() {
     return text.includes(query.toLowerCase()) && (category === "Бүгд" || organization.category === category);
   });
 
-  function addOrganization(event: FormEvent<HTMLFormElement>) {
+  async function addOrganization(event: FormEvent<HTMLFormElement>): Promise<void> {
     event.preventDefault();
     const formData = new FormData(event.currentTarget);
     const name = String(formData.get("name") ?? "").trim();
     const website = String(formData.get("website") ?? "").trim();
     const transparencyUrl = String(formData.get("transparencyUrl") ?? "").trim();
     const categoryValue = String(formData.get("category") ?? "").trim();
-    if (!name || !website || !transparencyUrl) return;
+    const institutionTypeValue = String(formData.get("institutionType") ?? "");
+    const institutionType = institutionTypes.find((item) => item.value === institutionTypeValue)?.value;
+    if (!name || !website || !transparencyUrl || !institutionType) return;
 
     const nextOrganization: Organization = {
       id: crypto.randomUUID(),
@@ -81,12 +58,18 @@ export function OrganizationsPage() {
       website,
       transparencyUrl,
       category: categoryValue || undefined,
+      institutionType,
       createdAt: new Date().toISOString().slice(0, 10),
     };
-    const next = [nextOrganization, ...organizations];
     try {
-      window.localStorage.setItem(storageKey, JSON.stringify(next));
-      window.dispatchEvent(new Event("transparency-organizations-updated"));
+      const response = await fetch("/api/organizations", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(nextOrganization),
+      });
+      const payload = await response.json() as { error?: string };
+      if (!response.ok) throw new Error(payload.error ?? "Байгууллагыг хадгалж чадсангүй.");
+      setOrganizations((current) => [nextOrganization, ...current]);
       setMessage(`${name} байгууллагыг бүртгэлд нэмлээ.`);
       setIsFormOpen(false);
       event.currentTarget.reset();
@@ -105,8 +88,7 @@ export function OrganizationsPage() {
 
       <div className="principle-banner"><Building2 size={18} /><p><strong>Бүртгэлтэй байгууллага скан хийгдсэн гэсэн үг биш.</strong> Скан эхлүүлж, нотолгоо бүртгэсний дараа л үр дүн энд харагдана.</p></div>
       {message && <div className="inline-message" role="status">{message}<button type="button" onClick={() => setMessage("")} aria-label="Мэдэгдлийг хаах"><X size={15} /></button></div>}
-      {savedOrganizations === storageReadError && <div className="inline-message" role="alert">Хөтчийн хадгалалтад хандаж чадсангүй. Одоогоор seed өгөгдөл харуулж байна.</div>}
-      {savedOrganizations !== storageReadError && savedOrganizations !== seedSnapshot && !isStoredDataValid && <div className="inline-message" role="alert">Хадгалсан өгөгдлийн бүтэц тохирохгүй байна. Түр seed өгөгдөл харуулж байна.</div>}
+      {loadError && <div className="inline-message" role="alert">{loadError}</div>}
 
       <section className="panel organization-tools">
         <div className="search-control"><Search size={17} /><input aria-label="Байгууллага хайх" placeholder="Нэр, сайт эсвэл эх сурвалжаар хайх..." value={query} onChange={(event) => setQuery(event.target.value)} /></div>
@@ -145,7 +127,8 @@ export function OrganizationsPage() {
               <label>Байгууллагын нэр<input name="name" required maxLength={120} placeholder="Жишээ: Эрчим хүчний яам" /></label>
               <label>Албан ёсны сайт<input name="website" type="url" required placeholder="https://example.gov.mn" /></label>
               <label>Ил тод байдлын хуудас<input name="transparencyUrl" type="url" required placeholder="https://example.gov.mn/transparency" /></label>
-              <label>Байгууллагын төрөл <span className="optional">(сонголтоор)</span><input name="category" maxLength={80} placeholder="Яам, агентлаг..." /></label>
+              <label>Байгууллагын ангилал <span className="optional">(сонголтоор)</span><input name="category" maxLength={80} placeholder="Салбар, чиглэл..." /></label>
+              <label>Хуулийн байгууллагын төрөл<select name="institutionType" required defaultValue=""><option value="" disabled>Төрөл сонгоно уу</option>{institutionTypes.map((item) => <option value={item.value} key={item.value}>{item.label}</option>)}</select></label>
               <div className="modal-actions"><button className="button button-secondary" type="button" onClick={() => setIsFormOpen(false)}>Болих</button><button className="button button-primary" type="submit"><Plus size={16} />Бүртгэх</button></div>
             </form>
           </section>

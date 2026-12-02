@@ -1,4 +1,4 @@
-import { legalRequirements, organizations } from "@/lib/data";
+import { readLegalRequirements, readOrganizations, readScannerConfig } from "@/lib/crawler/storage";
 import { scanOrganization } from "@/lib/crawler/scan-service";
 import { persistScanResult, readAvailabilityData, readScanData } from "@/lib/crawler/storage";
 import type { Organization } from "@/types";
@@ -47,6 +47,11 @@ export async function POST(request: Request): Promise<Response> {
     return Response.json({ error: "organizationId талбарыг зөв оруулна уу." }, { status: 400 });
   }
 
+  const [organizations, legalRequirements, scannerConfig] = await Promise.all([
+    readOrganizations(),
+    readLegalRequirements(),
+    readScannerConfig(),
+  ]);
   const organization: Organization | undefined = organizations.find((item) => item.id === payload.organizationId);
   if (!organization) {
     return Response.json({ error: "Бүртгэлтэй байгууллага олдсонгүй." }, { status: 404 });
@@ -76,7 +81,13 @@ export async function POST(request: Request): Promise<Response> {
 
   scanInProgress = true;
   try {
-    const result = await scanOrganization(organization, legalRequirements);
+    const result = await scanOrganization(
+      organization,
+      legalRequirements,
+      {},
+      new Date(),
+      scannerConfig.freshnessDays,
+    );
     await persistScanResult(result.scan, result.findings, result.evidence, result.complianceIssues);
     return Response.json({
       scan: result.scan,

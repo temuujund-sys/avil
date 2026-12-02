@@ -326,7 +326,9 @@ test("passes page-numbered OCR text to analysis and hydrates its quote from the 
   };
   const preparation = prepareContractLegalAnalysis(document, [], []);
   assert.equal(preparation.status, "ready");
-  const pageEvidence = preparation.input?.contract_evidence.find((item) => item.fact_type === "page_text");
+  const pageEvidence = preparation.input?.contract_evidence.find((item) =>
+    item.fact_type === "page_text" && item.source === "ocr",
+  );
   assert.ok(pageEvidence);
   assert.equal(pageEvidence?.page_number, 12);
   assert.equal(pageEvidence?.exact_text, ocrText);
@@ -360,6 +362,124 @@ test("passes page-numbered OCR text to analysis and hydrates its quote from the 
   assert.equal(result.status, "completed");
   assert.equal(saved?.content_observations?.[0].contract_quote, ocrText);
   assert.equal(saved?.content_observations?.[0].contract_page, 12);
+});
+
+test("sends complete extracted and OCR text for every PDF page and validates a late-page quote", async () => {
+  const pages: UploadedAnalysisDocument["pages"] = Array.from({ length: 37 }, (_, index) => ({
+    pageNumber: index + 1,
+    text: `Хуудас ${index + 1}: ${"Энэ бол гэрээний заалт бөгөөд талуудын үүрэг, төлбөр, хүргэлтийн нөхцөлийг тодорхойлно.\n".repeat(90)}`,
+  }));
+  const ocrText = `37-р хуудасны OCR хавсралт: ${"Нэмэлт өөрчлөлтийн төлбөрийн зохицуулалтыг эх PDF-тэй тулгана.\n".repeat(20)}`;
+  pages[36] = { ...pages[36], ocrText, ocrStatus: "needs_review", ocrConfidence: 58 };
+  const contract: UploadedAnalysisDocument = {
+    ...makeDocument(""),
+    pageCount: 37,
+    extractedPageCount: 37,
+    pages,
+    facts: [],
+  };
+  const preparation = prepareContractLegalAnalysis(contract, [], []);
+  assert.equal(preparation.status, "ready");
+  assert.ok(preparation.input);
+
+  const pageText = (pageNumber: number, source: "extracted" | "ocr"): string =>
+    preparation.input!.contract_evidence
+      .filter((item) => item.page_number === pageNumber && item.source === source)
+      .sort((left, right) =>
+        Number(left.id.split("-").pop()) - Number(right.id.split("-").pop()),
+      )
+      .map((item) => item.exact_text)
+      .join("");
+  for (const page of pages) {
+    assert.equal(pageText(page.pageNumber, "extracted"), page.text);
+  }
+  assert.equal(pageText(37, "ocr"), ocrText);
+  assert.ok(preparation.input.contract_evidence.length > 30);
+
+  const ocrEvidence = preparation.input.contract_evidence.find((item) =>
+    item.page_number === 37 && item.source === "ocr",
+  );
+  assert.ok(ocrEvidence);
+  let saved: ContractLegalAnalysisReport | undefined;
+  const result = await executeAndPersistContractAnalysis(
+    contract,
+    preparation,
+    {
+      name: "test-gemini",
+      async analyzeContract(input) {
+        assert.equal(input.contract_evidence.length, preparation.input?.contract_evidence.length);
+        assert.equal(
+          input.contract_evidence.filter((item) => item.source === "ocr").map((item) => item.exact_text).join(""),
+          ocrText,
+        );
+        return {
+          content_observations: [{
+            title: "Нэмэлт өөрчлөлтийн нөхцөл",
+            observation: "Энэ нөхцөлийг эх PDF болон нэмэлттэй тулган нягтална.",
+            contract_evidence_id: ocrEvidence.id,
+            confidence: "low",
+          }],
+          content_risks: [],
+          findings: [],
+          missing_evidence: [],
+          limitations: [],
+          verification_steps: [],
+        };
+      },
+    },
+    async (report) => { saved = report; },
+  );
+
+  assert.equal(result.status, "completed");
+  assert.equal(saved?.content_observations?.[0].contract_quote, ocrEvidence.exact_text);
+  assert.equal(saved?.content_observations?.[0].contract_page, 37);
+  assert.ok(saved?.limitations.some((item) => item.includes("OCR итгэлцэл бага")));
+});
+
+test("does not truncate or send an oversized contract to Gemini", () => {
+  const contract: UploadedAnalysisDocument = {
+    ...makeDocument(""),
+    pages: [{ pageNumber: 1, text: "x".repeat(1_600_000) }],
+    facts: [],
+  };
+  const preparation = prepareContractLegalAnalysis(contract, [], []);
+  assert.equal(preparation.status, "not_called");
+  assert.equal(preparation.input, undefined);
+  assert.match(preparation.notCalledReason ?? "", /бүрэн эх.*хязгаараас хэтэрсэн/u);
+  assert.match(preparation.notCalledReason ?? "", /тайраагүй/u);
+});
+
+test("does not choose a legal version from an OCR-only date unless the user confirms it", () => {
+  const ocrText = [
+    "Гэрээ байгуулсан огноо: 2025-03-15",
+    "Төлбөрийн нөхцөл: гүйцэтгэгч хугацаанд хүргэлт төлнө.",
+  ].join("\n");
+  const pages = [{
+    pageNumber: 1,
+    text: "ЭТТ - ШИЛЭН КОМПАНИ",
+    ocrText,
+    ocrStatus: "success" as const,
+    ocrConfidence: 90,
+  }];
+  const contract: UploadedAnalysisDocument = {
+    ...makeDocument(""),
+    pages,
+    facts: extractDocumentFacts([{ pageNumber: 1, text: ocrText }]),
+  };
+  const { legalDocuments, provisions } = preparedFixture();
+  const unconfirmed = prepareContractLegalAnalysis(contract, legalDocuments, provisions);
+  assert.equal(unconfirmed.status, "ready");
+  assert.deepEqual(unconfirmed.input?.legal_provisions, []);
+  assert.equal(unconfirmed.eventDates[0]?.source, "ocr");
+  assert.equal(unconfirmed.eventDates[0]?.verified_for_legal_applicability, false);
+
+  const confirmed = prepareContractLegalAnalysis(contract, legalDocuments, provisions, {
+    confirmedSigningDate: "2025-03-15",
+  });
+  assert.equal(confirmed.status, "ready");
+  assert.ok(confirmed.input?.legal_provisions.some((item) =>
+    item.applicable_event_date?.startsWith("2025-03-15"),
+  ));
 });
 
 test("an image-only PDF is blocked before Gemini until OCR is available", async () => {
@@ -396,6 +516,20 @@ test("an image-only PDF is blocked before Gemini until OCR is available", async 
   assert.equal(result.status, "not_called");
   assert.equal(providerCalled, false);
   assert.equal(saved, undefined);
+
+  const partiallyOcrProcessed: UploadedAnalysisDocument = {
+    ...makeDocument(),
+    pageCount: 2,
+    extractedPageCount: 2,
+    pages: [
+      { pageNumber: 1, text: contractPageText },
+      { pageNumber: 2, text: "Скан хуудас", ocrText: "OCR хэсэг", ocrStatus: "pending" },
+    ],
+    facts: [],
+  };
+  const partialPreparation = prepareContractLegalAnalysis(partiallyOcrProcessed, [], []);
+  assert.equal(partialPreparation.status, "not_called");
+  assert.match(partialPreparation.notCalledReason ?? "", /OCR дуусаж/u);
 });
 
 test("rejects invented provision IDs and findings without page-backed contract evidence", () => {
@@ -492,7 +626,7 @@ test("excludes empty legal-library placeholders from Gemini legal references", (
   assert.deepEqual(preparation.input?.legal_provisions, []);
 });
 
-test("passes exact stored needs_review text and source to Gemini as unverified, without requiring a contract date", async () => {
+test("never sends needs_review legal text to Gemini, even when it matches the contract", async () => {
   await importLegalLibrarySeeds();
   const library = await readLegalLibraryData();
   const law = library.documents.find((item) => item.id === "seed-budget-law");
@@ -506,20 +640,21 @@ test("passes exact stored needs_review text and source to Gemini as unverified, 
   assert.equal(preparation.status, "ready");
   assert.deepEqual(preparation.eventDates, []);
   assert.ok(preparation.input);
+  assert.deepEqual(preparation.input.legal_provisions, []);
+  let capturedLegalProvisions: ContractLegalAnalysisInput["legal_provisions"] | undefined;
   let persistedReport: ContractLegalAnalysisReport | undefined;
   const provider = {
     name: "test-gemini",
     async analyzeContract(input: ContractLegalAnalysisInput) {
-      assert.equal(input.legal_provisions.length, 1);
-      assert.equal(input.legal_provisions[0].id, provision.id);
-      assert.equal(input.legal_provisions[0].exact_legal_text, provision.sourceText);
-      assert.equal(input.legal_provisions[0].article_number, "41.2.6");
-      assert.equal(input.legal_provisions[0].law_name, law.title);
-      assert.equal(input.legal_provisions[0].legal_source_url, law.sourceUrl);
-      assert.equal(input.legal_provisions[0].verification_status, "needs_review");
-      assert.equal(input.legal_provisions[0].legal_pdf_page, null);
-      assert.equal(input.legal_provisions[0].applicable_event_date, null);
-      return makeDraft(input);
+      capturedLegalProvisions = input.legal_provisions;
+      return {
+        content_observations: [],
+        content_risks: [],
+        findings: [],
+        missing_evidence: [],
+        limitations: [],
+        verification_steps: [],
+      };
     },
   };
   const result = await executeAndPersistContractAnalysis(
@@ -530,16 +665,11 @@ test("passes exact stored needs_review text and source to Gemini as unverified, 
   );
 
   assert.equal(result.status, "completed");
+  assert.deepEqual(capturedLegalProvisions, []);
   assert.ok(persistedReport);
-  assert.equal(persistedReport.findings[0].legal_provision_id, provision.id);
-  assert.equal(persistedReport.findings[0].legal_source_url, law.sourceUrl);
-  assert.equal(persistedReport.findings[0].exact_legal_text, provision.sourceText);
-  assert.equal(persistedReport.findings[0].legal_verification_status, "needs_review");
-  assert.equal(persistedReport.findings[0].legal_page, null);
-  assert.equal(persistedReport.findings[0].applicable_event_date, null);
-  assert.equal(persistedReport.findings[0].finding_status, "unverified");
+  assert.equal(persistedReport.findings.length, 0);
   assert.ok(persistedReport.extracted_facts.length > 0);
-  assert.ok(persistedReport.limitations.some((item) => item.includes("needs_review") && item.includes("unverified")));
+  assert.ok(persistedReport.missing_evidence.some((item) => item.includes("баталгаатай үйл явдлын огноо")));
 });
 
 test("provider failures do not persist a partial or success-shaped report", async () => {

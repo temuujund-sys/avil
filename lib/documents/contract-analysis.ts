@@ -1,4 +1,5 @@
 import { randomUUID } from "node:crypto";
+import { MAX_CONTRACT_ANALYSIS_INPUT_BYTES } from "@/lib/ai/contract-analysis-limits";
 import type {
   ContractAnalysisEvidence,
   ContractDateConfirmation,
@@ -13,18 +14,20 @@ import type {
   UploadedAnalysisDocument,
 } from "@/types";
 import { parseExplicitDate } from "@/lib/crawler/publication-date";
-import { getPageTextForAnalysis } from "@/lib/documents/pdf-page-text";
 import {
-  findPotentialLegalEvidenceMatches,
+  containsOnlyRepeatedShortPageText,
+  getAvailablePageTexts,
+  getPageTextForAnalysis,
+  hasExactPageText,
+  MIN_NATIVE_PAGE_TEXT_CHARACTERS,
+} from "@/lib/documents/pdf-page-text";
+import {
   findApplicableLegalEvidenceMatches,
   getApplicableLegalDocuments,
   type LegalEvidenceCandidate,
 } from "@/lib/documents/legal-comparison";
 
-const MAX_EVIDENCE_PAIRS = 30;
-const MAX_INPUT_CHARACTERS = 60_000;
-const MAX_CONTRACT_PASSAGE_CHARACTERS = 3_000;
-const MAX_PROVISION_CHARACTERS = 8_000;
+const MAX_PAGE_EVIDENCE_CHARACTERS = 1_500;
 
 export type ContractAnalysisPreparationStatus = "ready" | "not_called";
 
@@ -58,7 +61,7 @@ function hasExactPageEvidence(document: UploadedAnalysisDocument, fact: Document
     fact.exactText.trim().length > 0 &&
     document.pages.some((page) =>
       page.pageNumber === fact.pageNumber &&
-      getPageTextForAnalysis(page).includes(fact.exactText),
+      hasExactPageText(page, fact.exactText),
     );
 }
 
@@ -78,6 +81,25 @@ function hasExactLegalSource(document: LegalLibraryDocument, provision: LegalPro
   return extractedSource.includes(provision.sourceText.trim());
 }
 
+function hasApplicableVerifiedVersion(
+  match: LegalEvidenceCandidate,
+  eventDateValue: string,
+): boolean {
+  const effectiveFrom = parseExplicitDate(
+    match.provision.effectiveFrom?.trim() || match.legalDocument.effectiveDate || "",
+  );
+  const effectiveToValue =
+    match.provision.effectiveTo?.trim() || match.legalDocument.replacementDate || null;
+  const effectiveTo = effectiveToValue ? parseExplicitDate(effectiveToValue) : undefined;
+  const eventDate = parseExplicitDate(eventDateValue);
+  return (match.provision.verificationStatus ?? match.legalDocument.verificationStatus) === "verified" &&
+    Boolean(effectiveFrom && eventDate) &&
+    (!effectiveToValue || Boolean(effectiveTo)) &&
+    Boolean(effectiveFrom && eventDate &&
+      Date.parse(effectiveFrom) <= Date.parse(eventDate) &&
+      (!effectiveTo || Date.parse(eventDate) < Date.parse(effectiveTo)));
+}
+
 function eventDateFacts(document: UploadedAnalysisDocument): ContractLegalAnalysisInput["event_dates"] {
   const eventFacts = document.facts.filter((fact) =>
     fact.type === "signing_date" || fact.type === "effective_date",
@@ -89,34 +111,70 @@ function eventDateFacts(document: UploadedAnalysisDocument): ContractLegalAnalys
     const date = parseExplicitDate(fact.value);
     if (!date) continue;
     const key = `${fact.type}:${date}`;
+    const sourcePage = document.pages.find((page) =>
+      page.pageNumber === fact.pageNumber && page.text.includes(fact.exactText),
+    );
+    const source = sourcePage ? "extracted" : "ocr";
+    const current = uniqueDates.get(key);
+    if (current?.source === "extracted" && source === "ocr") continue;
     uniqueDates.set(key, {
       fact_type: fact.type,
       date,
       page_number: fact.pageNumber,
       exact_text: fact.exactText,
+      source,
+      verified_for_legal_applicability: source === "extracted",
     });
   }
   return [...uniqueDates.values()];
 }
 
-function toContractEvidence(fact: DocumentFact): ContractAnalysisEvidence {
+function toContractEvidence(
+  document: UploadedAnalysisDocument,
+  fact: DocumentFact,
+): ContractAnalysisEvidence {
+  const page = document.pages.find((item) => item.pageNumber === fact.pageNumber);
+  const source = page?.text.includes(fact.exactText)
+    ? "extracted"
+    : page?.ocrText?.includes(fact.exactText)
+      ? "ocr"
+      : undefined;
   return {
     id: fact.id,
     fact_type: fact.type,
     page_number: fact.pageNumber,
-    exact_text: fact.exactText.slice(0, MAX_CONTRACT_PASSAGE_CHARACTERS),
+    exact_text: fact.exactText,
+    ...(source ? { source } : {}),
   };
 }
 
-function toPageEvidence(page: UploadedAnalysisDocument["pages"][number]): ContractAnalysisEvidence | undefined {
-  const exactText = getPageTextForAnalysis(page).slice(0, 1_200);
-  if (!exactText) return undefined;
-  return {
-    id: `page-text-${page.pageNumber}`,
-    fact_type: "page_text",
-    page_number: page.pageNumber,
-    exact_text: exactText,
-  };
+function splitPageText(text: string): string[] {
+  const chunks: string[] = [];
+  let offset = 0;
+  while (offset < text.length) {
+    let end = Math.min(offset + MAX_PAGE_EVIDENCE_CHARACTERS, text.length);
+    if (end < text.length) {
+      const lineBreak = text.lastIndexOf("\n", end - 1);
+      const wordBreak = text.lastIndexOf(" ", end - 1);
+      const boundary = Math.max(lineBreak, wordBreak);
+      if (boundary > offset + MAX_PAGE_EVIDENCE_CHARACTERS * 0.6) end = boundary + 1;
+    }
+    chunks.push(text.slice(offset, end));
+    offset = end;
+  }
+  return chunks;
+}
+
+function toPageEvidence(page: UploadedAnalysisDocument["pages"][number]): ContractAnalysisEvidence[] {
+  return getAvailablePageTexts(page).flatMap(({ source, text }) =>
+    splitPageText(text).map((exactText, index) => ({
+      id: `page-${page.pageNumber}-${source}-${index + 1}`,
+      fact_type: "page_text" as const,
+      page_number: page.pageNumber,
+      exact_text: exactText,
+      source,
+    })),
+  );
 }
 
 function makeInput(
@@ -162,6 +220,10 @@ export function prepareContractLegalAnalysis(
   if (reviewOcrPages > 0) {
     limitations.push(`${reviewOcrPages} хуудасны OCR итгэлцэл бага тул эх PDF-тэй тулган хянах шаардлагатай.`);
   }
+  const failedOcrPages = document.pages.filter((page) => page.ocrStatus === "failed").length;
+  if (failedOcrPages > 0) {
+    limitations.push(`${failedOcrPages} хуудасны OCR амжилтгүй; тэдгээрээс танигдаагүй текстийг шинжлэх боломжгүй.`);
+  }
   const confirmedDate = options.confirmedSigningDate
     ? parseExplicitDate(options.confirmedSigningDate)
     : undefined;
@@ -198,6 +260,28 @@ export function prepareContractLegalAnalysis(
       limitations: [...limitations, "PDF-ийн үндсэн агуулга уншигдаагүй тул Gemini-д шинжилгээний хүсэлт илгээгээгүй."],
     };
   }
+  const repeatedNativeText = containsOnlyRepeatedShortPageText(document.pages);
+  const incompleteOcrPages = document.pages.filter((page) =>
+    (page.text.trim().length < MIN_NATIVE_PAGE_TEXT_CHARACTERS || repeatedNativeText) &&
+    (
+      page.ocrStatus === "pending" ||
+      page.ocrStatus === "processing" ||
+      page.ocrStatus === "failed"
+    ),
+  );
+  if (incompleteOcrPages.length > 0) {
+    const pageNumbers = incompleteOcrPages.map((page) => page.pageNumber).join(", ");
+    const notCalledReason = `OCR шаардлагатай ${incompleteOcrPages.length} хуудсанд танигдсан эх бүрэн байхгүй (хуудас: ${pageNumbers}). OCR дуусаж, үр дүн хадгалагдсаны дараа Gemini шинжилгээг ажиллуулна.`;
+    return {
+      status: "not_called",
+      eventDates: [],
+      confirmedSigningDate,
+      legalApplicabilityVerified: false,
+      notCalledReason,
+      missingEvidence: ["OCR дутуу хуудсуудын текстийг эх PDF-тэй тулган хадгалах шаардлагатай."],
+      limitations: [...limitations, notCalledReason],
+    };
+  }
   if (document.extractionError && document.extractedPageCount === 0) {
     return {
       status: "not_called",
@@ -211,18 +295,49 @@ export function prepareContractLegalAnalysis(
   }
 
   const eventDates = eventDateFacts(document);
+  const rawPageTextCharacters = document.pages.reduce((total, page) =>
+    total + page.text.length + (page.ocrText?.length ?? 0), 0);
+  const rawPageTextBytes = rawPageTextCharacters > MAX_CONTRACT_ANALYSIS_INPUT_BYTES
+    ? MAX_CONTRACT_ANALYSIS_INPUT_BYTES + 1
+    : document.pages.reduce((total, page) =>
+      total +
+      new TextEncoder().encode(page.text).byteLength +
+      new TextEncoder().encode(page.ocrText ?? "").byteLength,
+    0);
+  if (rawPageTextBytes > MAX_CONTRACT_ANALYSIS_INPUT_BYTES) {
+    const notCalledReason = `Гэрээний бүрэн эх Gemini-ийн ${MAX_CONTRACT_ANALYSIS_INPUT_BYTES.toLocaleString("en-US")} байтын аюулгүй оролтын хязгаараас хэтэрсэн тул хүсэлт илгээгээгүй. Эх текстийг тайраагүй, хэсэг хасаж шинжлээгүй.`;
+    return {
+      status: "not_called",
+      eventDates,
+      confirmedSigningDate,
+      legalApplicabilityVerified: false,
+      notCalledReason,
+      missingEvidence: ["Бүрэн PDF эх аюулгүй хүсэлтийн хэмжээнээс хэтэрсэн; тайланг бүх эх багтаах боломжтой орчинд шинжлүүлэх шаардлагатай."],
+      limitations: [...limitations, notCalledReason],
+    };
+  }
+  const verifiedSourceEventDates = eventDates.filter((eventDate) =>
+    eventDate.verified_for_legal_applicability,
+  );
   const matchingEventDates = [
-    ...eventDates.filter((eventDate) =>
+    ...verifiedSourceEventDates.filter((eventDate) =>
       confirmedSigningDate ? eventDate.fact_type === "effective_date" : true,
     ).map((eventDate) => eventDate.date),
     ...(confirmedSigningDate ? [confirmedSigningDate.date] : []),
   ];
   const missingEvidence: string[] = [];
-  if (!eventDates.some((eventDate) => eventDate.fact_type === "signing_date") && !confirmedSigningDate) {
+  if (!verifiedSourceEventDates.some((eventDate) => eventDate.fact_type === "signing_date") && !confirmedSigningDate) {
     missingEvidence.push("Гарын үсэг зурсан огноог PDF-ээс ялгаагүй, хэрэглэгчээр баталгаажуулаагүй; эх гэрээнээс нягтлах шаардлагатай.");
   }
   if (matchingEventDates.length === 0) {
     missingEvidence.push("Хуулийн хувилбар сонгох баталгаатай үйл явдлын огноо байхгүй; хууль зүйн хэрэглээ unverified.");
+  }
+  if (
+    eventDates.some((eventDate) => !eventDate.verified_for_legal_applicability) &&
+    !confirmedSigningDate &&
+    verifiedSourceEventDates.length === 0
+  ) {
+    limitations.push("OCR-оор таньсан огноо эх PDF-ээр баталгаажаагүй тул хуулийн редакц сонгоход ашиглаагүй; огноог хэрэглэгчээр баталгаажуулна уу.");
   }
   if (document.extractionStatus !== "parsed") {
     missingEvidence.push("PDF-ийн текст дутуу, OCR шаардлагатай эсвэл уншигдаагүй; зөвхөн задлагдсан хэсэгт шинжилгээ хязгаарлагдана.");
@@ -240,17 +355,6 @@ export function prepareContractLegalAnalysis(
       (provision.verificationStatus ?? parent.verificationStatus) === "verified" &&
       hasExactLegalSource(parent, provision);
   });
-  const reviewDocuments = legalDocuments.filter((legalDocument) =>
-    legalDocument.verificationStatus === "needs_review" &&
-    isOfficialLegalinfoUrl(legalDocument.sourceUrl) &&
-    (legalDocument.extractionStatus === "provided_text" || legalDocument.extractionStatus === "parsed"),
-  );
-  const reviewProvisions = provisions.filter((provision) => {
-    const parent = reviewDocuments.find((item) => item.id === provision.legalDocumentId);
-    return parent !== undefined &&
-      (provision.verificationStatus ?? parent.verificationStatus) === "needs_review" &&
-      hasExactLegalSource(parent, provision);
-  });
   const validFacts = document.facts.filter((fact) => hasExactPageEvidence(document, fact));
 
   const verifiedMatches = matchingEventDates.flatMap((eventDate) => {
@@ -264,25 +368,13 @@ export function prepareContractLegalAnalysis(
     );
     return matches.filter((match) =>
       Boolean(match.provision.articleNumber) &&
-      match.provision.sourceText.length <= MAX_PROVISION_CHARACTERS &&
-      match.fact.exactText.length <= MAX_CONTRACT_PASSAGE_CHARACTERS &&
+      hasApplicableVerifiedVersion(match, eventDate) &&
       isOfficialLegalinfoUrl(match.legalDocument.sourceUrl),
     );
   });
 
-  const reviewMatches = findPotentialLegalEvidenceMatches(
-    { ...document, facts: validFacts },
-    reviewDocuments,
-    reviewProvisions,
-  ).filter((match) =>
-    Boolean(match.provision.articleNumber) &&
-    match.provision.sourceText.length <= MAX_PROVISION_CHARACTERS &&
-    match.fact.exactText.length <= MAX_CONTRACT_PASSAGE_CHARACTERS &&
-    isOfficialLegalinfoUrl(match.legalDocument.sourceUrl),
-  ).map((match) => ({ ...match, applicableEventDate: null }));
-
   type PreparedMatch = LegalEvidenceCandidate & { applicableEventDate: string | null };
-  const candidateMatches: PreparedMatch[] = [...verifiedMatches, ...reviewMatches];
+  const candidateMatches: PreparedMatch[] = verifiedMatches;
   if (matchingEventDates.some((date) =>
     getApplicableLegalDocuments(officialDocuments, date).length === 0,
   )) {
@@ -296,35 +388,29 @@ export function prepareContractLegalAnalysis(
     `${match.applicableEventDate}:${match.legalDocument.id}:${match.provision.id}:${match.fact.id}`,
     match,
   ])).values()];
-  const selectedMatches = deduplicatedMatches.slice(0, MAX_EVIDENCE_PAIRS);
-  if (selectedMatches.some((match) =>
-    (match.provision.verificationStatus ?? match.legalDocument.verificationStatus) === "needs_review",
-  )) {
-    limitations.push("needs_review эх текстийн албан эх сурвалж, редакц болон хүчинтэй хугацааг баталгаажуулаагүй; эдгээр заалтад тулгуурласан үр дүн unverified байна.");
-  }
 
-  function makeSelectedInput(matches: typeof selectedMatches): ContractLegalAnalysisInput {
+  function makeSelectedInput(matches: PreparedMatch[]): ContractLegalAnalysisInput {
     const evidence = new Map<string, ContractAnalysisEvidence>();
     const legalProvisions = new Map<string, ContractLegalAnalysisInput["legal_provisions"][number]>();
     for (const match of matches) {
-      evidence.set(match.fact.id, toContractEvidence(match.fact));
+      evidence.set(match.fact.id, toContractEvidence(document, match.fact));
     }
     for (const fact of validFacts) {
-      if (evidence.size >= MAX_EVIDENCE_PAIRS) break;
-      if (!evidence.has(fact.id)) evidence.set(fact.id, toContractEvidence(fact));
+      if (!evidence.has(fact.id)) evidence.set(fact.id, toContractEvidence(document, fact));
     }
     for (const page of document.pages) {
-      if (evidence.size >= MAX_EVIDENCE_PAIRS) break;
-      const pageEvidence = toPageEvidence(page);
-      if (pageEvidence && !evidence.has(pageEvidence.id)) evidence.set(pageEvidence.id, pageEvidence);
+      for (const pageEvidence of toPageEvidence(page)) {
+        if (!evidence.has(pageEvidence.id)) evidence.set(pageEvidence.id, pageEvidence);
+      }
     }
     for (const match of matches) {
       const sourceUrl = match.legalDocument.sourceUrl;
       const articleNumber = match.provision.articleNumber;
       if (!isOfficialLegalinfoUrl(sourceUrl) || !articleNumber) continue;
       const verificationStatus = match.provision.verificationStatus ?? match.legalDocument.verificationStatus;
-      const effectiveFrom = match.provision.effectiveFrom ?? match.legalDocument.effectiveDate;
-      const effectiveTo = match.provision.effectiveTo ?? match.legalDocument.replacementDate;
+      const effectiveFrom = match.provision.effectiveFrom?.trim() || match.legalDocument.effectiveDate || null;
+      const effectiveTo =
+        match.provision.effectiveTo?.trim() || match.legalDocument.replacementDate || null;
       const legalEffectiveDate = effectiveFrom ? parseExplicitDate(effectiveFrom) ?? null : null;
       const legalKey = `${match.applicableEventDate ?? "unverified"}:${match.provision.id}`;
       legalProvisions.set(legalKey, {
@@ -349,32 +435,26 @@ export function prepareContractLegalAnalysis(
       document,
       eventDates,
       confirmedSigningDate,
-      [...evidence.values()].slice(0, MAX_EVIDENCE_PAIRS),
+      [...evidence.values()],
       [...legalProvisions.values()],
       missingEvidence,
       limitations,
     );
   }
 
-  let input = makeSelectedInput(selectedMatches);
-  while (JSON.stringify(input).length > MAX_INPUT_CHARACTERS && selectedMatches.length > 0) {
-    selectedMatches.pop();
-    input = makeSelectedInput(selectedMatches);
-  }
-  if (JSON.stringify(input).length > MAX_INPUT_CHARACTERS) {
-    const boundedFacts = validFacts.slice(0, 5);
-    input = makeInput(
-      document,
+  const input = makeSelectedInput(deduplicatedMatches);
+  const inputBytes = new TextEncoder().encode(JSON.stringify(input)).byteLength;
+  if (inputBytes > MAX_CONTRACT_ANALYSIS_INPUT_BYTES) {
+    const notCalledReason = `Гэрээний бүрэн эх Gemini-ийн ${MAX_CONTRACT_ANALYSIS_INPUT_BYTES.toLocaleString("en-US")} байтын аюулгүй оролтын хязгаараас хэтэрсэн тул хүсэлт илгээгээгүй. Эх текстийг тайраагүй, хэсэг хасаж шинжлээгүй.`;
+    return {
+      status: "not_called",
       eventDates,
       confirmedSigningDate,
-      boundedFacts.map(toContractEvidence),
-      [],
-      [...missingEvidence, "Гэрээний эх эшлэлүүд Gemini-ийн аюулгүй оролтын хязгаарт багтаагүй тул нэмэлт эшлэлүүдийг хассан."],
-      limitations,
-    );
-  }
-  if (deduplicatedMatches.length > selectedMatches.length) {
-    limitations.push("Gemini-ийн оролтын хэмжээг хязгаарлахын тулд зөвхөн хамгийн өндөр хамааралтай эхүүдийг сонгосон.");
+      legalApplicabilityVerified: false,
+      notCalledReason,
+      missingEvidence: [...missingEvidence, "Бүрэн PDF эх аюулгүй хүсэлтийн хэмжээнээс хэтэрсэн; тайланг бүх эх багтаах боломжтой орчинд шинжлүүлэх шаардлагатай."],
+      limitations: [...limitations, notCalledReason],
+    };
   }
   const legalApplicabilityVerified = matchingEventDates.length > 0 &&
     input.legal_provisions.length > 0 &&

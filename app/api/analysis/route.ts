@@ -1,8 +1,13 @@
 import { executeAiAnalysis } from "@/lib/ai/analyzer";
 import { configureAiProvider } from "@/lib/ai/configuration";
 import { buildAiAnalysisInput } from "@/lib/ai/context";
-import { legalRequirements, organizations } from "@/lib/data";
-import { persistAiAnalysis, readAiAnalyses, readScanData } from "@/lib/crawler/storage";
+import {
+  persistAiAnalysis,
+  readAiAnalyses,
+  readLegalRequirements,
+  readOrganizations,
+  readScanData,
+} from "@/lib/crawler/storage";
 
 const MAX_REQUEST_BYTES = 16 * 1024;
 const analysisInProgress = new Set<string>();
@@ -81,7 +86,12 @@ export async function POST(request: Request): Promise<Response> {
 
   analysisInProgress.add(scanId);
   try {
-    const [data, existingAnalyses] = await Promise.all([readScanData(), readAiAnalyses()]);
+    const [data, existingAnalyses, organizations, legalRequirements] = await Promise.all([
+      readScanData(),
+      readAiAnalyses(),
+      readOrganizations(),
+      readLegalRequirements(),
+    ]);
     const scan = data.scans.find((item) => item.id === scanId);
     if (!scan) return Response.json({ error: "Скан олдсонгүй." }, { status: 404 });
 

@@ -369,6 +369,9 @@ const CONTRACT_CONTENT_RISK_CATEGORY_LABELS: Record<
   amendment_inconsistency: "Нэмэлт гэрээний өөрчлөлт",
   supporting_documents_missing: "Дэмжих баримт",
   conflicting_clauses: "Заалтуудын зөрүү",
+  conflict_of_interest_indicators: "Ашиг сонирхлын зөрчлийн шалгах сэжүүр",
+  unusual_financial_arrangement: "Ер бусын санхүүгийн зохицуулалт",
+  integrity_risk_indicators: "Шударга байдлын эрсдэлийн шалгах сэжүүр",
   other: "Бусад нөхцөл",
 };
 

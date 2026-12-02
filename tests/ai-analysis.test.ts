@@ -59,13 +59,38 @@ const contractInput: ContractLegalAnalysisInput = {
     date: "2025-03-15T00:00:00.000Z",
     page_number: 1,
     exact_text: "Гэрээ байгуулсан огноо: 2025-03-15",
+    source: "extracted",
+    verified_for_legal_applicability: true,
   }],
-  contract_evidence: [{
-    id: "contract-evidence-1",
-    fact_type: "payment_condition",
-    page_number: 2,
-    exact_text: "Төлбөрийн нөхцөл: гүйцэтгэгч хугацаанд хүргэлт төлнө.",
-  }],
+  contract_evidence: [
+    {
+      id: "contract-evidence-1",
+      fact_type: "payment_condition",
+      page_number: 2,
+      exact_text: "Төлбөрийн нөхцөл: гүйцэтгэгч хугацаанд хүргэлт төлнө.",
+    },
+    {
+      id: "page-1-extracted-1",
+      fact_type: "page_text",
+      page_number: 1,
+      exact_text: "Гэрээ байгуулсан огноо: 2025-03-15",
+      source: "extracted",
+    },
+    {
+      id: "page-1-ocr-1",
+      fact_type: "page_text",
+      page_number: 1,
+      exact_text: "OCR: Гэрээний нэмэлт нөхцөл.",
+      source: "ocr",
+    },
+    {
+      id: "page-2-extracted-1",
+      fact_type: "page_text",
+      page_number: 2,
+      exact_text: "Төлбөрийн нөхцөл: гүйцэтгэгч хугацаанд хүргэлт төлнө.",
+      source: "extracted",
+    },
+  ],
   legal_provisions: [{
     id: "provision-evidence-1",
     legal_document_id: "law-1",
@@ -201,6 +226,22 @@ test("Gemini contract request receives exact, page-referenced evidence with a st
     limitations: ["Зөвхөн өгсөн эхүүдийг харьцуулсан."],
     verification_steps: ["Эх PDF-ийг хуудсаар тулгах."],
   });
+});
+
+test("Gemini refuses an oversized full-contract request instead of truncating it", async () => {
+  let fetchCalled = false;
+  const provider = new GeminiAnalysisProvider("test-key", async () => {
+    fetchCalled = true;
+    return Response.json({});
+  });
+  await assert.rejects(
+    provider.analyzeContract({
+      ...contractInput,
+      limitations: ["x".repeat(5 * 1024 * 1024)],
+    }),
+    (error: unknown) => error instanceof AiProviderError && error.code === "AI_INPUT_TOO_LARGE",
+  );
+  assert.equal(fetchCalled, false);
 });
 
 test("Gemini error responses map model, credential, and rate-limit failures safely", async () => {

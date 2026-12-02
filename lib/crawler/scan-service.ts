@@ -1,13 +1,9 @@
-import scannerConfig from "@/data/scanner-config.json";
 import type { ComplianceIssue, CrawlCoverage, Evidence, Finding, LegalRequirement, Organization, ScanResult } from "@/types";
 import { matchRequirements, toEvidence } from "@/lib/crawler/requirement-matcher";
 import { scanWebsite, type ScannerDependencies, type WebsiteScan } from "@/lib/crawler/website-scanner";
 import { detectComplianceIssues } from "@/lib/crawler/compliance-checker";
 
-if (!Number.isSafeInteger(scannerConfig.freshnessDays) || scannerConfig.freshnessDays < 1) {
-  throw new Error("data/scanner-config.json freshnessDays нь эерэг бүхэл тоо байх ёстой.");
-}
-export const DEFAULT_FRESHNESS_DAYS = scannerConfig.freshnessDays;
+export const DEFAULT_FRESHNESS_DAYS = 365;
 export const SCAN_SCOPE = "Бүртгэсэн эх сурвалж болон тухайн домэйн доторх холбоотой хуудсууд (дээд тал нь 12 хуудас, гүн 2), илэрсэн баримтын холбоос (8 хүртэл; PDF 3 хүртэл, PDF болон хүснэгт тус бүр 5 MB хүртэл). Нэг скан 60 секунд, HTML хариу 2 MB, PDF текст задлалт 20 хуудас ба 3.5 секундээр, хүснэгтийн задлалт 20 ажлын хуудас, 500 мөр, 10,000 нүд, 8 секундээр хязгаарлагдана. Энэ нь бүтэн сайтын шалгалт биш.";
 
 export interface OrganizationScan {
@@ -42,6 +38,7 @@ export async function scanOrganization(
   requirements: LegalRequirement[],
   dependencies: ScannerDependencies = {},
   now = new Date(),
+  freshnessDays = DEFAULT_FRESHNESS_DAYS,
 ): Promise<OrganizationScan> {
   const startedAt = now.toISOString();
   const websiteScan = await scanWebsite(organization.transparencyUrl, dependencies);
@@ -49,11 +46,11 @@ export async function scanOrganization(
   const matches = matchRequirements(websiteScan.pages, requirements, websiteScan.linkChecks);
   const resultId = crypto.randomUUID();
   const evidence = matches.map((match) => toEvidence(match, resultId, organization.id, capturedAt));
-  const complianceIssues = detectComplianceIssues(websiteScan, organization, resultId, DEFAULT_FRESHNESS_DAYS, now);
+  const complianceIssues = detectComplianceIssues(websiteScan, organization, resultId, freshnessDays, now);
   const findings = requirements.map((requirement): Finding => {
     const requirementEvidence = evidence.filter((item) => item.requirementId === requirement.id);
     const configured = requirement.keywords.some((keyword) => keyword.trim().length > 0);
-    const status = deriveFindingStatus(requirementEvidence, websiteScan.coverage, configured, DEFAULT_FRESHNESS_DAYS, now);
+    const status = deriveFindingStatus(requirementEvidence, websiteScan.coverage, configured, freshnessDays, now);
     const sourceUrls = Array.from(new Set([
       ...requirementEvidence.map((item) => item.url),
       ...(requirementEvidence.length === 0 ? websiteScan.attemptedUrls : []),
@@ -61,7 +58,7 @@ export async function scanOrganization(
     const explanation = status === "published"
       ? `Түлхүүр үгийн хамааралтай агуулга олдсон. Энэ нь хуулийн шаардлагад нийцсэн эсэхийг дангаараа батлахгүй.`
       : status === "outdated"
-        ? `Олдсон мэдээллийн нийтэлсэн огноо тохируулсан ${DEFAULT_FRESHNESS_DAYS} хоногийн хугацаанаас хуучин байна. Одоогийн нийцлийг энэ ажиглалтаар тогтоохгүй.`
+        ? `Олдсон мэдээллийн нийтэлсэн огноо тохируулсан ${freshnessDays} хоногийн хугацаанаас хуучин байна. Одоогийн нийцлийг энэ ажиглалтаар тогтоохгүй.`
         : status === "not_found"
           ? `Амжилттай шалгасан URL-уудын хамрах хүрээнд түлхүүр үгийн хамааралтай мэдээлэл илрээгүй. Энэ нь зөрчил эсвэл авлигын нотолгоо биш.`
           : `Төлөв баталгаажаагүй: мэдээлэл олдоогүй гэж дүгнэхэд crawl хамрах хүрээ хүрэлцээгүй. ${websiteScan.coverage.limitations[0] ?? websiteScan.errors[0] ?? websiteScan.warnings[0] ?? "Нэмэлт хуудас болон баримтыг шалгах шаардлагатай."}`;

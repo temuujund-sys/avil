@@ -1,5 +1,9 @@
-import { legalRequirements, organizations } from "@/lib/data";
-import { readAiAnalyses, readScanData } from "@/lib/crawler/storage";
+import {
+  readAiAnalyses,
+  readLegalRequirements,
+  readOrganizations,
+  readScanData,
+} from "@/lib/crawler/storage";
 import { buildInformationRequestDraft, buildScanReport } from "@/lib/reports/report-builder";
 import { generateReportPdf } from "@/lib/reports/pdf-generator";
 
@@ -16,7 +20,12 @@ export async function GET(request: Request): Promise<Response> {
   }
 
   try {
-    const [data, analyses] = await Promise.all([readScanData(), readAiAnalyses()]);
+    const [data, analyses, organizations, legalRequirements] = await Promise.all([
+      readScanData(),
+      readAiAnalyses(),
+      readOrganizations(),
+      readLegalRequirements(),
+    ]);
     const scan = data.scans.find((item) => item.id === scanId);
     if (!scan) return Response.json({ error: "Скан олдсонгүй." }, { status: 404 });
 

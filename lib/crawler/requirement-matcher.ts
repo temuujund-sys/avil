@@ -33,16 +33,12 @@ export function matchRequirements(
   documentChecks: ScannedLinkCheck[] = [],
 ): MatchedEvidence[] {
   const matches: MatchedEvidence[] = [];
-  const documentChecksByUrl = new Map(
-    documentChecks.filter((check) => check.isDocument).map((check) => [decodeURIComponentSafe(check.url), check]),
-  );
   for (const requirement of requirements) {
     const keywords = requirement.keywords.map((keyword) => keyword.trim()).filter(Boolean);
     for (const page of pages) {
       const reasons = new Set<string>();
       const matchingKeywords: string[] = [];
       let snippet = "";
-      let documentUrl: string | undefined;
 
       for (const keyword of keywords) {
         const normalizedKeyword = normalize(keyword);
@@ -50,20 +46,13 @@ export function matchRequirements(
         const headingMatch = page.headings.some((heading) => normalize(heading).includes(normalizedKeyword));
         const paragraphMatch = page.paragraphs.some((paragraph) => normalize(paragraph).includes(normalizedKeyword));
         const bodyMatch = normalize(page.textContent).includes(normalizedKeyword);
-        const matchingLink = page.links.find((link) =>
-          normalize(`${link.text} ${decodeURIComponentSafe(link.url)}`).includes(normalizedKeyword),
-        );
         if (titleMatch) reasons.add(`Хуудасны гарчигт “${keyword}” илэрсэн.`);
         if (headingMatch) reasons.add(`Дэд гарчигт “${keyword}” илэрсэн.`);
         if (paragraphMatch || (bodyMatch && !headingMatch)) reasons.add(`Хуудасны текстэд “${keyword}” илэрсэн.`);
-        if (matchingLink) {
-          reasons.add(`Холбоосын нэр эсвэл файлын нэрд “${keyword}” илэрсэн.`);
-          if (matchingLink.isDocument) documentUrl = matchingLink.url;
-        }
-        if (titleMatch || headingMatch || paragraphMatch || bodyMatch || matchingLink) {
+        if (titleMatch || headingMatch || paragraphMatch || bodyMatch) {
           matchingKeywords.push(keyword);
           if (!snippet) {
-            const source = titleMatch ? page.title : paragraphMatch ? page.paragraphs.find((p) => normalize(p).includes(normalizedKeyword)) ?? page.textContent : matchingLink?.text ?? page.textContent;
+            const source = titleMatch ? page.title : paragraphMatch ? page.paragraphs.find((p) => normalize(p).includes(normalizedKeyword)) ?? page.textContent : page.textContent;
             snippet = snippetAround(source, keyword);
           }
         }
@@ -74,11 +63,8 @@ export function matchRequirements(
           requirementId: requirement.id,
           sourceUrl: page.url,
           pageTitle: page.title,
-          documentUrl,
           snippet,
           httpStatus: page.httpStatus,
-          extractionStatus: documentUrl ? documentChecksByUrl.get(decodeURIComponentSafe(documentUrl))?.extractionStatus : undefined,
-          extractedTextLength: documentUrl ? documentChecksByUrl.get(decodeURIComponentSafe(documentUrl))?.extractedTextLength : undefined,
           publishedAt: page.publishedAt,
           matchReasons: Array.from(reasons),
         });
@@ -101,7 +87,6 @@ export function matchRequirements(
       !extractedText.trim()
     ) continue;
 
-    const filenameAndLabel = normalize(`${document.label} ${decodeURIComponentSafe(document.url)}`);
     const normalizedExtractedText = normalize(extractedText);
     for (const requirement of requirements) {
       const reasons = new Set<string>();
@@ -111,11 +96,9 @@ export function matchRequirements(
         const normalizedKeyword = normalize(keyword);
         const titleMatch = normalize(pdf?.title ?? "").includes(normalizedKeyword);
         const textMatch = normalizedExtractedText.includes(normalizedKeyword);
-        const filenameMatch = filenameAndLabel.includes(normalizedKeyword);
         if (titleMatch) reasons.add(`Баримтын гарчигт “${keyword}” илэрсэн.`);
         if (textMatch) reasons.add(`Баримтын задласан текстэд “${keyword}” илэрсэн.`);
-        if (filenameMatch) reasons.add(`Баримтын холбоосын нэр эсвэл файлын нэрд “${keyword}” илэрсэн.`);
-        if (titleMatch || textMatch || filenameMatch) {
+        if (titleMatch || textMatch) {
           matchingKeywords.push(keyword);
           if (!snippet) snippet = snippetAround(textMatch ? extractedText : pdf?.title ?? document.label, keyword);
         }
@@ -138,14 +121,6 @@ export function matchRequirements(
     }
   }
   return matches;
-}
-
-function decodeURIComponentSafe(value: string): string {
-  try {
-    return decodeURIComponent(value);
-  } catch {
-    return value;
-  }
 }
 
 export function toEvidence(
